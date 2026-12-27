@@ -161,3 +161,16 @@ A mark in those tiles with no invented mound could be a real site that nobody re
 ## 33. What was added after the first run
 
 The first run had an error in its summary and was repeated. Two counts were added then, so they are not part of the rule: the quarter of the places where the trees let least through, and the marks with no mound for each kind of ground. The way to say if a place is under trees also changed a little, from circles around each place to a map of cells of 2 m, and moved 2 of the 200 places. The hits stayed within 5 of the first run.
+
+## 34. Cambodia is not the next step
+
+Archaeoscape was the only set found with mounds and terrain under tropical trees. Its license, its form and part of its paper were read on 2026-12-27. It would answer part of the question, and there is a better one to ask for first.
+
+- **Access:** the form asks for an affiliation, a position, a supervisor and their email, and a confirmation that the institution supports the request. The license itself says "individuals or entities", so a person alone could ask EFEO. Only the owner can sign.
+- **"Mound" is not the same thing there.** The class also has the banks of canals and reservoirs. With the published numbers, 8.6% of 888 km² for 14,400 mounds, the average is 5,300 m², like a circle of 82 m. The detector looks for 10 to 35 m. The average is pulled up by the big ones, and how many small ones there are is not published.
+- **No laser points.** The terrain is already made, and the holes under the trees are filled. So the density cannot be tested again, and nobody can see where the ground was not measured.
+- **The outlines were drawn mostly from the same LiDAR,** with some checks on the ground. A mound that LiDAR does not show can be missing, so the hits would look better than they are.
+- **What is good:** the places are removed, and the authors say that most of what is there is drawn. That would allow counting false marks without finding anybody's site.
+- **What the license asks:** no commercial use, no search for the places, and no sharing of any part. Only numbers could go in this repository, and no picture.
+
+**Chactún goes first.** It is in Mexico, under forest, with buildings and platforms drawn apart from each other. It has two of the same limits: the outlines come from the same LiDAR, with 22% of the buildings checked on the ground, and the size of its buildings was not checked against the detector.

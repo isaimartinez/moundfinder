@@ -56,8 +56,10 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 
 | What it says | Source |
 | --- | --- |
-| Chactún, in Campeche: Maya buildings and platforms drawn one by one. It gives views of the LiDAR and no terrain heights, so the detector cannot use it | [doi:10.6084/m9.figshare.22202395](https://doi.org/10.6084/m9.figshare.22202395). Only its record was read |
-| Archaeoscape, in Cambodia: 31,411 outlines in 888 km², with the terrain. One source says that it needs a signed agreement | [arXiv:2412.05203](https://arxiv.org/abs/2412.05203). Read only through a search engine |
+| Chactún, in Campeche, under tropical forest: 9,303 buildings and 2,110 platforms in 130 km². The open files (CC BY 4.0) have views of the LiDAR and no terrain heights. The heights exist, with 12.8 ground points per m², and are not public, to prevent looting. A person who wants them writes to ZRC SAZU with the topic and goals of the project. Nothing was downloaded | Kokalj and others, *Scientific Data* 10, 558 (2023). [doi:10.1038/s41597-023-02455-x](https://doi.org/10.1038/s41597-023-02455-x). Searched by words on 2026-12-27, not read whole. The data: [doi:10.6084/m9.figshare.22202395](https://doi.org/10.6084/m9.figshare.22202395) |
+| Archaeoscape, in Cambodia: 31,141 outlines in 888 km² (the paper also says 31,411 and 31,144), 14,400 of them mounds. Terrain at 0.5 m, with no place and no laser points. Only for people who accept its license and are given access. [What was decided](decisions.md#34-cambodia-is-not-the-next-step). Nothing was asked for, accepted or downloaded | EFEO. [The paper](https://arxiv.org/abs/2412.05203), in part, and [the license and the form](https://archaeoscape.ai/data/2024/request), whole. Read on 2026-12-27 |
+| Northern Guatemala: 61,480 structures. The places were changed on purpose, and there is no terrain | [doi:10.5061/dryad.k51j708](https://doi.org/10.5061/dryad.k51j708), CC0. Only its record was read, and the number comes from a search engine |
+| Romania: burial mounds with outlines, in land with few trees. The terrain is given only by request | [doi:10.5281/zenodo.3628795](https://doi.org/10.5281/zenodo.3628795), CC BY 4.0. Only its record was read |
 | Cahokia has more than 100 mounds, and some no longer show in LiDAR | [Cahokia: The Plazas](https://rthunen.domains.unf.edu/prehistoric/cahokia-the-plazas). Read only through a search engine |
 
 ## The tropical forest

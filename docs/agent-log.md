@@ -123,3 +123,9 @@ The first summary said that the ground had 6.47 points per m² under trees, in b
 The plan of phase 5 offered this test with a published LiDAR, and said that its list of mounds was not checked. There was none. The test changed to invented mounds, which answers a smaller question, and the first line of the result says it.
 
 **Rule:** before offering a test, check that there is something to compare with.
+
+### The same word for another thing
+
+The list of Cambodia was offered as "mounds drawn one by one". Its class of mounds also has the banks of canals and reservoirs, and the average one is as big as a circle of 82 m. It was seen by dividing the area by the number, before asking anybody for access.
+
+**Rule:** before asking for data, read how it defines the thing, and calculate its average size.

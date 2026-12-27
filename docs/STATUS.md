@@ -277,7 +277,7 @@ That was a research machine. For one that is sold today, [the calculation](fligh
 Nothing is urgent, and the project can end here. To go on, there are two ways, and they can go together:
 
 - **Ask INAH** if a LiDAR of Tamtoc already exists, and which permit a flight needs. The text is in the report. Only the owner can send it.
-- **Get a list of known mounds in the tropics,** to measure hits and false marks with real ones and to choose the limits again. INAH has one of Tamtoc. There is also Archaeoscape, of Cambodia, with mounds drawn one by one. It seems to need a signed agreement, and its terms were not read.
+- **Get a list of known mounds in the tropics,** to measure hits and false marks with real ones and to choose the limits again. INAH has one of Tamtoc. The best one that was found is Chactún, in Campeche: 9,303 Maya buildings and 2,110 platforms under real forest. Its heights are not public, and are asked for by writing to ZRC SAZU. Only the owner can write. The one of Cambodia [is not the next step](decisions.md#34-cambodia-is-not-the-next-step).
 
 ## Not verified
 
