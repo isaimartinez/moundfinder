@@ -9,6 +9,7 @@ docs/decisions.md. It is measured once.
     .venv/bin/python scripts/exam.py reference   the official lists, with no LiDAR
     .venv/bin/python scripts/exam.py download    the LiDAR of the two sheets
     .venv/bin/python scripts/exam.py measure     once
+    .venv/bin/python scripts/exam.py after       what was looked at after the result
 """
 
 import csv
@@ -29,6 +30,7 @@ import download_stonehenge
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULT = ROOT / "reference" / "exam_result.json"
+AFTER = ROOT / "reference" / "exam_after.json"
 SIDE = 5_000
 # West and south corner, and the name of the file of the National LIDAR Programme.
 SHEETS = {"SU14se": (415_000, 140_000, "SU1540"), "SU14ne": (415_000, 145_000, "SU1545")}
@@ -118,6 +120,60 @@ def one(name: str) -> dict:
     return out
 
 
+def look_back(name: str) -> dict:
+    """Which barrows each detector finds, how high they are, and all the points."""
+    west, south = set_up(name)
+    with rasterio.open(build_terrain.OUT) as file:
+        z = file.read(1).astype(np.float64)
+    low, high = west + EDGE, west + SIDE - EDGE
+    known = {b["id"] for b in detect.barrows() if low <= float(b["easting"]) < high
+             and south + EDGE <= float(b["northing"]) < south + SIDE - EDGE}
+
+    def judged(places: list[dict]) -> list[dict]:
+        put = [c | {"x": west + c["column"] + 0.5, "y": south + SIDE - c["row"] - 0.5} for c in places]
+        return detect.judge([c for c in put if low <= c["x"] < high and south + EDGE <= c["y"] < south + SIDE - EDGE], "whole")
+
+    found = detect.find(z)
+    limits, model = json.loads(detect.LIMITS.read_text())["limits"], json.loads(better.MODEL.read_text())
+    every = judged(found)
+    rated = judged(better.marks(z, model | {"limit": -np.inf}, found))
+    return {
+        "known": known,
+        "first": {c["record"] for c in every if detect.passes(c, limits)} & known,
+        "second": {c["record"] for c in rated if c["points"] >= model["limit"]} & known,
+        "height": {i: max([c["height_m"] for c in every if c["record"] == i], default=0.0) for i in known},
+        "rated": [(c["points"], c["on"], c["record"]) for c in rated if c["on"] != "other"],
+    }
+
+
+def after() -> int:
+    """Looked at after the result, so it explains it and does not change it."""
+    with ProcessPoolExecutor() as pool:
+        sheets = list(pool.map(look_back, SHEETS))
+    flat = {i for s in sheets for i in s["known"] if s["height"][i] < 0.3}
+    missed = {i for s in sheets for i in s["known"] - s["second"]}
+    hits, false, by_false = set(), 0, {}
+    known = set().union(*(s["known"] for s in sheets))
+    for _, on, record in sorted((r for s in sheets for r in s["rated"]), reverse=True):
+        if on == "nothing":
+            by_false.setdefault(false, len(hits))
+            false += 1
+        elif record in known:
+            hits.add(record)
+    out = {
+        "found_by_both": sum(len(s["first"] & s["second"]) for s in sheets),
+        "only_the_first": sum(len(s["first"] - s["second"]) for s in sheets),
+        "only_the_second": sum(len(s["second"] - s["first"]) for s in sheets),
+        "rise_less_than_0.3_m": len(flat),
+        "missed_by_the_second": len(missed),
+        "missed_that_rise_less_than_0.3_m": len(missed & flat),
+        "second_found_by_false_marks": {str(n): by_false[n] for n in (20, 46, 92)},
+    }
+    AFTER.write_text(json.dumps(out, indent=1) + "\n")
+    print(json.dumps(out, indent=1))
+    return 0
+
+
 def rehearse() -> int:
     print(lists("SU14sw"))
     r = one("SU14sw")
@@ -153,4 +209,4 @@ if __name__ == "__main__":
         for sheet in SHEETS:
             print((lists if task == "reference" else cloud)(sheet))
         sys.exit(0)
-    sys.exit({"rehearse": rehearse, "measure": measure}[task]() if task in ("rehearse", "measure") else __doc__)
+    sys.exit({"rehearse": rehearse, "measure": measure, "after": after}[task]() if task in ("rehearse", "measure", "after") else __doc__)

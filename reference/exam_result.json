@@ -1,0 +1,119 @@
+{
+ "total": {
+  "barrows": 104,
+  "km2": 47.62,
+  "first": {
+   "found": 64,
+   "found_percent": 61.5,
+   "false": 92,
+   "false_per_km2": 1.93
+  },
+  "second": {
+   "found": 64,
+   "found_percent": 61.5,
+   "false": 46,
+   "false_per_km2": 0.97
+  },
+  "second_is_better": false
+ },
+ "sheets": {
+  "SU14se": {
+   "barrows": 59,
+   "left_out_at_the_edge": 1,
+   "km2": 23.81,
+   "first": {
+    "found": 40,
+    "false": 74,
+    "found_by_width": {
+     "0-10": [
+      0,
+      1
+     ],
+     "10-20": [
+      12,
+      24
+     ],
+     "20-30": [
+      20,
+      22
+     ],
+     "30-999": [
+      8,
+      12
+     ]
+    }
+   },
+   "second": {
+    "found": 39,
+    "false": 35,
+    "found_by_width": {
+     "0-10": [
+      0,
+      1
+     ],
+     "10-20": [
+      13,
+      24
+     ],
+     "20-30": [
+      18,
+      22
+     ],
+     "30-999": [
+      8,
+      12
+     ]
+    }
+   }
+  },
+  "SU14ne": {
+   "barrows": 45,
+   "left_out_at_the_edge": 2,
+   "km2": 23.81,
+   "first": {
+    "found": 24,
+    "false": 18,
+    "found_by_width": {
+     "0-10": [
+      0,
+      0
+     ],
+     "10-20": [
+      2,
+      6
+     ],
+     "20-30": [
+      17,
+      31
+     ],
+     "30-999": [
+      5,
+      8
+     ]
+    }
+   },
+   "second": {
+    "found": 25,
+    "false": 11,
+    "found_by_width": {
+     "0-10": [
+      0,
+      0
+     ],
+     "10-20": [
+      3,
+      6
+     ],
+     "20-30": [
+      16,
+      31
+     ],
+     "30-999": [
+      6,
+      8
+     ]
+    }
+   }
+  }
+ }
+}

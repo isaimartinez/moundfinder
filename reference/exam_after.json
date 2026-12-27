@@ -1,0 +1,13 @@
+{
+ "found_by_both": 61,
+ "only_the_first": 3,
+ "only_the_second": 3,
+ "rise_less_than_0.3_m": 13,
+ "missed_by_the_second": 40,
+ "missed_that_rise_less_than_0.3_m": 13,
+ "second_found_by_false_marks": {
+  "20": 60,
+  "46": 64,
+  "92": 69
+ }
+}

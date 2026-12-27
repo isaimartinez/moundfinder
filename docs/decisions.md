@@ -236,3 +236,9 @@ Written before the LiDAR of these sheets was downloaded. `scripts/exam.py` does 
 - **The second one is better** if, in the two sheets together, it finds more barrows with no more false marks.
 - **It is measured once,** and the result is published, whatever it is.
 - The script was tried first with the sheet of Stonehenge, and gave the list, the terrain and the numbers that are in git.
+
+## 40. The second detector is the one to use, and it did not pass as better
+
+In the final test both found 64 of 104, and the second one made 46 false marks and not 92. The rule asked for more barrows found, so by the rule it is not better, and it is not called that way. It is the one to use because half of the false marks is half of the places that somebody has to check.
+
+The limit is not changed after the result. With a stricter one it would have found 60 with only 20 false marks, but that was seen after, and needs another new sheet to be believed. These two sheets are not new any more.

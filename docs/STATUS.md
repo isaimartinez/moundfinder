@@ -1,8 +1,8 @@
 # Status
 
-**Now:** phase 7, a better detector, is made and frozen, on 2026-12-27. **Its final test is missing:** it needs two new LiDAR sheets, and the owner has to approve the download.
+**Now:** phase 7, a better detector, is finished, on 2026-12-27, and the project is stopped again. **In the final test it finds the same barrows with half of the false marks:** 64 of 104, and 1.0 false marks per km² and not 1.9.
 
-- **Can a program find known barrows? Yes, but only half of them:** 36 of 70, with 17 false marks, 1.1 per km². That is in the north half of Stonehenge, which was not used to adjust it.
+- **Can a program find known barrows? Yes, but not all:** 64 of 104, 61%, with 46 false marks, 0.97 per km². That is in two sheets next to Stonehenge that nobody had looked at. The first test, in the north half of Stonehenge with the first detector, was 36 of 70 with 1.1 per km².
 - **How dense does the data have to be? 0.5 ground points per m²,** one every 1.4 m. What INEGI declares, 0.018 to 0.035, is not enough.
 - **Can the Huasteca be flown? Not today.** First INAH has to say yes. The flight itself is short: about 3 hours for all of Tamtoc. [The plan](flight-plan.md).
 - **Do tropical trees hide the mounds? Hardly, in the forest that was tested.** With invented mounds of the sizes of Tamtoc, it found 37% under trees and 39% in the open. The size decides much more than the trees. But it also made about ten marks per km² with no mound, and nobody knows what they are.
@@ -22,11 +22,31 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Done. [0.5 ground points per m²](#phase-4-how-dense-it-has-to-be) |
 | **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Done, [on paper](flight-plan.md). Nothing has flown or been asked |
 | **6. Under tropical trees** | The same detector in a real forest of the Middle Usumacinta, with invented mounds | Done. [The trees hide little](#phase-6-under-tropical-trees) |
-| **7. A better detector** | A second detector that weighs ten measures of the ground, and one test in sheets that nobody has looked at | [Made and frozen](#phase-7-a-better-detector). The test is missing |
+| **7. A better detector** | A second detector that weighs ten measures of the ground, and one test in sheets that nobody has looked at | Done. [Half of the false marks, and the same barrows](#phase-7-a-better-detector) |
 
 ## Phase 7: a better detector
 
 The first detector looked in the right places, and then threw away good barrows: 129 of the 144 had a candidate on them, and only 83 passed the six limits. `scripts/better.py` looks at the same places, but adds up ten measures of the shape of the ground, so a barrow that fails one of them can still pass. [The rule](decisions.md#38-the-rule-to-make-the-detector-better) was written before any change was tried.
+
+### The final test
+
+SU14se and SU14ne, the sheets to the east and northeast of Stonehenge. [The rule](decisions.md#39-the-rule-of-the-final-test), both detectors and the list of barrows were saved in git before the LiDAR was downloaded. It was measured once.
+
+| 104 standing barrows, 47.6 km² | First detector | Second detector |
+| --- | --- | --- |
+| Found | 64, 61.5% | 64, 61.5% |
+| **False marks** | 92, 1.93 per km² | **46, 0.97 per km²** |
+| SU14se, found of 59 and false | 40 and 74 | 39 and 35 |
+| SU14ne, found of 45 and false | 24 and 18 | 25 and 11 |
+
+- **By its rule, it is not better,** because it had to find more. What it does is to be wrong half as often. [What was decided](decisions.md#40-the-second-detector-is-the-one-to-use-and-it-did-not-pass-as-better).
+- **The improvement in Stonehenge was partly from Stonehenge.** There it found 13 more, with a detector that had not seen each square. In new sheets it found none more.
+- **13 of the 40 that it missed do not rise 0.3 m.** The other 27 do, and could be found.
+- **61 of the 64 are the same barrows** in both.
+- **After the test:** with only 20 false marks, 0.42 per km², it would have found 60. That limit was not chosen before, so it is not a result.
+- **What the 46 false marks are is not known.** Nobody looked at them.
+
+### How it was made
 
 **None of this is a final result.** The sheet of Stonehenge was already known, and the mounds of the forest are invented.
 
@@ -311,7 +331,7 @@ Nothing is urgent, and the project can end here. To go on, there are two ways, a
 - **What the marks with no mound are** in the Middle Usumacinta. They were not looked at, on purpose.
 - **A forest that is taller, thicker or with hills.**
 - **What the three unknown false marks are.** They are only candidates, and nobody looked at them on the ground.
-- **If it works in another place.** It was tested in one sheet of open grass. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
+- **If it works in another place.** It was tested in three sheets of the same kind of open grass, side by side. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
 - **If the 144 still stand.** The mapping is from 2002, and nobody visited them for this.
 - **Why 37 of them do not rise.** It can be the ground, or the outline of 2002 can be out of place.
 - **The reference is not complete.** Of the protected records with a clear number in their name, some have fewer barrows drawn than the name says. None of the 17 false marks is inside an area protected as a barrow.

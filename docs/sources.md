@@ -52,6 +52,14 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 | One outline for each barrow, in the project "Stonehenge World Heritage Site", of 2002. 330 barrows in the sheet. Asked for on 2026-12-26 | Aerial Investigation Mapping, [public map service](https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HE_AIM_data/FeatureServer). [Report 133/2002](https://historicengland.org.uk/research/results/reports/133-2002), not read | Open Government Licence. Historic England 2026 |
 | Point cloud SU14sw, flown on 2021-04-04. 188.2 MB. sha256 `7c61a5838529bd43387a3fbc6a8b8efe0a6dea6f1386b99c089e0598e8fcb0a6`. Downloaded on 2026-12-26 | National LIDAR Programme, Environment Agency, from [Defra Survey Data Download](https://environment.data.gov.uk/survey) | Open Government Licence, as said in [its record](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) |
 
+### The final test
+
+| What it says | Source | Terms |
+| --- | --- | --- |
+| Point cloud SU14se, flown on 2021-04-04. 232.7 MB. sha256 `1b8225655a49601e847a293c08f26517b07fb0bb499a711efde1eb8a8418bd5c`. Downloaded on 2026-12-27 | National LIDAR Programme, Environment Agency, from [Defra Survey Data Download](https://environment.data.gov.uk/survey) | Open Government Licence |
+| Point cloud SU14ne, flown on 2021-04-04. 173.3 MB. sha256 `2db840774b0ece81286f152eb982e8f989e942106d1c0edb258fd5052132f18b`. Downloaded on 2026-12-27 | The same | Open Government Licence |
+| The barrows of both sheets, from the same two lists as in Stonehenge. Asked for on 2026-12-27 | Aerial Investigation Mapping and National Heritage List for England, Historic England, from the services above | Open Government Licence. Historic England 2026 |
+
 ## Other places that were considered
 
 | What it says | Source |

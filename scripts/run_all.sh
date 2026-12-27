@@ -5,6 +5,7 @@
 #   scripts/run_all.sh           two or three minutes
 #   scripts/run_all.sh density   also removes points, in about 15 minutes
 #   scripts/run_all.sh forest    also tests it under tropical trees, in about 25
+#   scripts/run_all.sh exam      also repeats the final test, in about five
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1
@@ -65,5 +66,13 @@ if [ "$1" = forest ]; then
     same forest_result_2.json
     $python scripts/forest.py --strict > /dev/null
     same forest_result_2_strict.json
+fi
+if [ "$1" = exam ]; then
+    cp reference/exam_result.json datos/stonehenge/before.exam_result.json
+    cp reference/exam_after.json datos/stonehenge/before.exam_after.json
+    $python scripts/exam.py measure --again > /dev/null
+    same exam_result.json
+    $python scripts/exam.py after > /dev/null
+    same exam_after.json
 fi
 $python scripts/build_report.py
