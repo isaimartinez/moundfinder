@@ -201,3 +201,12 @@ By the rule above, 256 buildings fit and stand alone, and 500 were needed. `scri
 - **What was not measured:** the heights. A real building that has fallen can be rounder in the terrain than in its outline.
 
 **So the next thing to ask for is INAH's list of Tamtoc,** as the rule said. It has the shapes that this detector is for.
+
+## 37. What a public repository shows, and what it does not
+
+All the history was reviewed on 2026-12-27, before making it public: 117 versions of files, the images, the commit messages and what GitHub shows.
+
+- **It has no position of the 17 false marks,** as coordinates of the country or of the sheet. The search was tested first with positions that it had to find. No image marks them.
+- **But the code and the LiDAR are both open, so a person who runs the detector gets the same marks.** Nothing in git can prevent that. It is one of the most studied places of England, 13 of the 17 are works, a bank or a barrow already known, and the relief is already public. The three not known are only candidates.
+- **The same is true for the forest.** The script does not save the marks, but it could be changed to do it. That LiDAR was already published by the archaeologists who study the region.
+- **So the rule about coordinates covers what this repository says, and not what others can calculate.** The README asks who runs it not to publish the marks.

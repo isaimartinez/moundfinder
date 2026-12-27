@@ -11,6 +11,7 @@ It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is n
 - It does not look for new sites, and it does not lead to digging, collecting or entering any land.
 - A mound on a map is a "candidate", and nothing more. Anything that looks like an unregistered site is reported to the heritage authority of that country, such as INAH in Mexico.
 - Coordinates of possible sites never leave the owner's computer. They go in `privado/`, which git ignores.
+- **If you run it, it writes marks on your computer too,** in your own `privado/`. Most are houses and banks, and three are not known. Do not publish them and do not go to look: tell Historic England, or the authority of that country.
 
 ## Run it
 
@@ -73,3 +74,14 @@ Then open `reporte/index.html`. It is in Spanish and works with no connection.
 | `scripts/` | The checks, the terrain, the detector, the flight, the forest and the report |
 | `reporte/` | The page with the maps |
 | `datos/`, `privado/` | Downloads and coordinates. Never in git |
+
+## Licenses
+
+The code and the text are under the [MIT license](LICENSE). The data and what is made from it keep their own terms:
+
+- **Stonehenge:** the maps in `reporte/img/` and the list in `reference/stonehenge_barrows.csv` contain public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). LiDAR © Environment Agency. Barrows © Historic England 2026, obtained on 2026-12-26. Contains Ordnance Survey data © Crown copyright and database right 2026. The most up to date data is at [historicengland.org.uk](https://historicengland.org.uk).
+- **The tropical forest:** Inomata, T. (2022), National Center for Airborne Laser Mapping, distributed by OpenTopography, CC BY 4.0. [doi:10.5069/G95B00NF](https://doi.org/10.5069/G95B00NF).
+- **Chactún:** Kokalj and others (2023), CC BY 4.0. [doi:10.6084/m9.figshare.22202395](https://doi.org/10.6084/m9.figshare.22202395).
+- **The position of Tamtoc:** © OpenStreetMap contributors, ODbL.
+
+For the last three, only results or one position are here, and not the data. Every source is in [`docs/sources.md`](docs/sources.md).
