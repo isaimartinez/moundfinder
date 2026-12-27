@@ -217,7 +217,19 @@ def main() -> int:
             raise SystemExit(f"{section['id']}: a cross section with no ground points")
     high = whole.astype(np.float64)
     high = (high - gaussian_filter(high, SMOOTH, mode="nearest"))[: TOP - SPLIT]
-    page = Template((ROOT / "scripts" / "report.template.html").read_text())
+    text = (ROOT / "scripts" / "report.template.html").read_text()
+    flight = json.loads((ROOT / "reference" / "flight_plan.json").read_text())["plan"]
+    largest = flight["areas"]["largest published"]
+    for said in (
+        f"<td>{flight['height_m']} m y {flight['speed_m_s']} m/s</td>",
+        f"<td>{flight['between_lines_m']} m</td>",
+        f"<td>{flight['ground_per_m2_worst_cover']:.0f}</td>",
+        f"<td>{largest['hours_in_the_air']} horas, {largest['batteries']} baterías</td>",
+        f"desde al menos {largest['takeoff_places']} lugares",
+    ):
+        if said not in text:
+            raise SystemExit(f"The report does not say what flight_plan.json has: {said}")
+    page = Template(text)
     density = json.loads((ROOT / "reference" / "density_result.json").read_text())["levels"]
     data = json.dumps({"zones": zones, "sections": sections, "side": SIDE, "result": result(everything, high), "density": density}, separators=(",", ":"))
     (REPORT / "index.html").write_text(page.substitute(data=data))

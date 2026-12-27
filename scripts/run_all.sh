@@ -2,7 +2,7 @@
 # Repeat everything from the files that are already downloaded in datos/.
 # The detector keeps its limits: this measures it again, and does not adjust it.
 #
-#   scripts/run_all.sh           about a minute
+#   scripts/run_all.sh           one or two minutes
 #   scripts/run_all.sh density   also removes points, in about eight minutes
 set -e
 cd "$(dirname "$0")/.."
@@ -10,6 +10,7 @@ export PYTHONDONTWRITEBYTECODE=1
 python=.venv/bin/python
 test -f datos/stonehenge/point_cloud_SU14sw.zip || { echo "First run: python3 scripts/download_stonehenge.py"; exit 1; }
 $python scripts/build_reference.py --check
+$python scripts/flight_plan.py --check
 # These two do not need each other, so they run at the same time.
 $python scripts/measure_density.py > /dev/null &
 density=$!

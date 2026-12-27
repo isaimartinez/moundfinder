@@ -61,8 +61,17 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 
 ## Flying in Mexico
 
-| What it says | Source |
-| --- | --- |
-| A drone with LiDAR in Chiapas got 15 to 65 ground points per m² in six areas, at about 80 m above the ground. 1 to 4 km² in a day | Schroder and others, "UAV LiDAR Survey for Archaeological Documentation in Chiapas, Mexico", *Remote Sensing* 13, 4731, 2021. [doi:10.3390/rs13234731](https://doi.org/10.3390/rs13234731), table 3 |
-| Drones are ruled by NOM-107-SCT3-2019, with classes by weight (up to 2 kg, up to 25 kg, and more) and by use | [DOF, 2019-11-14](https://dof.gob.mx/nota_detalle_popup.php?codigo=5578813). Only a summary was read |
-| In Chichén Itzá, a drone needs a special permit from INAH | [Posta](https://www.posta.com.mx/yucatan/esta-permitido-sobrevolar-chichen-itza-con-un-dron-como-mr-beast/vl2038845), a newspaper. Read only through a search engine. The rule for Tamtoc was not found |
+All of it was read on 2026-12-27. The laws and official rules are public texts.
+
+| What it says | Source | How it was read |
+| --- | --- | --- |
+| Drones are forbidden in archaeological zones, LiDAR included, unless INAH gives permission and NOM-107 is followed | *Herramientas para la protección técnica y legal de los bienes muebles y de los asociados a inmuebles competencia del INAH*, [2025](https://conservacion.inah.gob.mx/pdf/herramientas/cuadernillo_herramientas_2025.pdf), page 27, note 2. It is a guide for conservation projects | The note, directly |
+| Permission to take data from the air: what it covers, papers, times, the opinion of SEDENA, the copy of the data, and the permission needed over archaeological zones (article 32, I, j) | INEGI, *Norma para la Autorización de Levantamientos Aéreos y Levantamientos de Información Geográfica en el Territorio Nacional*, [DOF, 2024-02-13](https://dof.gob.mx/nota_detalle_popup.php?codigo=5716684) | Directly, articles 1 to 44 |
+| Drones by weight, registration, pilot, insurance, manual, heights and distances. The position of the airport of Tamuín. It does not mention archaeological zones | NOM-107-SCT3-2019, [DOF, 2019-11-14](https://dof.gob.mx/nota_detalle_popup.php?codigo=5578813) | The main numbers, directly. The rest, in a summary of the full text |
+| Who can explore monuments, and the penalties: articles 30, 31, 32 and 47. It does not mention drones or remote sensing | [Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFMZAAH.pdf), last reform of 2025-11-14 | Directly |
+| A new rule for archaeological research is in force since 2024-06-11 | INAH, [bulletin 343](https://inah.gob.mx/boletines/entra-en-vigor-nueva-norma-para-la-investigacion-arqueologica-en-mexico) | The bulletin. **The rule itself could not be opened** |
+| Tamtoc opened again on 2024-12-29, after floods closed the road | INAH, bulletin 787 of 2024 | Through a search engine |
+| Tamtoc has 133 ha, and other sources say up to 175 | *La Jornada*, 2006, and other press | Through a search engine. The official area was not found |
+| A drone with LiDAR in Chiapas: 80 m high, 10 m/s, 15 to 65 ground points per m² and 4 to 17.4% of the points on the ground, in six areas. With permission of INAH and with the communities. Low plants taken for ground are its most common error | Schroder and others, "UAV LiDAR Survey for Archaeological Documentation in Chiapas, Mexico", *Remote Sensing* 13, 4731, 2021. [doi:10.3390/rs13234731](https://doi.org/10.3390/rs13234731), table 3. CC BY | The table and part of the text |
+| Zenmuse L2: 905 g, 240,000 pulses per second, 70 degrees to the sides. Matrice 350 RTK: 6.47 kg with batteries, up to 12 m/s of wind | The maker's pages: [L2](https://enterprise.dji.com/zenmuse-l2/specs), [Matrice 350](https://enterprise.dji.com/matrice-350-rtk/specs) | In a summary of each page |
+| INAH uses a drone with LiDAR of its own in Uxmal | INAH, [bulletin about Uxmal](https://www.inah.gob.mx/boletines/con-el-promeza-el-inah-emprende-estudios-de-digitalizacion-ineditos-en-la-zona-arqueologica-de-uxmal-en-yucatan) | Through a search engine |

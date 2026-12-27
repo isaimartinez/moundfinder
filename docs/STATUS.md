@@ -1,9 +1,10 @@
 # Status
 
-**Now:** phase 4 is finished, on 2026-12-27, and the project is stopped until the owner says to go on.
+**Now:** phase 5 is finished, on 2026-12-27. It was the last one of the plan, so the project is stopped.
 
 - **Can a program find known barrows? Yes, but only half of them:** 36 of 70, with 17 false marks, 1.1 per km². That is in the north half of Stonehenge, which was not used to adjust it.
 - **How dense does the data have to be? 0.5 ground points per m²,** one every 1.4 m. What INEGI declares, 0.018 to 0.035, is not enough.
+- **Can the Huasteca be flown? Not today.** First INAH has to say yes. The flight itself is short: about 3 hours for all of Tamtoc. [The plan](flight-plan.md).
 
 The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for any part of the world.
 
@@ -18,7 +19,16 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **2. See it** | The terrain, checked with two or three cross sections, and four views side by side in `reporte/index.html`. **Stop** | Done. [What it shows](#phase-2-what-can-be-seen) |
 | **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Done. [Half of them](#phase-3-what-the-detector-found) |
 | **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Done. [0.5 ground points per m²](#phase-4-how-dense-it-has-to-be) |
-| **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Next, when the owner says so |
+| **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Done, [on paper](flight-plan.md). Nothing has flown or been asked |
+
+## Phase 5: the flight, on paper
+
+The plan is in [`flight-plan.md`](flight-plan.md), for Tamtoc, and `scripts/flight_plan.py` does the calculation.
+
+- **The permits are the difficult part.** INAH's guide forbids drones over archaeological zones, LiDAR included, unless INAH gives permission. After it come the owners of the land, AFAC, and INEGI with the Army.
+- **The points are not.** An example drone at 80 m would give about 33 ground points per m² under the worst cover of Chiapas, and 0.5 are needed.
+- **A legal flight has to give a copy of the data to INEGI.** So the rule about coordinates cannot stay as it is written. The owner decides it, and only if there is a flight.
+- **The calculation was tested** with known answers, and it refused four bad plans: too high, too far, too close to the airport and with too few points. It was not compared with a real flight.
 
 ## Phase 4: how dense it has to be
 
@@ -198,15 +208,17 @@ The detector is adjusted south of northing 142000, with 74 standing barrows, and
 
 A drone with LiDAR in Chiapas got 15 to 65 points per m² **on the ground**, in six areas with different plants, flying at about 80 m. Its authors say that 1 to 4 km² can be done in a day. INEGI declares about 0.02, so it is hundreds of times more.
 
-That was a research machine. What a drone that can be bought or rented gives was not checked.
+That was a research machine. For one that is sold today, [the calculation](flight-plan.md#2-the-flight) also gives more than enough.
 
 - **The drone needs LiDAR.** A camera sees the top of the plants, not the ground under them.
-- **Permits come first.** INAH, the owners of the land and the aviation rules. What is known is in [`sources.md`](sources.md#flying-in-mexico), and it is not enough to fly.
+- **Permits come first.** INAH, the owners of the land and the aviation rules. They are in [the plan](flight-plan.md#1-the-permits-in-order), in order.
 
 ## What is needed from the owner
 
-- **To say if phase 5 starts.** It is only a plan on paper. Nothing flies.
-- **For phase 5, and with no hurry:** which permit INAH asks for to fly LiDAR over an archaeological zone. It takes time, so it is better to ask early.
+Nothing is urgent, and the project can end here. To go on, there are two ways, and they can go together:
+
+- **Ask INAH** if a LiDAR of Tamtoc already exists, and which permit a flight needs. The text is in the report. Only the owner can send it.
+- **Test the detector under tropical plants, with data that is already published.** It is what is most needed before paying for any flight, and it needs no permit to fly. There is [one of 2019 in the Middle Usumacinta](sources.md#other-places-that-were-considered). Its terms and its list of known mounds were not checked.
 
 ## Not verified
 
@@ -217,5 +229,6 @@ That was a research machine. What a drone that can be bought or rented gives was
 - **Why 37 of them do not rise.** It can be the ground, or the outline of 2002 can be out of place.
 - **The reference is not complete.** Of the protected records with a clear number in their name, some have fewer barrows drawn than the name says. None of the 17 false marks is inside an area protected as a barrow.
 - **The error of the heights.** It was not compared with anything measured on the ground.
-- **The permits to fly.** Only summaries were read, not the rules.
+- **Part of the permits to fly.** INAH's rule of 2024 could not be opened. [The full list](flight-plan.md#not-verified).
+- **The flight.** It is only a calculation, and the plants of Tamtoc are not known.
 - What was left open about Tamtoc is in [`tamtoc.md`](tamtoc.md#not-verified).

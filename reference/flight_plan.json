@@ -1,0 +1,124 @@
+{
+ "plan": {
+  "height_m": 80,
+  "speed_m_s": 10,
+  "swath_m": 112,
+  "between_lines_m": 56,
+  "ways": 2,
+  "pulses_per_m2_mean": 857,
+  "pulses_per_m2_lowest": 822,
+  "ground_per_m2_worst_cover": 32.9,
+  "ground_per_m2_best_cover": 143.0,
+  "ground_share_that_still_works_percent": 0.06,
+  "square_from_one_place_m": 646,
+  "minutes_for_each_place": 35,
+  "km_to_the_airport_at_least": 11.7,
+  "areas": {
+   "smallest published": {
+    "hectares": 133,
+    "takeoff_places": 4,
+    "hours_in_the_air": 2.3,
+    "batteries": 8
+   },
+   "largest published": {
+    "hectares": 175,
+    "takeoff_places": 5,
+    "hours_in_the_air": 2.9,
+    "batteries": 10
+   }
+  },
+  "problems": []
+ },
+ "other_heights": [
+  {
+   "height_m": 60,
+   "speed_m_s": 10,
+   "swath_m": 84,
+   "between_lines_m": 42,
+   "ways": 2,
+   "pulses_per_m2_mean": 1143,
+   "pulses_per_m2_lowest": 1096,
+   "ground_per_m2_worst_cover": 43.8,
+   "ground_per_m2_best_cover": 190.6,
+   "ground_share_that_still_works_percent": 0.05,
+   "square_from_one_place_m": 646,
+   "minutes_for_each_place": 45,
+   "km_to_the_airport_at_least": 11.7,
+   "areas": {
+    "smallest published": {
+     "hectares": 133,
+     "takeoff_places": 4,
+     "hours_in_the_air": 3.0,
+     "batteries": 8
+    },
+    "largest published": {
+     "hectares": 175,
+     "takeoff_places": 5,
+     "hours_in_the_air": 3.8,
+     "batteries": 10
+    }
+   },
+   "problems": []
+  },
+  {
+   "height_m": 100,
+   "speed_m_s": 10,
+   "swath_m": 140,
+   "between_lines_m": 70,
+   "ways": 2,
+   "pulses_per_m2_mean": 686,
+   "pulses_per_m2_lowest": 657,
+   "ground_per_m2_worst_cover": 26.3,
+   "ground_per_m2_best_cover": 114.4,
+   "ground_share_that_still_works_percent": 0.08,
+   "square_from_one_place_m": 646,
+   "minutes_for_each_place": 29,
+   "km_to_the_airport_at_least": 11.7,
+   "areas": {
+    "smallest published": {
+     "hectares": 133,
+     "takeoff_places": 4,
+     "hours_in_the_air": 1.9,
+     "batteries": 8
+    },
+    "largest published": {
+     "hectares": 175,
+     "takeoff_places": 5,
+     "hours_in_the_air": 2.4,
+     "batteries": 10
+    }
+   },
+   "problems": []
+  },
+  {
+   "height_m": 120,
+   "speed_m_s": 10,
+   "swath_m": 168,
+   "between_lines_m": 84,
+   "ways": 2,
+   "pulses_per_m2_mean": 571,
+   "pulses_per_m2_lowest": 548,
+   "ground_per_m2_worst_cover": 21.9,
+   "ground_per_m2_best_cover": 95.3,
+   "ground_share_that_still_works_percent": 0.09,
+   "square_from_one_place_m": 646,
+   "minutes_for_each_place": 24,
+   "km_to_the_airport_at_least": 11.7,
+   "areas": {
+    "smallest published": {
+     "hectares": 133,
+     "takeoff_places": 4,
+     "hours_in_the_air": 1.6,
+     "batteries": 4
+    },
+    "largest published": {
+     "hectares": 175,
+     "takeoff_places": 5,
+     "hours_in_the_air": 2.0,
+     "batteries": 5
+    }
+   },
+   "problems": []
+  }
+ ]
+}

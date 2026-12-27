@@ -119,3 +119,19 @@ By the rule of decision 23, 0.06 works in the north half. It is not the advice, 
 ## 25. Two ways to fill the holes
 
 The way of phase 2 averages the neighbors, and with few points it leaves gaps. Below 0.2 points per m² a flat triangle between each three points is used. It was compared with the first way at three densities, and tested with a plane and a mound whose answer is known.
+
+## 26. The flight is planned over Tamtoc, and nothing around it
+
+It is known, open to the public and looked after by INAH, and it has published sizes to compare with. A flight over an area with no known site would be a search, and this project does not do that.
+
+## 27. INAH goes first
+
+The rules of flying do not mention archaeology, so a person could have all the papers of AFAC and still be breaking INAH's rule. INEGI's rule sends the person who asks to get that permission too. And INAH may already have the data.
+
+## 28. The law does not say if a LiDAR flight is a "work", and the plan takes that it is
+
+Article 30 of the monuments law talks about material works. A flight touches nothing. But the penalty is prison, and INAH's guide includes LiDAR in its prohibition. So the plan asks first, and does not use the doubt in its favor.
+
+## 29. Ten times more points than needed
+
+The plan has to give 5 ground points per m² under the worst cover of Chiapas, and not 0.5. The plants of Tamtoc are not known, the points fall in groups between the leaves, and the calculation was not compared with a real flight.

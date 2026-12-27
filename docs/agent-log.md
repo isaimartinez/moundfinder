@@ -95,3 +95,17 @@ The command that repeats everything compared the new result with the old one, an
 At 0.06 points per m², one every 4 m, the detector was still finding almost the same. Before believing it, two checks were added: almost no points, where it has to find nothing, and worse heights. The first one passed. The second one showed that 0.06 only works with very good heights, and that changed the advice to 0.5.
 
 **Rule:** when a result is better than expected, look for the condition that makes it possible.
+
+## Phase 5
+
+### The answer was in a footnote
+
+NOM-107 and the monuments law do not mention drones over archaeological zones. For a while the plan was going to say that no rule was found. It was in a footnote of a guide for conservation projects, and it names LiDAR.
+
+**Rule:** "it was not found" says where it was looked for. The rules of flying are not the rules of the place.
+
+### A rule of the project that the law does not allow
+
+The end of INEGI's rule was almost left unread, because the permit itself was already clear. That part says that a copy of the data has to be given. It is against the first rule of this project.
+
+**Rule:** read what happens after the permit, and not only how to get it.

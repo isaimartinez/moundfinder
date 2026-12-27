@@ -5,6 +5,7 @@ A test of whether a program can find known archaeological mounds in LiDAR, anywh
 | Where | What |
 | --- | --- |
 | `docs/STATUS.md` | Current phase, results, what is left and what the owner must decide |
+| `docs/flight-plan.md` | The flight over Tamtoc, on paper, with the permits first |
 | `docs/tamtoc.md` | The first site, and why it could not be tested |
 | `docs/decisions.md` | What was chosen, and why |
 | `docs/sources.md` | Every source, with its link, date, resolution and terms |

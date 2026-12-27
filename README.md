@@ -4,7 +4,7 @@ A small test with one question: **can a program find, in public LiDAR data, the 
 
 It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
 
-**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
+**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. A drone could give that and much more, but no flight over Tamtoc is legal without INAH: [the plan](docs/flight-plan.md) puts the permits first, and nothing has flown. The details are in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
@@ -24,7 +24,11 @@ python3 scripts/check_inegi.py
 python3 scripts/minimum_size.py
 ```
 
-The first asks INEGI's catalog what exists for Tamtoc and its neighbors, and needs a connection. The second calculates how small a mound can be with that data.
+```bash
+python3 scripts/flight_plan.py --check
+```
+
+The first asks INEGI's catalog what exists for Tamtoc and its neighbors, and needs a connection. The second calculates how small a mound can be with that data. The third calculates the flight over Tamtoc, on paper.
 
 Stonehenge needs some libraries, and downloads 188 MB:
 
@@ -36,7 +40,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 python3 scripts/download_stonehenge.py
 ```
 
-One command repeats everything else, in about a minute. It stops if the result is not the same:
+One command repeats everything else, in one or two minutes. It stops if the result is not the same:
 
 ```bash
 scripts/run_all.sh
@@ -54,8 +58,8 @@ Then open `reporte/index.html`. It is in Spanish and works with no connection.
 
 | Where | What |
 | --- | --- |
-| `docs/` | Status, decisions, sources and what went wrong |
-| `reference/` | The known barrows of Stonehenge, the limits of the detector and its result, and the published sizes of the mounds of Tamtoc |
-| `scripts/` | The checks, the terrain, the detector and the report |
+| `docs/` | Status, the flight plan, decisions, sources and what went wrong |
+| `reference/` | The known barrows of Stonehenge, the limits of the detector and its result, the published sizes of the mounds of Tamtoc, and the calculated flight |
+| `scripts/` | The checks, the terrain, the detector, the flight and the report |
 | `reporte/` | The page with the maps |
 | `datos/`, `privado/` | Downloads and coordinates. Never in git |

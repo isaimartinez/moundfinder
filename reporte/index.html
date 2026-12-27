@@ -30,7 +30,7 @@ figure{margin:0}figcaption{margin:0 0 6px;font-size:15px}figcaption span{color:v
 .cut h3{margin:0;font-size:16px}.cut{overflow-x:auto}.cut svg{width:100%;min-width:760px;height:auto;display:block}
 .cut text{fill:var(--ink2);font-size:12px}
 table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;padding:6px 18px 6px 0;border-bottom:1px solid var(--line)}td{font-variant-numeric:tabular-nums}
-.tw{overflow-x:auto}.tw td{white-space:nowrap}.lost{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:16px 0}.lost figcaption{margin:6px 0 0;font-size:14px;color:var(--ink2)}
+h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin:12px 0;max-width:78ch}.letter li{margin:4px 0}.wrap table{min-width:640px;max-width:1000px}.tw.wrap td{white-space:normal;vertical-align:top}.tw{overflow-x:auto}.tw td{white-space:nowrap}.fl td{white-space:normal}@media(max-width:760px){.wrap table{min-width:0}.wrap thead{display:none}.wrap tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}.wrap td{display:block;border:0;padding:1px 0}.wrap td:first-child{font-weight:600}.wrap td:last-child::before{content:"Plazo: "}}.lost{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:16px 0}.lost figcaption{margin:6px 0 0;font-size:14px;color:var(--ink2)}
 </style>
 </head>
 <body>
@@ -41,6 +41,7 @@ table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:lef
 <li>De los 52 que sobresalen más de 30 cm encontró 33. De los otros 18, casi planos, encontró 3.</li>
 <li>Dos de cada tres marcas que cuentan son un túmulo conocido.</li>
 <li>Le bastan 0.5 puntos de suelo por m². Aquí hay 2.1, y lo que declara el INEGI no alcanza.</li>
+<li>Un dron daría eso y más en Tamtoc, pero hoy no se puede volar: <a href="#vuelo">primero tiene que autorizarlo el INAH</a>.</li>
 <li>Con 70 túmulos el dato no es exacto: lo real puede andar entre 40 % y 63 %.</li>
 </ul>
 
@@ -76,6 +77,41 @@ table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:lef
 <p>Es el mejor caso: solo quité puntos que ya estaban bien separados de las plantas. Entre plantas altas, con pocos puntos, esa separación también puede fallar.</p>
 <div class="views" id="dviews"></div>
 <p class="note">El mismo lugar de la mitad sur, Normanton Down, 600 × 600 m, en relieve local.</p>
+
+<h2 id="vuelo">El vuelo en la Huasteca, en papel</h2>
+<p><b>Hoy no se puede volar Tamtoc. Primero tiene que autorizarlo el INAH.</b> El vuelo en sí es corto: unas 3 horas en el aire, desde al menos 5 lugares. No se ha volado, pedido ni comprado nada.</p>
+<h3>Los permisos, en orden</h3>
+<div class="tw wrap"><table><thead><tr><th>Paso</th><th>Quién lo da</th><th>Qué se sabe</th><th>Plazo</th></tr></thead><tbody>
+<tr><td>1. Permiso para volar sobre la zona</td><td>INAH</td><td>Su guía prohíbe drones en zonas arqueológicas, incluido el LiDAR, salvo con su permiso</td><td>No lo encontré</td></tr>
+<tr><td>2. Un arqueólogo y una institución al frente</td><td>INAH o una institución científica</td><td>La ley solo deja explorar monumentos a instituciones autorizadas. No dice si un vuelo cuenta como exploración</td><td>No lo encontré</td></tr>
+<tr><td>3. Permiso de los dueños del terreno</td><td>Dueños o ejido</td><td>La AFAC pide los documentos. No encontré de quién es el terreno</td><td>No lo encontré</td></tr>
+<tr><td>4. Dron, piloto, seguro y operación</td><td>AFAC</td><td>El piloto tiene que ser mexicano por nacimiento y sin otra nacionalidad. El dron no puede tener matrícula extranjera</td><td>No lo encontré</td></tr>
+<tr><td>5. Permiso para tomar los datos</td><td>INEGI, con opinión de la SEDENA</td><td>Es gratis. Si la SEDENA no contesta en 20 días hábiles, la respuesta es no</td><td>Hasta 30 días hábiles; dura 183 días</td></tr>
+<tr><td>6. Avisos antes de volar</td><td>INEGI y las autoridades del permiso</td><td>El proyecto de cada vuelo se manda antes</td><td>3 días hábiles y 24 horas antes</td></tr>
+</tbody></table></div>
+<p><b>Los datos no se quedan solo contigo.</b> El INEGI pide una copia de todo en 90 días y la comparte con las autoridades que opinaron. Eso choca con tu regla de que las coordenadas no salgan de tu computadora, así que tendrías que decidirlo antes del paso 5.</p>
+<h3>El vuelo</h3>
+<div class="tw fl"><table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody>
+<tr><td>Altura y velocidad, como en un vuelo parecido en Chiapas</td><td>80 m y 10 m/s</td></tr>
+<tr><td>Líneas cruzadas, una cada</td><td>56 m</td></tr>
+<tr><td>Puntos de suelo por m² con la peor vegetación de Chiapas</td><td>33</td></tr>
+<tr><td>Puntos de suelo por m² que necesita el detector</td><td>0.5</td></tr>
+<tr><td>En el aire, para 175 hectáreas</td><td>2.9 horas, 10 baterías</td></tr>
+<tr><td>Distancia al aeropuerto de Tamuín</td><td>12 km; el mínimo sin permiso especial es 9.2</td></tr></tbody></table></div>
+<p class="note">Son cálculos con un sensor de ejemplo, el Zenmuse L2, y no los comparé con un vuelo real. No sé qué tan cerrada es la vegetación de Tamtoc.</p>
+<p>De los 25 montículos de fuera de la plaza con ancho publicado, 17 miden lo que busca el detector. Los otros 8 se le irían aunque los datos fueran perfectos.</p>
+<h3>Lo primero: preguntarle al INAH</h3>
+<p>Es gratis, y si ya existe un LiDAR de Tamtoc no hace falta volar. Este texto no se ha enviado; lo mandas tú si quieres.</p>
+<div class="letter"><button id="copy" type="button">Copiar el texto</button><div id="letter"><p>Buen día:</p>
+<p>Tengo un proyecto personal, sin fines de lucro, que prueba si un programa puede reconocer en datos LiDAR montículos arqueológicos que ya están registrados. No busca sitios nuevos ni incluye excavar o recoger materiales. Me interesa probarlo en Tamtoc, San Luis Potosí, y antes de planear cualquier cosa quisiera preguntarles:</p>
+<ol><li>¿Ya existe un levantamiento LiDAR o un modelo detallado del terreno de Tamtoc? ¿Se podría usar para esta prueba?</li>
+<li>Si no existe, ¿qué permiso necesita un vuelo con dron y LiDAR que no toca el terreno, y quién puede solicitarlo?</li>
+<li>¿Tendría que ser parte de un proyecto aprobado por el Consejo de Arqueología, con un arqueólogo responsable?</li>
+<li>¿Cuál es la poligonal oficial del sitio y de quién son los terrenos?</li>
+<li>¿Podrían compartir la ubicación de los montículos registrados, y con qué condiciones?</li>
+<li>El INEGI pide una copia de los datos de cada vuelo. ¿Cómo habría que manejar lo que no esté registrado?</li></ol>
+<p>No se ha hecho ni se hará ningún vuelo sin su autorización. Gracias.</p></div></div>
+<p class="note">No pude abrir la norma del INAH para investigación arqueológica, vigente desde junio de 2024. Podría cambiar los pasos 1 y 2. Tampoco encontré precios. El plan completo está en docs/flight-plan.md.</p>
 
 <h2>Cómo decide</h2>
 <p>Un lugar cuenta si sobresale 40 cm o más, mide de 10 a 35 m a media altura, es más alto que casi todo lo que lo rodea y es redondo. La pendiente de los lados se probó, pero no ayudó. Los límites se escogieron con los 74 túmulos del sur, donde encontró 47 con 5 falsos, y no se tocaron después.</p>
@@ -155,6 +191,9 @@ const k=w=>`${d.kept_by_width[w][0].toFixed(0)} de ${d.kept_by_width[w][1]}`,tr=
 tr.innerHTML=[n1(d.ground_per_m2),(1/Math.sqrt(d.ground_per_m2)).toFixed(1)+" m",d.north_found[0].toFixed(0),d.north_false_per_km2[0].toFixed(1),k("10-20"),k("20-30"),k("30-999")].map(t=>`<td>${t}</td>`).join("");$("#dtable tbody").append(tr)}
 $("#dchart").append(g);
 for(const [k,t] of [["todo","Todos: 2.1 puntos por m²"],["0.5","0.5 puntos por m²"],["0.06","0.06 puntos por m²"],["0.015","0.015 puntos por m²"]]){const f=document.createElement("figure");f.innerHTML=`<figcaption><b>${t}</b></figcaption><div class="pic"><img src="img/densidad_${k}.jpg" alt="Relieve local. ${t}"></div>`;$("#dviews").append(f)}}
+$("#copy").onclick=async e=>{const b=e.target,q=$("#letter");let ok=true;
+try{await navigator.clipboard.writeText(q.innerText)}catch{const s=getSelection();s.selectAllChildren(q);ok=document.execCommand("copy");if(ok)s.removeAllRanges()}
+b.textContent=ok?"Copiado":"Quedó seleccionado: cópialo con Cmd+C"};
 const NAMES=["El que más sobresale","El de en medio","El que menos sobresale"];
 D.sections.forEach((s,i)=>{const L=52,W=1200,zs=s.line.map(p=>p[1]),lo=Math.floor(Math.min(...zs))-1,hi=Math.ceil(Math.max(...zs))+3,sx=(W-L-10)/120,sy=sx*4,H=(hi-lo)*sy+44;
 const X=v=>L+(v+60)*sx,Y=v=>10+(hi-v)*sy,box=document.createElement("div");box.className="cut";
