@@ -135,3 +135,29 @@ Article 30 of the monuments law talks about material works. A flight touches not
 ## 29. Ten times more points than needed
 
 The plan has to give 5 ground points per m² under the worst cover of Chiapas, and not 0.5. The plants of Tamtoc are not known, the points fall in groups between the leaves, and the calculation was not compared with a real flight.
+
+## 30. Under tropical plants, the mounds are invented and the ground is real
+
+No open list with the place of each mound was found for a tropical forest with open LiDAR. The one of the Middle Usumacinta has whole sites, and the one of Chactún has no terrain heights. So the mounds are added by the program: it raises the real laser points in the shape of a mound, and then looks for it.
+
+- **What it can say:** if the holes, the slopes and the plants of a real forest hide a mound of a known size.
+- **What it cannot say:** how many real mounds it would find. Real ones are eroded, cut and joined, and in Stonehenge that was the cause of 13 of the 34 misses.
+
+## 31. The rule of the forest test
+
+Written before the points were downloaded.
+
+- **Place:** 24 tiles of 500 m of the Middle Usumacinta, chosen by chance among the ones with 4.4 million points or more, because plants give more returns. Nobody looks at them first.
+- **Mounds:** the main test uses the published sizes of Tamtoc, only the ones with length, width and height. A second one uses round mounds of 12, 20 and 30 m, with 0.5, 1 and 2 m. The shape is a paraboloid. One mound every 95 m.
+- **Under trees:** at least 70% of the ground within 20 m has a return more than 5 m above it. **Open:** 10% or less. The rest is counted apart.
+- **Detector:** the one of phase 3, with the same limits. A mound is found with a mark inside its outline or up to 5 m out of it. A place where it already marks something with no mound is left out.
+- **It works under trees** if it finds at least 90% of what it finds in the open, with the same mounds.
+- **It is repeated** with a quarter and a sixteenth of the points, and with the ground separated again by a simple program, because that step is the one that can fail in a cheaper flight.
+
+## 32. What the detector marks by itself there is not looked at
+
+A mark in those tiles with no invented mound could be a real site that nobody registered, and this project does not look for them. The script only counts them. It does not save, draw or print where they are, not even in `privado/`.
+
+## 33. What was added after the first run
+
+The first run had an error in its summary and was repeated. Two counts were added then, so they are not part of the rule: the quarter of the places where the trees let least through, and the marks with no mound for each kind of ground. The way to say if a place is under trees also changed a little, from circles around each place to a map of cells of 2 m, and moved 2 of the 200 places. The hits stayed within 5 of the first run.

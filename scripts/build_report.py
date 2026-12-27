@@ -163,6 +163,25 @@ def result(records: list[dict], relief: np.ndarray) -> dict:
     return {"marks": marks, "examples": EXAMPLES}
 
 
+def forest_words() -> list[str]:
+    """What the report has to say about the test under trees."""
+    levels = json.loads((ROOT / "reference" / "forest_result.json").read_text())["levels"]
+    trees, clear = levels[0]["cover"]["trees"], levels[0]["cover"]["open"]
+
+    def percent(pair: list[int]) -> str:
+        return f"{100 * pair[0] / pair[1]:.0f}"
+
+    said = [
+        f"encontró {percent(trees['tamtoc'])} de cada 100 montículos bajo los árboles"
+        f" y {percent(clear['tamtoc'])} de cada 100 en campo abierto"
+    ]
+    for width, height in ((12, 2), (20, 0.5), (20, 1), (20, 2), (30, 0.5), (30, 1)):
+        size = f"{width}x{float(height)}"
+        said.append(f"<td>{width} m de ancho y {height} m de alto</td>"
+                    f"<td>{percent(trees['round'][size])} %</td><td>{percent(clear['round'][size])} %</td>")
+    return said
+
+
 def main() -> int:
     (REPORT / "img").mkdir(parents=True, exist_ok=True)
     with (ROOT / "reference" / "stonehenge_barrows.csv").open() as file:
@@ -226,9 +245,10 @@ def main() -> int:
         f"<td>{flight['ground_per_m2_worst_cover']:.0f}</td>",
         f"<td>{largest['hours_in_the_air']} horas, {largest['batteries']} baterías</td>",
         f"desde al menos {largest['takeoff_places']} lugares",
+        *forest_words(),
     ):
         if said not in text:
-            raise SystemExit(f"The report does not say what flight_plan.json has: {said}")
+            raise SystemExit(f"The report does not say what the results have: {said}")
     page = Template(text)
     density = json.loads((ROOT / "reference" / "density_result.json").read_text())["levels"]
     data = json.dumps({"zones": zones, "sections": sections, "side": SIDE, "result": result(everything, high), "density": density}, separators=(",", ":"))

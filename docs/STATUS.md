@@ -1,10 +1,11 @@
 # Status
 
-**Now:** phase 5 is finished, on 2026-12-27. It was the last one of the plan, so the project is stopped.
+**Now:** phase 6, the test under tropical trees, is finished, on 2026-12-27. It was added after the plan ended, and the project is stopped again.
 
 - **Can a program find known barrows? Yes, but only half of them:** 36 of 70, with 17 false marks, 1.1 per km². That is in the north half of Stonehenge, which was not used to adjust it.
 - **How dense does the data have to be? 0.5 ground points per m²,** one every 1.4 m. What INEGI declares, 0.018 to 0.035, is not enough.
 - **Can the Huasteca be flown? Not today.** First INAH has to say yes. The flight itself is short: about 3 hours for all of Tamtoc. [The plan](flight-plan.md).
+- **Do tropical trees hide the mounds? Hardly, in the forest that was tested.** With invented mounds of the sizes of Tamtoc, it found 37% under trees and 39% in the open. The size decides much more than the trees. But it also made about ten marks per km² with no mound, and nobody knows what they are.
 
 The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for any part of the world.
 
@@ -20,6 +21,64 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Done. [Half of them](#phase-3-what-the-detector-found) |
 | **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Done. [0.5 ground points per m²](#phase-4-how-dense-it-has-to-be) |
 | **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Done, [on paper](flight-plan.md). Nothing has flown or been asked |
+| **6. Under tropical trees** | The same detector in a real forest of the Middle Usumacinta, with invented mounds | Done. [The trees hide little](#phase-6-under-tropical-trees) |
+
+## Phase 6: under tropical trees
+
+`scripts/forest.py` takes 24 tiles of 500 m of open LiDAR from the Middle Usumacinta, 6 km², chosen by chance. It raises the real laser points in the shape of a mound and runs the detector with no change. [The rule](decisions.md#31-the-rule-of-the-forest-test) was written before the points were downloaded.
+
+**The mounds are invented, so this is not how many real ones it would find.** No open list with the place of each mound, in a tropical forest with open heights, was found.
+
+### With the sizes of Tamtoc
+
+The 23 mounds outside the plaza with all their measures, three in each place.
+
+| Ground | Points used | Ground points per m² under trees | Under trees | In the open | Trees against open | |
+| --- | --- | --- | --- | --- | --- | --- |
+| As it was delivered | All | 4.1 | 217 of 589, 37% | 212 of 545, 39% | 95% | Works |
+| | A quarter | 1.0 | 217 of 589, 37% | 213 of 545, 39% | 94% | Works |
+| | A sixteenth | 0.26 | 220 of 589, 37% | 215 of 545, 39% | 95% | Works |
+| Separated again, with a simple program | All | 5.1 | 215 of 589, 37% | 209 of 545, 38% | 95% | Works |
+| | A quarter | 1.3 | 212 of 587, 36% | 212 of 545, 39% | 93% | Works |
+| | A sixteenth | 0.32 | 202 of 584, 35% | 216 of 545, 40% | **87%** | **Does not** |
+
+- **The trees take away little.** In the quarter of the places where they let least through, 11% of the points or fewer on the ground, it found 52 of 150, 35%.
+- **It passes the rule, but by less than the chance.** The difference is 2 points, and with these numbers it could be from 8 fewer to 4 more. A small loss cannot be ruled out.
+- **The 0.5 of phase 4 holds.** It only fails with 0.32 ground points per m² and a simple way to separate the ground.
+
+### The size is what decides
+
+Round mounds, with all the points. This is why it finds only 37% of the ones of Tamtoc.
+
+| Width | Height | Under trees | In the open |
+| --- | --- | --- | --- |
+| 12 m | 0.5 m | 1% | 1% |
+| 12 m | 1 m | 1% | 0% |
+| 12 m | 2 m | 12% | 16% |
+| 20 m | 0.5 m | 61% | 73% |
+| 20 m | 1 m | 90% | 94% |
+| 20 m | 2 m | 97% | 99% |
+| 30 m | 0.5 m | 48% | 59% |
+| 30 m | 1 m | 84% | 91% |
+| 30 m | 2 m | 95% | 96% |
+
+- **The low ones do lose under trees:** with 0.5 m, 11 to 12 points fewer.
+- **The mounds of the plaza of Tamtoc, of 11.5 m on average, would almost all be missed.** The detector asks for 10 m at half the height, and a round mound of 12 m has 8.5. The limits were chosen for the barrows of Stonehenge.
+
+### The marks with no mound
+
+| | Marks per km² |
+| --- | --- |
+| Under trees | 7.1 |
+| In between | 16.5 |
+| In the open | 5.6 |
+| Stonehenge, north half, false marks | 1.1 |
+
+**This is the bad news.** They can be houses, natural rises, or real mounds, because the region has many. [Nobody looked at them](decisions.md#32-what-the-detector-marks-by-itself-there-is-not-looked-at), and where they are was not saved. So the share of false marks in the tropics is not known, and it can be much worse than in Stonehenge.
+
+### What this forest is like
+
+The trees are 11 m high (the middle of the places), and 16.5% of the points reach the ground, between 6 and 32% in most places. In Chiapas it was 4 to 17%. The ground is almost flat, 1.5 degrees. A taller and thicker forest, or one with hills, was not tested.
 
 ## Phase 5: the flight, on paper
 
@@ -218,11 +277,13 @@ That was a research machine. For one that is sold today, [the calculation](fligh
 Nothing is urgent, and the project can end here. To go on, there are two ways, and they can go together:
 
 - **Ask INAH** if a LiDAR of Tamtoc already exists, and which permit a flight needs. The text is in the report. Only the owner can send it.
-- **Test the detector under tropical plants, with data that is already published.** It is what is most needed before paying for any flight, and it needs no permit to fly. There is [one of 2019 in the Middle Usumacinta](sources.md#other-places-that-were-considered). Its terms and its list of known mounds were not checked.
+- **Get a list of known mounds in the tropics,** to measure hits and false marks with real ones and to choose the limits again. INAH has one of Tamtoc. There is also Archaeoscape, of Cambodia, with mounds drawn one by one. It seems to need a signed agreement, and its terms were not read.
 
 ## Not verified
 
-- **How the detector works under tall plants.** Stonehenge has almost none, and phase 4 only removed points that were already classified.
+- **How many real mounds it finds in the tropics.** Phase 6 used invented ones, with a clean shape. In Stonehenge, 13 of the 34 misses were damaged, joined or not round.
+- **What the marks with no mound are** in the Middle Usumacinta. They were not looked at, on purpose.
+- **A forest that is taller, thicker or with hills.**
 - **What the three unknown false marks are.** They are only candidates, and nobody looked at them on the ground.
 - **If it works in another place.** It was tested in one sheet of open grass. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
 - **If the 144 still stand.** The mapping is from 2002, and nobody visited them for this.

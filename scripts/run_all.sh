@@ -4,6 +4,7 @@
 #
 #   scripts/run_all.sh           one or two minutes
 #   scripts/run_all.sh density   also removes points, in about eight minutes
+#   scripts/run_all.sh forest    also tests it under tropical trees, in about ten
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1
@@ -31,5 +32,11 @@ if [ "$1" = density ]; then
     cp reference/density_result.json datos/stonehenge/before.density_result.json
     $python scripts/thin.py
     same density_result.json
+fi
+if [ "$1" = forest ]; then
+    cp reference/forest_result.json datos/stonehenge/before.forest_result.json
+    $python scripts/forest.py check
+    $python scripts/forest.py > /dev/null
+    same forest_result.json
 fi
 $python scripts/build_report.py

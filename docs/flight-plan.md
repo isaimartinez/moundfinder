@@ -60,7 +60,7 @@ Calculated by `scripts/flight_plan.py`, on flat ground. It was not compared with
 | 175 ha, the largest published | 5 | 2.9 h | 10 |
 
 - **There is room to be wrong.** It would still give 0.5 with only 0.06% of the points on the ground. In Chiapas all the points together were 250 to 560 per m², fewer than here, and it would still be enough.
-- **How dense the plants of Tamtoc are is not known.** The share of points that reaches the ground is of Chiapas.
+- **How dense the plants of Tamtoc are is not known.** The share of points that reaches the ground is of Chiapas. In a forest of the Middle Usumacinta, [the trees hid few mounds](STATUS.md#phase-6-under-tropical-trees), and the detector held with a quarter of the points.
 - The time for each turn (15 s) and for each battery (25 min) are assumed. So plan two days of flight and one more for the weather.
 - With tall trees the pilot may lose sight of the drone sooner, and then more places are needed.
 - **The airport of Tamuín is 12 km away.** Closer than 9.2 km would need a special authorization. Other airfields and heliports were not looked for.
@@ -82,7 +82,7 @@ Only then the detector of phase 3 runs, with its limits as they are. The result 
 
 **Before the flight, one thing is missing:** a list with the place of each known mound. The published one has sizes and no coordinates, and the plan of the book has all rights reserved. INAH would have to share its own. It is fixed before anyone sees the LiDAR.
 
-**What to expect:** 25 mounds outside the plaza have a published width. 17 are between 10 and 35 m, which is what the detector looks for. 6 are narrower and 2 wider, so it would miss those 8 even with perfect data. It also misses the long ones. In Stonehenge it found half.
+**What to expect:** 25 mounds outside the plaza have a published width. 17 are between 10 and 35 m, which is what the detector looks for. 6 are narrower and 2 wider, so it would miss those 8 even with perfect data. It also misses the long ones. In Stonehenge it found half. With invented mounds of these same sizes in a tropical forest, it found 37%, and it made about ten marks per km² with no mound. So before a flight, the limits have to be chosen again with known mounds of the region.
 
 ## 4. What happens with the data
 

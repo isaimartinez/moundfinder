@@ -4,7 +4,7 @@ A small test with one question: **can a program find, in public LiDAR data, the 
 
 It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
 
-**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. A drone could give that and much more, but no flight over Tamtoc is legal without INAH: [the plan](docs/flight-plan.md) puts the permits first, and nothing has flown. The details are in [`docs/STATUS.md`](docs/STATUS.md).
+**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. A drone could give that and much more, but no flight over Tamtoc is legal without INAH: [the plan](docs/flight-plan.md) puts the permits first, and nothing has flown. In a real tropical forest, with invented mounds, the trees hid few of them, and the size decided much more. The details are in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
@@ -52,6 +52,16 @@ This one also removes points to measure the density, and takes about eight minut
 scripts/run_all.sh density
 ```
 
+The test under tropical trees downloads 459 MB and takes about ten minutes:
+
+```bash
+.venv/bin/python scripts/forest.py download
+```
+
+```bash
+scripts/run_all.sh forest
+```
+
 Then open `reporte/index.html`. It is in Spanish and works with no connection.
 
 ## Folders
@@ -59,7 +69,7 @@ Then open `reporte/index.html`. It is in Spanish and works with no connection.
 | Where | What |
 | --- | --- |
 | `docs/` | Status, the flight plan, decisions, sources and what went wrong |
-| `reference/` | The known barrows of Stonehenge, the limits of the detector and its result, the published sizes of the mounds of Tamtoc, and the calculated flight |
-| `scripts/` | The checks, the terrain, the detector, the flight and the report |
+| `reference/` | The known barrows of Stonehenge, the limits of the detector and its result, the published sizes of the mounds of Tamtoc, the calculated flight, and the result under trees |
+| `scripts/` | The checks, the terrain, the detector, the flight, the forest and the report |
 | `reporte/` | The page with the maps |
 | `datos/`, `privado/` | Downloads and coordinates. Never in git |

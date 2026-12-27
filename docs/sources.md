@@ -56,8 +56,18 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 
 | What it says | Source |
 | --- | --- |
-| Lidar Survey of Middle Usumacinta Region, Mexico, June 2019 | [doi:10.5069/G95B00NF](https://doi.org/10.5069/G95B00NF), in OpenTopography. Its terms were not checked |
+| Chactún, in Campeche: Maya buildings and platforms drawn one by one. It gives views of the LiDAR and no terrain heights, so the detector cannot use it | [doi:10.6084/m9.figshare.22202395](https://doi.org/10.6084/m9.figshare.22202395). Only its record was read |
+| Archaeoscape, in Cambodia: 31,411 outlines in 888 km², with the terrain. One source says that it needs a signed agreement | [arXiv:2412.05203](https://arxiv.org/abs/2412.05203). Read only through a search engine |
 | Cahokia has more than 100 mounds, and some no longer show in LiDAR | [Cahokia: The Plazas](https://rthunen.domains.unf.edu/prehistoric/cahokia-the-plazas). Read only through a search engine |
+
+## The tropical forest
+
+| What it says | Source | Terms |
+| --- | --- | --- |
+| Lidar Survey of Middle Usumacinta Region, Mexico, flown from 2019-06-09 to 2019-06-18. 943 km², 17.9 points per m². It comes classified. 24 tiles, 459 MB, and the index of tiles. Downloaded on 2026-12-27 | Inomata, T. (2022), National Center for Airborne Laser Mapping. Distributed by OpenTopography. [doi:10.5069/G95B00NF](https://doi.org/10.5069/G95B00NF) | CC BY 4.0 |
+| How it was flown and classified, and its error against 962 points measured on the ground: 0.02 m | [Report of the survey](https://object.cloud.sdsc.edu/v1/AUTH_opentopography/www/metadata/MX19_Inomata_metadata.pdf), 2020 | Only cited |
+| How to download single tiles from the index | OpenTopography, [guide of 2025-11-24](https://opentopography.org/node/3598) | Only cited |
+| The published database of the region has whole sites, not single mounds | Inomata and others, *Nature Human Behaviour* 5, 2021. [doi:10.1038/s41562-021-01218-1](https://doi.org/10.1038/s41562-021-01218-1). The article was searched, and the database was not opened | Only cited |
 
 ## Flying in Mexico
 

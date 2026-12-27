@@ -109,3 +109,17 @@ NOM-107 and the monuments law do not mention drones over archaeological zones. F
 The end of INEGI's rule was almost left unread, because the permit itself was already clear. That part says that a copy of the data has to be given. It is against the first rule of this project.
 
 **Rule:** read what happens after the permit, and not only how to get it.
+
+## Phase 6
+
+### Three groups with exactly the same numbers
+
+The first summary said that the ground had 6.47 points per m² under trees, in between and in the open. The hits were right, but these numbers were all from the last tile: the values were read after the loop had ended. The checks passed, because none of them had two tiles. It was seen because a forest cannot let through the same as a field.
+
+**Rule:** if two groups that have to be different give the same number, the mistake is in the count.
+
+### A list that did not exist
+
+The plan of phase 5 offered this test with a published LiDAR, and said that its list of mounds was not checked. There was none. The test changed to invented mounds, which answers a smaller question, and the first line of the result says it.
+
+**Rule:** before offering a test, check that there is something to compare with.
