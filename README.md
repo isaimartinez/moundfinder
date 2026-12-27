@@ -1,10 +1,25 @@
 # moundfinder
 
+![Relief map of 600 by 600 m of Normanton Down, near Stonehenge. Round barrows are dark red spots, most of them inside a blue ring, which is their ditch. A wide blue band, a small valley, crosses the lower half.](reporte/img/zona1_relieve.jpg)
+
+*Normanton Down, near Stonehenge. Red is higher than the ground around, and blue is lower. LiDAR © Environment Agency, [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Map made by this project.*
+
 A small test with one question: **can a program find, in public LiDAR data, the archaeological mounds that are already known?** And if it can, how dense does that data have to be?
 
 It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
 
-**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. A drone could give that and much more, but no flight over Tamtoc is legal without INAH: [the plan](docs/flight-plan.md) puts the permits first, and nothing has flown. In a real tropical forest, with invented mounds, the trees hid few of them, and the size decided much more. The details are in [`docs/STATUS.md`](docs/STATUS.md).
+| | Second detector, the one to use | First detector |
+| --- | --- | --- |
+| **Known barrows found** | 64 of 104, 61.5% | 64 of 104, 61.5% |
+| **False marks** | 46, 0.97 per km² | 92, 1.93 per km² |
+| **Lowest density that works** | 0.12 ground points per m² | 0.06 ground points per m² |
+
+- **Found and false** are from two sheets next to Stonehenge, 47.6 km², that no detector had seen. By the rule written before, the second is not better, because it had to find more. It is used because it is wrong half as often.
+- **The density** is from Stonehenge, by removing points. The advice is still 0.5, because removing points is the best case. What INEGI declares for Mexico is 0.018 to 0.035.
+- **In tropical forest it was only tested with invented mounds.** They were added by computer to the real LiDAR of a forest in Mexico, with the sizes of Tamtoc. The second detector found 409 of 589 under the trees, 69.4%, with 10.7 marks per km² where no mound was added. **Nobody has measured how many real mounds it finds under trees.**
+- **Nothing has flown.** No flight over Tamtoc is legal without INAH, and [the plan](docs/flight-plan.md) puts the permits first.
+
+The details are in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
