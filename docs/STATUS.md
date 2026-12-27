@@ -1,6 +1,6 @@
 # Status
 
-**Now:** phase 1 is finished, on 2026-12-26, and the project is stopped so the owner can look. **The data of Stonehenge is good enough to continue.** No detector has been written.
+**Now:** phase 2 is finished, on 2026-12-27, and the project is stopped so the owner can look at `reporte/index.html`. **The medium and large barrows of Stonehenge can be seen with the naked eye.** That is the reading of the agent, and the owner has not given theirs. No detector has been written.
 
 The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for any part of the world.
 
@@ -12,10 +12,24 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | --- | --- | --- |
 | **0. Tamtoc: does the data exist?** | The table of products and the smallest mound that shows | Done. [It does not exist](tamtoc.md) |
 | **1. Stonehenge: is the data good enough?** | One LiDAR tile downloaded, its real density, and the reference of known barrows, fixed before any detector. **Stop** | Done. [The data is enough](#phase-1-what-was-measured) |
-| **2. See it** | The terrain, checked with two or three cross sections, and four views side by side in `reporte/index.html`. **Stop** | Next, when the owner says so |
-| **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Not started |
+| **2. See it** | The terrain, checked with two or three cross sections, and four views side by side in `reporte/index.html`. **Stop** | Done. [What it shows](#phase-2-what-can-be-seen) |
+| **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Next, when the owner says so |
 | **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Not started |
 | **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Not started |
+
+## Phase 2: what can be seen
+
+The page has four views side by side (light from four directions, local relief, sky view and slope) in three squares of 600 m, and three cross sections. It opens with no marks, so the eye goes first. A button shows the known barrows.
+
+- **The large and medium ones are clear,** and many show the ditch around them. The local relief is the view where they stand out most.
+- **Many of the small and flat ones cannot be told apart** from the ground.
+- **The filter did not erase the barrows that were cut.** In the sections, the terrain follows the laser points. They are the highest barrow of the south half, the middle one, and the lowest of 10 m or more.
+- **The lowest one has no rise where it was drawn in 2002,** and there is a low rise about 12 m to the east. The drawing may be out of place. It was not checked.
+- **One record can be two mounds.** In Normanton Down, one outline covers a barrow with two tops. A detector can mark both, and phase 3 has to count that as one hit and no false mark.
+
+The terrain is a grid of 1 m. 6.5% of its cells had no ground point and were filled. Hiding 124,918 known cells and filling them again gave a middle error of 1 cm. In holes of 8 m it was 4 cm.
+
+**Only the south half was drawn.** The north half is where the detector is measured, and it has not been looked at.
 
 ## Phase 1: what was measured
 
@@ -84,7 +98,8 @@ That was a research machine. What a drone that can be bought or rented gives was
 
 ## What is needed from the owner
 
-- **To look at these numbers, and say if phase 2 starts.** It needs no more downloads and no more tools.
+- **To open `reporte/index.html` and say if the barrows can be seen.** If they cannot, the project ends here, and that is a valid result.
+- **To say if phase 3 starts.** It needs no more downloads and no more tools.
 - **For phase 5, and with no hurry:** which permit INAH asks for to fly LiDAR over an archaeological zone. It takes time, so it is better to ask early.
 
 ## Not verified

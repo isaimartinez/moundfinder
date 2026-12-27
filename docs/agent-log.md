@@ -65,3 +65,11 @@ The server closed the connection at 169 MB, and it cannot continue a download. T
 The mapping looked complete. Comparing it with the protected list showed 37 records with no barrow drawn. Without that, a detector that found them would have been marked as wrong.
 
 **Rule:** compare a reference with a second source before trusting it.
+
+## Phase 2
+
+### A shade that hid the shape
+
+The first light view was the mean of eight equal lights. They cancel: the ground looked flat, and the steepest sides turned black. No check failed, and it was only found by looking at the picture. It now uses four lights with a weight for each side, tested with a cone of 20 degrees.
+
+**Rule:** look at each picture before believing it, and test it with a shape whose answer is known.

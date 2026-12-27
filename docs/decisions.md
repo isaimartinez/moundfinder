@@ -77,3 +77,13 @@ The owner accepted PDAL. Homebrew could not install it without unlinking `fbthri
 ## 16. The coordinates of these barrows are in git
 
 They come from an official and open list, so the rule about possible sites does not cover them. Any candidate that is not in that list goes in `privado/`.
+
+## 17. The north half is not drawn
+
+The report only has the south half, where the detector is adjusted. Seeing the north half would let the rules be made for it, without wanting to. For the same reason the stone circle is not in the page: it is about 200 m north of the line.
+
+## 18. The page hides the known barrows at first
+
+If the outlines are there from the start, the eye finds a mound inside each one. The owner looks first, and compares after.
+
+The page marks only what is in the official lists. It does not point at anything else, and it has no coordinates.

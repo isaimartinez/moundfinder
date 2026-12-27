@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>moundfinder: el terreno de Stonehenge</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e2e2e2;--s1:#257de0;--s2:#f47230;--mark:#ffd400}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--s1:#338ced;--s2:#e76624}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1360px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.2;margin:0 0 12px}h2{font-size:21px;margin:48px 0 8px}
+p,ul{max-width:74ch;margin:8px 0}.note{color:var(--ink2);font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;position:sticky;top:0;background:var(--page);padding:8px 0;z-index:2}
+button{font:inherit;font-size:15px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--page);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.views{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}figcaption{margin:0 0 6px;font-size:15px}figcaption span{color:var(--ink2);display:block;font-size:14px}
+.pic{position:relative;line-height:0;border-radius:6px;overflow:hidden;background:var(--line)}
+.pic img{width:100%;height:auto;display:block}.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.marks{display:none}.known .marks{display:block}
+.scale{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);margin-top:6px}
+.scale i{height:8px;width:140px;border-radius:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink2);margin:8px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.legend i.l{width:18px;height:2px;border-radius:0;vertical-align:4px;background:var(--ink)}
+.cut{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin:16px 0}
+.cut h3{margin:0;font-size:16px}.cut{overflow-x:auto}.cut svg{width:100%;min-width:760px;height:auto;display:block}
+.cut text{fill:var(--ink2);font-size:12px}
+table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;padding:6px 18px 6px 0;border-bottom:1px solid var(--line)}td{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<h1>¿Se ven los túmulos de Stonehenge?</h1>
+<p><b>Sí: los medianos y grandes se distinguen a simple vista. Muchos de los chicos y aplanados, no.</b> Esa es mi lectura. Falta la tuya, y para eso es esta página.</p>
+<p>Elige una zona y búscalos primero sin ayuda. Después pulsa «Mostrar los túmulos conocidos» y compara.</p>
+
+<section><h2>Las cuatro vistas</h2>
+<div class="bar" id="bar"></div>
+<div class="legend"><span><i style="background:var(--mark)"></i>En pie según el mapa oficial de 2002</span><span><i style="border:2px dashed #888"></i>Otros registros: arrasados, dudosos, muy bajos o hundidos</span></div>
+<div class="views" id="views"></div>
+<p class="note">Cada cuadro mide 600 × 600 m, con el norte arriba y una celda por metro. Si pasas el cursor por una vista, el mismo punto se marca en las otras tres.</p></section>
+
+<h2>Dónde están esas zonas</h2>
+<p>Relieve local de la mitad sur de la carta: 5 km de oeste a este y 2 km de sur a norte.</p>
+<div class="pic"><img src="img/sur_relieve.jpg" alt="Relieve local de la mitad sur, con las tres zonas marcadas"><svg id="map" viewBox="0 0 5000 2000"></svg></div>
+<p class="note">La mitad norte no aparece a propósito. Ahí se medirá el detector en la fase 3, y verla antes haría trampa. Por eso tampoco sale el círculo de piedras, que queda unos 200 m al norte del límite.</p>
+
+<h2>Cortes del terreno</h2>
+<p>Cada corte cruza un túmulo de oeste a este. Los puntos son los rebotes reales del láser en una franja de 2 m, y la línea es el terreno que se usa en los mapas. Si el filtrado hubiera borrado un túmulo, la línea pasaría plana por debajo de los puntos.</p>
+<div class="legend"><span><i style="background:var(--s1)"></i>Puntos de suelo</span><span><i style="background:var(--s2)"></i>Otros puntos: plantas y edificios</span><span><i class="l"></i>Terreno de 1 m</span></div>
+<div id="cuts"></div>
+<p class="note">No los escogí por bonitos: son el que más sobresale de la mitad sur, el de en medio, y el que menos sobresale entre los de 10 m de ancho o más. La altura está exagerada 4 veces.</p>
+<p>En el tercero no hay bulto donde lo dibujaron en 2002, pero sí una loma baja unos 12 m al este. El dibujo podría estar corrido; no lo comprobé.</p>
+
+<h2>Los números de la fase 1</h2>
+<table><thead><tr><th>Ancho del túmulo</th><th>Sobresalen más de 30 cm</th></tr></thead><tbody>
+<tr><td>Menos de 10 m</td><td>1 de 9</td></tr><tr><td>10 a 20 m</td><td>31 de 55</td></tr><tr><td>20 a 30 m</td><td>57 de 60</td></tr><tr><td>30 m o más</td><td>18 de 20</td></tr><tr><td><b>Todos</b></td><td><b>107 de 144</b></td></tr><tr><td>5,000 lugares al azar</td><td>6.4 %</td></tr></tbody></table>
+<p>Es la carta completa, con sus dos mitades, y midiendo donde ya se sabe que hay un túmulo. No es el resultado de un detector.</p>
+
+<h2>Qué tener en cuenta</h2>
+<ul>
+<li>Un bulto sin contorno no es un hallazgo. Puede ser un camino, un cultivo, una obra militar o algo que ya está en otra lista.</li>
+<li>El relieve local achica las alturas de los túmulos más anchos, porque les resta parte de su propia forma. Para medir altura están los cortes.</li>
+<li>Stonehenge es casi todo pasto abierto. Que aquí se vea bien no prueba que se vea en la Huasteca.</li>
+</ul>
+<p class="note">Fuentes: nube de puntos SU14sw, vuelo del 4 de abril de 2021, © Environment Agency. Túmulos: Aerial Investigation Mapping, © Historic England 2026. Ambas con Open Government Licence v3.0. Detalle en docs/sources.md.</p>
+</main>
+<script>
+const D=$data;
+const NS="http://www.w3.org/2000/svg",$$=(s,r=document)=>r.querySelector(s);
+const el=(t,a={},x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};
+const VIEWS=[["luz","Luz desde cuatro direcciones","Sombreado con luz del suroeste al norte. Resalta bordes y taludes.",null],
+["relieve","Relieve local","Quita la forma general del terreno y deja lo que sobresale.",["1 m abajo","1 m arriba","linear-gradient(90deg,#0e3d7e,#338ced,#efefef,#eb6263,#8f1d1e)"]],
+["cielo","Cielo visible","Oscuro donde el terreno alrededor tapa el cielo, como en una zanja.",null],
+["pendiente","Pendiente","Qué tan inclinado está el suelo.",["0°","20° o más","linear-gradient(90deg,#fff,#b6d5f8,#519ced,#1757ac,#0b2a57)"]]];
+const views=$$("#views"),bar=$$("#bar");let zone=0;
+for(const [id,name,text,scale] of VIEWS){const f=document.createElement("figure");
+f.innerHTML=`<figcaption><b>$${name}</b><span>$${text}</span></figcaption><div class="pic"><img width="1200" height="1200"><svg viewBox="0 0 $${D.side} $${D.side}"><g class="marks"></g><circle class="dot" r="6" fill="none" stroke="#00b894" stroke-width="2.5" visibility="hidden"/></svg></div>`+(scale?`<div class="scale">$${scale[0]}<i style="background:$${scale[2]}"></i>$${scale[1]}</div>`:"");
+f.dataset.id=id;views.append(f);
+const p=$$(".pic",f);p.onmousemove=e=>{const b=p.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*D.side,y=(e.clientY-b.top)/b.height*D.side;
+document.querySelectorAll(".dot").forEach(d=>{d.setAttribute("cx",x);d.setAttribute("cy",y);d.setAttribute("visibility",p.contains(d)?"hidden":"visible")})};
+p.onmouseleave=()=>document.querySelectorAll(".dot").forEach(d=>d.setAttribute("visibility","hidden"))}
+function show(i){zone=i;const z=D.zones[i];
+views.querySelectorAll("figure").forEach(f=>{const m=$$("img",f);m.src=`img/zona$${i+1}_$${f.dataset.id}.jpg`;m.alt=$$("b",f).textContent+", "+z.name;
+const g=$$(".marks",f);g.replaceChildren(...z.marks.map(k=>el("circle",{cx:k.x,cy:k.y,r:k.w/2+3,fill:"none",stroke:k.standing?"#ffd400":"#fff","stroke-width":k.standing?2.5:1.8,...(k.standing?{}:{"stroke-dasharray":"4 3"}),style:"paint-order:stroke;filter:drop-shadow(0 0 1px #000)"})))});
+[...bar.querySelectorAll("[data-z]")].forEach((b,j)=>b.setAttribute("aria-pressed",j===i))}
+D.zones.forEach((z,i)=>{const b=document.createElement("button");b.textContent=z.name;b.dataset.z=i;b.onclick=()=>show(i);bar.append(b);
+$$("#map").append(el("rect",{x:z.x,y:z.y,width:D.side,height:D.side,fill:"none",stroke:"#191919","stroke-width":12}));
+$$("#map").append(el("text",{x:z.x+18,y:z.y+D.side-24,"font-size":72,fill:"#191919",stroke:"#fff","stroke-width":14,"paint-order":"stroke","font-family":"system-ui"},z.name))});
+const t=document.createElement("button");t.setAttribute("aria-pressed","false");t.textContent="Mostrar los túmulos conocidos";
+t.onclick=()=>{const on=views.classList.toggle("known");t.setAttribute("aria-pressed",on);t.textContent=on?"Ocultar los túmulos conocidos":"Mostrar los túmulos conocidos"};bar.append(t);show(0);
+const NAMES=["El que más sobresale","El de en medio","El que menos sobresale"];
+D.sections.forEach((s,i)=>{const L=52,W=1200,zs=s.line.map(p=>p[1]),lo=Math.floor(Math.min(...zs))-1,hi=Math.ceil(Math.max(...zs))+3,sx=(W-L-10)/120,sy=sx*4,H=(hi-lo)*sy+44;
+const X=v=>L+(v+60)*sx,Y=v=>10+(hi-v)*sy,box=document.createElement("div");box.className="cut";
+box.innerHTML=`<h3>$${NAMES[i]}: $${s.width} m de ancho, $${s.rise<0.1?"no sobresale":s.rise.toFixed(1)+" m sobre lo que lo rodea"}</h3><p class="note"></p>`;
+const g=el("svg",{viewBox:`0 0 $${W} $${H}`,role:"img","aria-label":`Corte del túmulo $${s.id}`});
+g.append(el("rect",{x:X(-s.width/2),y:10,width:s.width*sx,height:(hi-lo)*sy,fill:"var(--ink)",opacity:.05}));
+g.append(el("text",{x:X(0),y:24,"text-anchor":"middle"},"ancho dibujado en 2002"));
+const step=hi-lo>9?2:1;for(let v=lo;v<=hi;v+=step){g.append(el("line",{x1:L,x2:W-10,y1:Y(v),y2:Y(v),stroke:"var(--line)"}));g.append(el("text",{x:L-8,y:Y(v)+4,"text-anchor":"end"},v+" m"))}
+for(let v=-60;v<=60;v+=20)g.append(el("text",{x:X(v),y:H-14,"text-anchor":v===60?"end":"middle"},v===0?"centro":Math.abs(v)+" m "+(v<0?"al oeste":"al este")));
+let out=0;for(const [k,c] of [["other","var(--s2)"],["ground","var(--s1)"]])for(const p of s[k]){if(p[1]>hi){out++;continue}if(p[1]<lo)continue;g.append(el("circle",{cx:X(p[0]),cy:Y(p[1]),r:3,fill:c,opacity:.75}))}
+g.append(el("path",{d:"M"+s.line.map(p=>X(p[0]).toFixed(1)+" "+Y(p[1]).toFixed(1)).join("L"),fill:"none",stroke:"var(--ink)","stroke-width":2,"stroke-linejoin":"round"}));
+const h=el("line",{y1:10,y2:10+(hi-lo)*sy,stroke:"var(--ink2)",visibility:"hidden"});g.append(h);box.append(g);
+const n=$$("p",box),base=`$${s.ground.length} puntos de suelo y $${s.other.length} de otro tipo`+(out?`; $${out} quedan más arriba del dibujo`:"")+".";n.textContent=base;
+g.onmousemove=e=>{const b=g.getBoundingClientRect(),v=(e.clientX-b.left)/b.width*W;const q=s.line.reduce((a,c)=>Math.abs(X(c[0])-v)<Math.abs(X(a[0])-v)?c:a);h.setAttribute("x1",X(q[0]));h.setAttribute("x2",X(q[0]));h.setAttribute("visibility","visible");n.textContent=`A $${Math.abs(q[0]).toFixed(0)} m al $${q[0]<0?"oeste":"este"} del centro, el terreno está a $${q[1].toFixed(2)} m.`};
+g.onmouseleave=()=>{h.setAttribute("visibility","hidden");n.textContent=base};$$("#cuts").append(box)});
+</script>
+</body>
+</html>
