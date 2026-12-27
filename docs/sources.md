@@ -49,7 +49,8 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 | What it says | Source | Terms |
 | --- | --- | --- |
 | 231 scheduled monuments with "barrow" in their name, between 51.14 and 51.22 N, and 1.74 and 1.90 W. Asked for on 2026-12-26 | National Heritage List for England, [public map service](https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/6) | Open Government Licence. Crown Copyright, Historic England |
-| A terrain model of 1 m and a point cloud for England. Not downloaded yet | [National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme), Environment Agency | Open Government Licence |
+| One outline for each barrow, in the project "Stonehenge World Heritage Site", of 2002. 330 barrows in the sheet. Asked for on 2026-12-26 | Aerial Investigation Mapping, [public map service](https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/HE_AIM_data/FeatureServer). [Report 133/2002](https://historicengland.org.uk/research/results/reports/133-2002), not read | Open Government Licence. Historic England 2026 |
+| Point cloud SU14sw, flown on 2021-04-04. 188.2 MB. sha256 `7c61a5838529bd43387a3fbc6a8b8efe0a6dea6f1386b99c089e0598e8fcb0a6`. Downloaded on 2026-12-26 | National LIDAR Programme, Environment Agency, from [Defra Survey Data Download](https://environment.data.gov.uk/survey) | Open Government Licence, as said in [its record](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) |
 
 ## Other places that were considered
 

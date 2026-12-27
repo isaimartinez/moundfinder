@@ -45,3 +45,23 @@ Listing every sheet of the state in order took more than two minutes and had to 
 A small piece of the English LiDAR was asked for, to check that it exists. The server answered that there were too many requests, and again after a pause. It was not asked a third time, and `STATUS.md` says that it was not verified.
 
 **Rule:** when a server says to wait, stop, and write down what was left unchecked.
+
+## Phase 1
+
+### An installation that touched more than was said
+
+The owner was asked about PDAL "with 15 dependencies". Homebrew also updates what is already installed, and that was not looked at before asking. The first try added 20 packages and updated `abseil`, `protobuf` and `snappy`. That left the `onnx` and `openvino` libraries pointing to files that are not there any more. `ffmpeg` and `watchman` still open.
+
+It also looked finished when it had failed, because the command ended in `| tail`, and the exit code was the one of `tail`.
+
+**Rule:** before asking to install something in the whole system, run `brew install --dry-run` and say what it updates. Never hide the exit code behind a pipe.
+
+### A download that was cut
+
+The server closed the connection at 169 MB, and it cannot continue a download. The script now tries three times and tests the whole ZIP before it accepts it.
+
+### The reference had a hole
+
+The mapping looked complete. Comparing it with the protected list showed 37 records with no barrow drawn. Without that, a detector that found them would have been marked as wrong.
+
+**Rule:** compare a reference with a second source before trusting it.

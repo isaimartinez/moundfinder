@@ -1,0 +1,368 @@
+id,type,evidence,expected,width_m,easting,northing,half,list_entry
+219431,long barrow,earthwork; sub surface deposit,standing,42.0,413746.8,143187.9,measure,1009132
+219438,bowl barrow,earthwork; sub surface deposit,standing,21.8,413144.5,142052.9,measure,1008947
+219444,bowl barrow,earthwork,standing,10.4,410344.4,142239.5,measure,1011044
+219453,bell barrow; pit,cropmark; levelled earthwork; sub surface deposit,doubtful,24.9,413997.6,142279.1,measure,1010331
+219456,bowl barrow; ring ditch,cropmark; earthwork,standing,36.5,414423.8,142895.1,measure,1009134
+219459,pit; round barrow,cropmark; levelled earthwork,doubtful,29.3,414443.4,142798.3,measure,1009135
+219480,bowl barrow,earthwork,standing,20.6,411082.1,144381.0,measure,
+219489,long barrow,earthwork,standing,34.8,412469.3,144382.4,measure,1012167
+219513,bell barrow; bowl barrow; round barrow,earthwork; sub surface deposit,standing,19.1,411056.3,142913.8,measure,1009132
+219558,bowl barrow,earthwork,standing,15.5,411352.7,140999.8,adjust,1009623
+219567,bowl barrow,earthwork,standing,20.7,412224.1,140932.7,adjust,1009624
+219590,long barrow; mound; oval barrow,conjectural evidence; earthwork,doubtful,19.0,411935.4,142164.0,measure,1012384
+219593,bell barrow,earthwork,standing,27.1,411085.3,142757.6,measure,1012395
+219603,bowl barrow,cropmark; earthwork,standing,20.5,414743.0,142225.3,measure,1012128
+219609,bowl barrow,earthwork,standing,13.9,413155.3,143947.4,measure,1009068
+219615,bowl barrow,cropmark; earthwork,flat,4.9,412262.7,143776.5,measure,1009057
+219618,bowl barrow; ring ditch,earthwork,standing,17.8,414099.0,141930.5,adjust,1012127
+219621,bowl barrow,earthwork,standing,30.1,414603.2,141736.2,adjust,
+219624,bowl barrow; garden feature,earthwork; levelled earthwork,flat,6.3,414614.5,141665.6,adjust,
+219630,bowl barrow,earthwork,standing,21.7,413544.7,141374.7,adjust,1012375
+219654,long barrow,earthwork,standing,14.9,411885.8,141286.6,adjust,1009614
+219657,bowl barrow,cropmark; levelled earthwork,flat,23.2,410146.8,144935.5,measure,1012166
+219663,pond barrow,levelled earthwork,hollow,19.9,411644.2,144155.6,measure,1009128
+219669,disc barrow; post hole,cropmark; earthwork,low,80.9,410164.9,143277.4,measure,1010902
+219672,disc barrow; saucer barrow,cropmark; earthwork,low,15.0,411688.4,143819.1,measure,1009059
+219675,bowl barrow,earthwork,standing,24.4,411816.1,143554.3,measure,1009070
+219678,bowl barrow; round barrow,earthwork; sub surface deposit,standing,22.3,411178.4,142839.4,measure,1012377
+219687,disc barrow,earthwork,low,54.8,412010.8,141985.6,adjust,1012385
+219690,bell barrow,earthwork,standing,21.7,412425.9,142172.3,measure,1012386
+219693,long barrow,earthwork; sub surface deposit,standing,24.2,411542.8,141754.7,adjust,1008953
+219699,long barrow,earthwork,standing,26.1,410405.8,141186.2,adjust,1010830
+219702,long barrow,earthwork,standing,32.7,410793.3,140159.3,adjust,1010863
+219705,long barrow,earthwork; sub surface deposit,standing,10.5,411406.1,141065.7,adjust,1009621
+219708,bell barrow; bowl barrow,earthwork,standing,26.5,410136.7,142389.2,measure,1011040
+219717,pond barrow,earthwork,hollow,32.6,410232.3,142155.2,measure,1011041
+219723,bowl barrow,cropmark; earthwork,flat,30.8,410819.7,141357.2,adjust,1010831
+219729,bowl barrow; grave<null>,earthwork; sub surface deposit,flat,14.6,411118.1,141625.6,adjust,1010832
+219732,bell barrow,earthwork; sub surface deposit,standing,29.4,411502.5,141611.2,adjust,1012370
+219741,bowl barrow,earthwork,standing,14.7,412602.9,141552.2,adjust,1012371
+219744,bowl barrow,cropmark; earthwork; sub surface deposit,standing,8.8,413026.1,142377.8,measure,1008946
+219747,bowl barrow; enclosure; round barrow,earthwork; sub surface deposit,standing,19.3,413284.3,142648.7,measure,1008948
+219759,round barrow,cropmark; levelled earthwork,flat,18.9,413816.3,142271.3,measure,1010140
+219771,round barrow,cropmark,flat,7.5,414339.5,142247.8,measure,1009143
+219783,bowl barrow; ring ditch,cropmark; levelled earthwork; sub surface deposit,flat,7.8,413665.9,142013.4,measure,1012129
+219796,bowl barrow,cropmark; earthwork,standing,13.4,412535.4,141162.8,adjust,1010330
+219806,bowl barrow,cropmark; earthwork,flat,17.2,410382.6,142383.4,measure,1011043
+219847,pond barrow; ritual shaft; well,earthwork; sub surface deposit,hollow,8.4,410862.9,141473.7,adjust,1010833
+219872,round barrow,cropmark,flat,34.6,413605.5,140571.1,adjust,
+219878,round barrow,cropmark,flat,29.4,413141.1,140692.1,adjust,1014147
+219896,round barrow,cropmark,flat,60.2,414431.4,142609.2,measure,1009150
+219917,round barrow,cropmark,flat,5.5,413919.3,142267.0,measure,
+219935,round barrow,cropmark,flat,14.7,410975.9,140155.6,adjust,1010863
+219974,non antiquity; round barrow,cropmark; uncertain evidence,doubtful,20.6,410358.0,144197.6,measure,
+219977,causewayed ring ditch; round barrow,cropmark; sub surface deposit,flat,11.0,413225.6,142704.1,measure,
+219986,non antiquity; round barrow,cropmark,flat,17.0,414844.8,142519.4,measure,
+219992,round barrow,cropmark; sub surface deposit,flat,16.5,412953.8,142478.2,measure,
+219998,ditch; round barrow,conjectural evidence; cropmark,flat,43.3,411018.7,140031.9,adjust,
+220001,round barrow,cropmark,flat,15.4,413818.3,143039.0,measure,1009147
+220008,disc barrow,cropmark,low,9.1,410818.6,144828.8,measure,1009058
+220009,round barrow,cropmark; earthwork,standing,50.8,410051.6,144331.4,measure,
+220012,cove; pit defined enclosure; round barrow,cropmark; sub surface deposit,flat,15.0,413677.1,143002.8,measure,
+848833,bowl barrow; round barrow,earthwork,standing,24.0,413234.3,143249.4,measure,
+858715,bowl barrow,earthwork; sub surface deposit,standing,15.1,413551.1,143703.6,measure,1009067
+858720,bowl barrow,earthwork; sub surface deposit,standing,15.9,413566.8,143700.3,measure,1009067
+858724,bowl barrow; cist,earthwork; sub surface deposit,standing,14.2,413581.3,143693.9,measure,1009067
+858726,bowl barrow; cist,earthwork; sub surface deposit,standing,28.3,413627.0,143694.7,measure,1009067
+858731,bowl barrow,earthwork; sub surface deposit,standing,17.8,413521.3,143683.7,measure,1009067
+858733,bowl barrow,cropmark; levelled earthwork,doubtful,18.5,413552.2,143678.1,measure,1009067
+858736,bowl barrow,earthwork; sub surface deposit,standing,15.7,413541.9,143622.7,measure,1009067
+858738,bowl barrow; pit; ring ditch,cropmark; levelled earthwork,doubtful,14.9,413566.3,143614.4,measure,1009067
+858740,pond barrow,cropmark; earthwork,hollow,24.4,413522.9,143648.1,measure,1009067
+858903,bowl barrow; platform barrow,earthwork,standing,24.9,412997.5,141451.5,adjust,1012373
+858907,bowl barrow,earthwork,standing,26.5,412964.0,141395.3,adjust,1012374
+858911,bowl barrow,earthwork,flat,56.9,412884.3,141318.2,adjust,1012391
+858917,bowl barrow,cropmark; levelled earthwork,flat,19.9,412842.9,141347.3,adjust,1012391
+858942,bowl barrow; chalk pit; pond barrow,cropmark; destroyed monument; documentary evidence,hollow,23.4,412723.0,143394.9,measure,
+858943,bowl barrow; non antiquity,cropmark; destroyed monument,flat,5.0,412762.8,143413.6,measure,
+858945,bowl barrow; feature,cropmark; destroyed monument; sub surface deposit,flat,6.2,412803.7,143406.9,measure,1009072
+858946,bowl barrow; chalk pit; pond barrow,destroyed monument; documentary evidence; earthwork; uncertain evidence,hollow,15.5,412818.2,143296.5,measure,
+858953,bowl barrow; pit,levelled earthwork; sub surface deposit,flat,20.3,413969.6,142271.4,measure,1010331
+858960,pit; round barrow,cropmark,flat,61.3,414457.1,142755.6,measure,1009135
+858962,bowl barrow,cropmark; levelled earthwork,doubtful,19.1,414144.1,142346.5,measure,
+858993,disc barrow,earthwork,low,54.8,410719.9,144343.7,measure,
+859050,bowl barrow,destroyed monument,doubtful,17.6,410786.9,144336.9,measure,
+859077,bowl barrow,destroyed monument; sub surface deposit,doubtful,23.4,410858.1,144322.3,measure,
+859112,bell barrow; bowl barrow,levelled earthwork; sub surface deposit,doubtful,15.6,410399.7,144260.7,measure,1012169
+859135,disc barrow,earthwork,low,24.3,410506.2,144310.4,measure,1012170
+859213,bell barrow,earthwork,standing,28.4,410597.3,144348.3,measure,1012170
+859221,disc barrow,earthwork,low,23.2,410478.9,144378.8,measure,1012170
+859223,disc barrow,earthwork,low,41.4,410548.0,144401.1,measure,1012170
+870251,bowl barrow,cropmark; earthwork,standing,25.6,411493.2,144166.0,measure,1009125
+870254,bowl barrow,cropmark; levelled earthwork,doubtful,8.2,411516.3,144210.4,measure,1009125
+870283,bowl barrow,earthwork; sub surface deposit,standing,22.6,412206.9,143652.5,measure,1009062
+870288,bowl barrow; saucer barrow,cropmark,doubtful,25.2,412159.9,143633.7,measure,1009062
+870293,bowl barrow; grave; pit,cropmark; sub surface deposit,flat,15.2,412141.7,143592.3,measure,1009062
+870296,saucer barrow,earthwork,low,18.7,412113.3,143562.2,measure,1009062
+870300,saucer barrow,earthwork,low,43.4,412133.6,143532.6,measure,1009062
+870303,bowl barrow,earthwork; sub surface deposit,standing,21.7,412246.0,143598.0,measure,
+870314,bowl barrow; grave,earthwork; sub surface deposit,standing,19.8,412143.0,143324.8,measure,1009063
+870316,bowl barrow,earthwork,standing,18.3,412158.5,143347.2,measure,1009063
+870318,bowl barrow; pit,earthwork; sub surface deposit,standing,17.2,412175.0,143369.6,measure,1009063
+870325,bell barrow; bowl barrow; round barrow<null>,levelled earthwork; sub surface deposit,flat,10.4,411007.7,142926.2,measure,1009132
+870329,bell barrow,earthwork,doubtful,34.0,410049.1,142382.5,measure,1011039
+870341,bowl barrow,cropmark; levelled earthwork,doubtful,13.5,410315.2,143141.1,measure,1010903
+870349,bowl barrow,cropmark; levelled earthwork,doubtful,15.1,410372.7,143111.1,measure,1010894
+870358,disc barrow; saucer barrow,cropmark; levelled earthwork,low,31.8,410401.4,143094.3,measure,1010894
+870372,bowl barrow; platform barrow; saucer barrow,earthwork; sub surface deposit,doubtful,22.2,410082.2,141626.1,adjust,1012368
+870374,pond barrow,earthwork,hollow,16.2,410105.1,141650.7,adjust,1012368
+870384,bell barrow,earthwork; sub surface deposit,standing,25.5,410125.0,141676.7,adjust,1012368
+870392,bell barrow; tree trunk coffin,earthwork; sub surface deposit,standing,27.9,410164.5,141709.1,adjust,1012368
+870405,bowl barrow; cairn,earthwork; sub surface deposit,standing,6.1,410213.4,141765.6,adjust,1012368
+870411,bowl barrow; saucer barrow,earthwork,doubtful,13.9,410231.5,141789.6,adjust,1012368
+870415,bowl barrow,earthwork,standing,19.3,410236.6,141819.7,adjust,1012368
+870419,bell barrow; bowl barrow,earthwork; sub surface deposit,standing,26.2,410266.4,141837.6,adjust,1012368
+870427,bell barrow; bowl barrow; coffin,earthwork; sub surface deposit,standing,19.0,410298.0,141875.9,adjust,1012368
+870444,bell barrow; bowl barrow,earthwork; sub surface deposit,standing,24.6,410328.9,141919.0,adjust,1012368
+870445,bowl barrow,earthwork,standing,19.4,410208.0,141803.8,adjust,1012368
+870446,pond barrow,earthwork,hollow,28.6,410175.5,141816.5,adjust,1012368
+870447,bowl barrow,earthwork; sub surface deposit,standing,28.0,410161.1,141783.5,adjust,1012368
+870450,disc barrow,earthwork,low,46.2,410115.9,141784.4,adjust,1012368
+870457,disc barrow,earthwork; sub surface deposit,low,19.0,410092.7,141737.8,adjust,1012368
+870462,bowl barrow,earthwork,standing,14.7,410070.9,141699.9,adjust,1012368
+870465,bowl barrow,earthwork; sub surface deposit,standing,10.2,410058.2,141691.9,adjust,
+931895,round barrow,cropmark,flat,13.0,414414.3,143014.7,measure,1021348
+931923,bowl barrow,earthwork,standing,22.8,413132.2,143982.4,measure,1009068
+932106,bowl barrow; pit,cropmark; destroyed monument; sub surface deposit,flat,20.3,413128.8,144058.2,measure,1009068
+932201,round barrow,cropmark,flat,14.0,414247.6,142271.6,measure,1009151
+932204,bowl barrow,cropmark,flat,24.1,414158.8,142310.9,measure,1014088
+932218,bowl barrow,cropmark; earthwork,standing,13.5,414700.9,142282.1,measure,1009142
+932231,bowl barrow,cropmark; levelled earthwork,flat,25.7,413968.8,141943.0,adjust,1012131
+932234,round barrow,cropmark,flat,18.3,413909.0,141901.7,adjust,1012130
+932387,bowl barrow; hengiform monument,conjectural evidence; cropmark; earthwork,doubtful,20.8,414335.5,140153.0,adjust,1015026
+932397,bowl barrow; oval barrow,earthwork,standing,21.4,414304.3,140210.8,adjust,1015026
+932441,round barrow,cropmark,flat,32.8,413168.1,140719.9,adjust,1014147
+932458,bowl barrow,cropmark,flat,36.8,413549.5,141416.5,adjust,1012375
+932555,bowl barrow,earthwork,standing,14.6,413448.9,142027.7,measure,1012420
+932559,bell barrow; bowl barrow,earthwork,standing,28.7,413450.0,142107.5,measure,1012381
+932566,bell barrow; bowl barrow,earthwork,standing,30.9,413443.1,142160.4,measure,1012381
+932576,bowl barrow,earthwork,standing,31.5,413437.9,142218.2,measure,1012381
+932589,bowl barrow,earthwork,standing,36.5,413452.0,142284.4,measure,1012381
+932595,bell barrow; bowl barrow,earthwork,standing,33.2,413460.8,142342.0,measure,1012381
+932642,bell barrow; bowl barrow,earthwork,standing,29.4,413472.8,142391.9,measure,1012381
+932650,bowl barrow,earthwork,standing,20.2,413474.8,142636.4,measure,1012367
+932662,bowl barrow,earthwork,standing,31.8,413488.7,142734.0,measure,1012378
+932665,bowl barrow,earthwork,standing,26.5,413572.7,142802.1,measure,1012379
+932671,round barrow,cropmark,flat,26.8,413605.1,142822.5,measure,1012379
+932672,bowl barrow,earthwork,standing,19.7,413643.4,142866.3,measure,1012379
+932675,bowl barrow,earthwork,standing,25.1,413714.8,142944.0,measure,1012380
+932676,bowl barrow; pit,cropmark,flat,23.7,413763.2,142985.9,measure,1009148
+932707,bowl barrow; grave; pit,cropmark; levelled earthwork; sub surface deposit,flat,17.3,413778.1,142253.1,measure,1010140
+932714,bowl barrow; disc barrow; grave; pit,conjectural evidence; earthwork; sub surface deposit,flat,11.7,413734.1,142233.5,measure,1010140
+932882,bowl barrow,cropmark; earthwork,doubtful,17.9,412078.7,140392.4,adjust,1010871
+932892,bowl barrow,earthwork,doubtful,21.6,412098.6,140459.7,adjust,1010872
+932994,bowl barrow,cropmark; earthwork,flat,14.4,412202.4,140469.4,adjust,1010880
+933002,bowl barrow,cropmark; earthwork,flat,17.4,412214.2,140490.5,adjust,1010880
+933039,bell barrow,earthwork,standing,31.7,412206.7,140885.9,adjust,1009624
+933042,bowl barrow,earthwork,standing,32.7,412169.0,140751.3,adjust,1009625
+933081,bowl barrow,earthwork,standing,23.5,412129.2,141213.8,adjust,1009614
+933084,bowl barrow,earthwork; sub surface deposit,standing,29.7,412184.2,141194.3,adjust,1009614
+933086,disc barrow,earthwork,low,25.3,412236.4,141177.1,adjust,1009614
+933091,disc barrow,earthwork,low,27.3,412282.0,141166.0,adjust,1009614
+933092,disc barrow; saucer barrow,earthwork,low,49.3,412317.9,141157.4,adjust,1009614
+933093,bell barrow; bowl barrow,earthwork,standing,26.1,412352.7,141138.9,adjust,1009614
+933099,bell barrow; bowl barrow,earthwork,standing,28.1,412303.1,141120.9,adjust,1009614
+933100,disc barrow,cropmark; earthwork; levelled earthwork,low,58.7,412429.1,141154.1,adjust,1009615
+933132,bowl barrow,earthwork,standing,16.0,412943.8,141862.1,adjust,1012372
+933138,bowl barrow,earthwork; sub surface deposit,standing,18.3,412952.4,141847.2,adjust,1012372
+933141,bell barrow; bowl barrow,earthwork; sub surface deposit,standing,19.0,412968.3,141818.3,adjust,1012372
+933186,bowl barrow,cropmark; levelled earthwork; sub surface deposit,flat,28.3,411889.3,142093.0,measure,1012387
+933191,bowl barrow,cropmark; earthwork,flat,37.5,411983.6,142087.4,measure,1012383
+933195,bowl barrow,documentary evidence; earthwork,standing,30.9,412006.8,142124.1,measure,1012383
+933199,bowl barrow; long barrow,cropmark; earthwork; sub surface deposit,flat,11.3,412024.4,142101.7,measure,1012383
+933204,bowl barrow,earthwork,standing,19.1,412053.0,142142.6,measure,1012383
+933206,bowl barrow,cropmark; levelled earthwork,flat,24.5,412072.0,142113.2,measure,1012383
+937182,bowl barrow; non antiquity,conjectural evidence; cropmark; destroyed monument,flat,14.5,411101.0,144385.9,measure,
+937710,bowl barrow,earthwork,standing,12.3,411732.7,144094.6,measure,1008943
+937766,bowl barrow,earthwork,standing,16.3,411762.2,144101.4,measure,1008943
+937768,bowl barrow,earthwork,standing,12.9,411908.2,144100.4,measure,1008943
+937778,bowl barrow,earthwork,standing,9.0,411924.4,144094.2,measure,1008943
+937980,bowl barrow,earthwork,standing,8.7,411932.6,144090.0,measure,1008943
+937987,bell barrow; bowl barrow,earthwork,standing,19.1,411784.0,144092.2,measure,1008943
+938257,bowl barrow,earthwork,standing,19.2,411806.1,144090.9,measure,1008943
+938260,bowl barrow,earthwork,standing,14.1,411831.3,144052.9,measure,1008943
+938261,bowl barrow,earthwork,standing,14.5,411825.2,144088.2,measure,1008943
+939087,bowl barrow,earthwork,standing,16.7,411998.7,144089.7,measure,1008944
+939091,bowl barrow; saucer barrow,earthwork; sub surface deposit,doubtful,43.7,411788.9,144117.2,measure,1008943
+939097,saucer barrow,earthwork; sub surface deposit,low,27.2,411841.9,144118.4,measure,1008943
+939101,disc barrow,earthwork; sub surface deposit,low,26.4,411881.4,144102.3,measure,1008943
+939111,disc barrow; pit,earthwork; sub surface deposit,low,29.3,411807.9,144060.6,measure,1008943
+942659,bowl barrow; round barrow,cropmark; earthwork,standing,10.1,411527.7,142788.0,measure,1012400
+942661,bowl barrow; causewayed ring ditch; hengiform monument; pit circle; round barrow; timber circle,conjectural evidence; cropmark; earthwork; sub surface deposit,doubtful,14.7,411469.4,142679.0,measure,1012399
+942662,bell barrow; bowl barrow; causewayed ring ditch; coffin; mortuary house; round barrow,earthwork; sub surface deposit,standing,28.0,411427.1,142729.8,measure,1012398
+942672,bowl barrow; round barrow,earthwork; sub surface deposit,standing,14.7,411300.9,142742.9,measure,1012397
+942674,bowl barrow,earthwork,standing,18.1,411237.4,142734.6,measure,1012396
+942691,bell barrow; circular platform; ring ditch; round barrow,earthwork,standing,25.5,412028.9,142782.3,measure,1012586
+942696,bell barrow; round barrow,earthwork; sub surface deposit,standing,18.8,411971.8,142787.1,measure,1012586
+942703,bell barrow; pit; round barrow,earthwork; sub surface deposit,standing,26.2,411856.3,142781.6,measure,1012401
+942705,bell barrow; round barrow,earthwork,standing,18.7,411800.6,142777.5,measure,1012401
+942709,bell barrow; round barrow,earthwork,standing,17.7,411767.1,142781.7,measure,1012401
+942712,bowl barrow; round barrow; saucer barrow,earthwork,doubtful,25.7,411702.8,142790.0,measure,1012401
+942722,bowl barrow,earthwork; sub surface deposit,standing,26.7,411541.9,141861.4,adjust,1012369
+942724,bowl barrow,earthwork; sub surface deposit,standing,26.8,411552.3,141825.4,adjust,1012369
+942726,bowl barrow,levelled earthwork; sub surface deposit,doubtful,10.4,411571.0,141823.8,adjust,1012369
+942923,disc barrow,earthwork,low,66.8,411391.7,141416.2,adjust,1009617
+942927,bowl barrow,earthwork,standing,14.5,411408.0,141473.7,adjust,1009617
+943053,disc barrow,earthwork,low,33.8,411548.7,141312.1,adjust,1009618
+943057,disc barrow,earthwork; sub surface deposit,low,29.0,411579.3,141245.5,adjust,1009618
+943060,bowl barrow,earthwork; sub surface deposit,standing,45.3,411645.8,141259.6,adjust,1009618
+943061,bowl barrow,earthwork,standing,46.8,411763.4,141260.5,adjust,1009614
+943168,bowl barrow,earthwork; sub surface deposit,standing,24.9,411791.7,141237.1,adjust,1009614
+943176,bell barrow,earthwork,standing,22.3,411818.1,141322.1,adjust,1009614
+943178,bowl barrow,earthwork,standing,17.3,411856.8,141320.2,adjust,1009614
+943179,bowl barrow; ring ditch,cropmark; earthwork,standing,13.0,411853.6,141276.3,adjust,1009614
+943180,bowl barrow,cropmark; earthwork,doubtful,12.3,411910.4,141347.0,adjust,1009614
+943183,bell barrow; bowl barrow,earthwork,standing,26.1,411917.6,141310.5,adjust,1009614
+943184,bell barrow; bowl barrow,earthwork,standing,13.0,411985.7,141294.8,adjust,1009614
+943186,disc barrow,earthwork; sub surface deposit,low,30.4,411929.9,141261.7,adjust,1009614
+943187,bell barrow,earthwork,standing,31.1,412027.2,141239.9,adjust,1009614
+943188,bell barrow,earthwork,standing,27.0,412087.2,141224.1,adjust,1009614
+943199,bowl barrow,earthwork,standing,8.0,411307.2,141061.8,adjust,1009622
+943209,bowl barrow,earthwork; sub surface deposit,standing,25.0,411780.9,141085.9,adjust,1009619
+943220,bowl barrow,earthwork,standing,22.6,411679.9,141031.7,adjust,1009620
+943221,bowl barrow,earthwork,standing,10.9,411694.4,141020.7,adjust,1009620
+943223,bowl barrow,earthwork,standing,23.2,411710.0,141011.8,adjust,1009620
+943238,bowl barrow; ditch; enclosure,cropmark; levelled earthwork; sub surface deposit; uncertain evidence,flat,5.7,411484.4,140465.9,adjust,
+943253,bowl barrow; grave,cropmark; earthwork; sub surface deposit,standing,8.6,411458.0,140446.5,adjust,
+943285,bowl barrow,cropmark; levelled earthwork,doubtful,6.8,411463.4,140416.2,adjust,
+943304,bowl barrow; grave,levelled earthwork; sub surface deposit,doubtful,15.8,411546.0,140435.3,adjust,
+943342,bowl barrow,cropmark; earthwork,flat,25.0,410749.5,140236.8,adjust,1010863
+943351,bowl barrow; pit,earthwork; sub surface deposit,standing,12.1,410776.0,140224.8,adjust,1010863
+943395,bowl barrow; pit,earthwork; sub surface deposit,standing,12.3,410785.7,140216.5,adjust,1010863
+943403,bowl barrow,earthwork; sub surface deposit,standing,29.2,410819.2,140196.6,adjust,1010863
+943408,bell barrow; bowl barrow,earthwork,standing,24.2,410869.8,140292.1,adjust,1010863
+943410,bowl barrow; cist,earthwork; sub surface deposit,standing,37.5,410907.9,140277.9,adjust,1010863
+943423,bell barrow; bowl barrow,earthwork,standing,28.3,410955.8,140247.0,adjust,1010863
+943428,bowl barrow,earthwork; sub surface deposit,standing,23.7,410988.1,140250.0,adjust,1010863
+943434,bowl barrow,earthwork,standing,24.6,411051.8,140287.6,adjust,1010863
+943457,bell barrow; bowl barrow,earthwork,standing,23.8,411011.5,140213.1,adjust,1010863
+943473,bell barrow; bowl barrow,earthwork,standing,30.0,411039.5,140152.4,adjust,1010863
+943481,bowl barrow,earthwork,standing,33.7,410974.0,140097.2,adjust,1010863
+943485,bell barrow,earthwork,standing,27.5,411063.4,140069.6,adjust,1010863
+943488,bowl barrow,cropmark; levelled earthwork,flat,35.0,411059.2,140106.4,adjust,1010863
+943503,bowl barrow; pit,levelled earthwork; sub surface deposit,doubtful,8.1,410764.1,140207.4,adjust,1010863
+943514,bowl barrow,cropmark; levelled earthwork,doubtful,5.7,410753.3,140218.0,adjust,1010863
+943516,disc barrow,earthwork,low,39.4,411005.7,140365.9,adjust,1010863
+943517,disc barrow,earthwork,low,25.5,411045.6,140372.4,adjust,1010863
+943650,bowl barrow,earthwork,standing,17.0,410869.3,140169.5,adjust,1010863
+943651,pit; round barrow,cropmark; earthwork; sub surface deposit,standing,7.3,410768.4,140236.5,adjust,1010863
+943653,bowl barrow,cropmark; levelled earthwork,flat,38.7,410513.9,141132.3,adjust,1010834
+943678,bowl barrow,cropmark; earthwork,doubtful,18.5,410527.2,141172.8,adjust,1010834
+943682,bowl barrow,cropmark; earthwork,standing,16.2,410532.8,141129.3,adjust,1010834
+943685,pond barrow,cropmark,hollow,19.9,410518.6,141112.1,adjust,1010834
+943687,bowl barrow,cropmark; earthwork,standing,8.7,410893.6,141290.0,adjust,1013812
+948791,bowl barrow,earthwork; sub surface deposit,standing,27.7,410314.9,143460.7,measure,1010901
+948798,bowl barrow,cropmark; earthwork; sub surface deposit,standing,19.2,410237.0,143447.2,measure,1010900
+948800,bowl barrow,earthwork,standing,20.9,410130.4,143453.7,measure,1010898
+948807,bowl barrow; timber circle,cropmark; sub surface deposit,flat,19.4,410033.2,143413.3,measure,1010897
+948813,bell barrow,earthwork; sub surface deposit,standing,24.4,410180.0,143459.9,measure,1010899
+952415,bowl barrow,earthwork,flat,6.1,410250.3,144646.3,measure,
+952465,disc barrow,levelled earthwork,low,8.3,410297.2,144641.6,measure,1009124
+952727,disc barrow,earthwork,low,92.3,410359.3,144666.3,measure,1009124
+954896,bowl barrow,cropmark; levelled earthwork,flat,21.0,410159.8,144949.5,measure,1012166
+959952,bowl barrow,cropmark,flat,38.1,414221.5,141796.7,adjust,1012132
+960374,pond barrow,cropmark,hollow,21.7,414420.1,142972.9,measure,
+962721,round barrow,cropmark,flat,13.0,410099.6,144229.2,measure,
+962724,round barrow,cropmark,flat,22.8,410067.0,144282.3,measure,
+962726,long barrow,cropmark,flat,17.0,414179.0,141943.0,adjust,
+1059858,barrow,cropmark,flat,27.2,410098.3,141028.8,adjust,1011046
+1059879,henge; non antiquity; ring ditch; round barrow,cropmark; sub surface deposit,flat,16.7,410020.6,141121.2,adjust,1021349
+1059892,round barrow,cropmark; earthwork,standing,9.0,411067.4,140904.7,adjust,
+1066506,round barrow,cropmark,flat,19.1,413521.7,141537.4,adjust,
+1066509,bowl barrow; chalk pit,conjectural evidence; earthwork,doubtful,23.6,412181.3,140623.3,adjust,
+1068911,round barrow,cropmark,flat,18.1,414171.9,143061.3,measure,1009145
+1069293,long barrow,cropmark,flat,22.5,414644.9,143247.7,measure,1009130
+1069725,bowl barrow; non antiquity,cropmark,flat,13.7,414543.7,142442.9,measure,
+1100826,round barrow,cropmark,flat,10.7,412194.9,140457.4,adjust,1010880
+1100834,round barrow,cropmark,flat,9.2,412205.1,140480.2,adjust,1010880
+1100835,round barrow,cropmark,flat,13.5,412223.4,140504.7,adjust,
+1100839,round barrow,cropmark,flat,13.2,412229.7,140484.0,adjust,1010880
+1119299,long barrow,cropmark,flat,19.0,410102.7,140906.1,adjust,
+1119310,oval barrow; round barrow,cropmark,flat,8.2,410772.0,140213.6,adjust,1010863
+1119315,ditch; mound; round barrow,cropmark,flat,7.9,410796.1,140689.1,adjust,
+1119431,cultivation marks; non antiquity; ring ditch; round barrow,cropmark; earthwork,flat,5.8,411537.0,142770.8,measure,1012400
+1119671,bowl barrow; causewayed ring ditch; round barrow,cropmark; earthwork,flat,18.7,411742.4,142553.1,measure,
+1120022,round barrow,cropmark,flat,15.4,412844.9,141297.4,adjust,1012391
+1120399,non antiquity; round barrow; saucer barrow,cropmark,doubtful,28.5,412172.1,143707.6,measure,1009071
+1120853,round barrow,cropmark,flat,21.0,413111.9,140716.6,adjust,
+1121131,round barrow; site,cropmark,flat,22.4,414292.8,140106.9,adjust,
+1121135,enclosure; round barrow,conjectural evidence; cropmark,flat,14.7,414326.5,140190.2,adjust,1015026
+1121138,pit; round barrow,cropmark,flat,24.5,414606.4,140211.2,adjust,
+1121139,round barrow,cropmark,flat,23.3,414635.1,140169.8,adjust,
+1121140,ring ditch; round barrow,conjectural evidence; cropmark,flat,9.5,414655.1,140157.7,adjust,
+1122292,pit; round barrow,cropmark,flat,41.1,414646.8,140203.9,adjust,
+1122294,round barrow,cropmark,flat,16.9,414675.6,140183.0,adjust,
+1122295,enclosure; long barrow; round barrow,cropmark,flat,10.4,414696.1,140184.1,adjust,
+1122298,round barrow,cropmark,flat,7.7,414965.7,140136.7,adjust,
+1363310,round barrow,cropmark,flat,15.8,414198.7,141936.7,adjust,
+1363333,enclosure; non antiquity; round barrow,cropmark,flat,28.9,414149.9,140991.6,adjust,
+1363335,enclosure; non antiquity; round barrow,cropmark,flat,37.0,414160.0,140941.1,adjust,
+1363349,round barrow,cropmark,flat,23.9,414279.2,140043.8,adjust,
+1363356,non antiquity; round barrow,cropmark,flat,23.0,414713.0,140335.9,adjust,
+1363365,round barrow,cropmark,flat,13.8,412231.3,140516.2,adjust,
+1363368,round barrow,cropmark,flat,23.8,412354.0,141097.3,adjust,
+1363370,ditch; mound; round barrow,cropmark,flat,6.4,411281.7,140451.3,adjust,1010863
+1363381,mound; round barrow,cropmark,flat,6.4,411459.1,140468.0,adjust,
+1363592,enclosure; round barrow,cropmark,flat,53.5,414957.2,143729.5,measure,1009133
+1363619,enclosure; hut circle; round barrow,cropmark,flat,3.7,414977.3,143252.1,measure,1009133
+1363703,enclosure; pit; square barrow,cropmark,flat,2.7,414904.3,143202.3,measure,1009133
+1363705,enclosure; pit; square barrow,cropmark,flat,8.3,414918.8,143191.5,measure,1009133
+1363707,enclosure; pit; square barrow,cropmark,flat,12.3,414740.2,143121.3,measure,
+1366713,ditch; round barrow,cropmark,flat,46.0,411087.9,140022.4,adjust,
+1366880,mound; round barrow,cropmark,flat,7.2,410736.2,140237.7,adjust,1010863
+1536133,round barrow,cropmark,flat,12.4,414405.9,142658.8,measure,
+1603617,barrow,cropmark,flat,16.0,410004.3,142786.9,measure,
+1603643,round barrow,cropmark,flat,17.6,412470.4,141982.0,adjust,
+1603646,round barrow,cropmark,flat,24.5,412595.4,141712.6,adjust,
+1603648,round barrow,earthwork,standing,15.7,411581.2,140479.3,adjust,
+1603667,round barrow,cropmark,flat,12.0,412855.3,142801.4,measure,
+1603669,round barrow,cropmark,flat,14.7,414422.2,142679.0,measure,
+1603678,round barrow,cropmark,flat,12.8,412628.1,141978.0,adjust,
+1603684,round barrow,cropmark,flat,38.6,413052.9,141878.5,adjust,
+1603691,round barrow,earthwork,standing,26.0,413099.6,141882.3,adjust,
+1603693,round barrow,earthwork,doubtful,34.4,413132.0,141884.8,adjust,
+1603703,barrow,cropmark,flat,33.4,411287.3,142026.4,measure,
+1603704,round barrow,cropmark,flat,12.1,413853.7,141976.7,adjust,
+1603713,barrow,cropmark,flat,15.1,413770.9,142778.2,measure,
+1603718,round barrow,cropmark,flat,9.9,414286.2,142327.9,measure,
+1603738,round barrow,cropmark,flat,6.0,413513.3,141189.2,adjust,
+1605091,round barrow,cropmark,flat,10.9,412454.3,141828.4,adjust,
+1605093,round barrow,cropmark,flat,20.1,412561.6,141737.8,adjust,
+list-1008945,not mapped,,listed,,412240.1,143586.3,measure,1008945
+list-1009064,not mapped,,listed,,412499.0,143583.6,measure,1009064
+list-1009065,not mapped,,listed,,413166.6,143231.3,measure,1009065
+list-1009066,not mapped,,listed,,413314.1,143258.5,measure,1009066
+list-1009069,not mapped,,listed,,412399.6,143624.7,measure,1009069
+list-1009073,not mapped,,listed,,413597.6,143260.7,measure,1009073
+list-1009074,not mapped,,listed,,413471.8,143258.9,measure,1009074
+list-1009126,not mapped,,listed,,411088.9,144354.8,measure,1009126
+list-1009127,not mapped,,listed,,411414.6,144299.1,measure,1009127
+list-1009129,not mapped,,listed,,410432.3,144678.3,measure,1009129
+list-1009136,not mapped,,listed,,414420.6,142985.0,measure,1009136
+list-1009137,not mapped,,listed,,414570.1,142597.7,measure,1009137
+list-1009138,not mapped,,listed,,414850.6,142503.7,measure,1009138
+list-1009139,not mapped,,listed,,414550.4,142399.7,measure,1009139
+list-1009144,not mapped,,listed,,414231.5,142330.6,measure,1009144
+list-1009146,not mapped,,listed,,413929.0,142353.5,measure,1009146
+list-1009149,not mapped,,listed,,413760.2,142921.6,measure,1009149
+list-1009616,not mapped,,listed,,412534.3,141134.7,adjust,1009616
+list-1009626,not mapped,,listed,,411440.0,141340.6,adjust,1009626
+list-1010885,not mapped,,listed,,412178.5,140613.0,adjust,1010885
+list-1010895,not mapped,,listed,,410434.6,142867.6,measure,1010895
+list-1010896,not mapped,,listed,,410879.2,142794.6,measure,1010896
+list-1011042,not mapped,,listed,,410975.3,142696.8,measure,1011042
+list-1011708,not mapped,,listed,,410790.8,140700.8,adjust,1011708
+list-1011709,not mapped,,listed,,411092.9,140905.4,adjust,1011709
+list-1012168,not mapped,,listed,,410095.9,144285.5,measure,1012168
+list-1012382,not mapped,,listed,,410416.9,142015.3,measure,1012382
+list-1012388,not mapped,,listed,,412941.7,142468.5,measure,1012388
+list-1012389,not mapped,,listed,,413214.7,142694.6,measure,1012389
+list-1012390,not mapped,,listed,,413509.2,141510.0,adjust,1012390
+list-1012392,not mapped,,listed,,413060.0,141590.0,adjust,1012392
+list-1012393,not mapped,,listed,,411245.0,142168.3,measure,1012393
+list-1012394,not mapped,,listed,,410614.8,141767.4,adjust,1012394
+list-1012403,not mapped,,listed,,411126.2,142693.9,measure,1012403
+list-1012587,not mapped,,listed,,412877.0,141411.5,adjust,1012587
+list-1013871,not mapped,,listed,,412618.2,143336.1,measure,1013871
+list-1014087,not mapped,,listed,,414490.0,142379.5,measure,1014087

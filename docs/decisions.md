@@ -55,3 +55,25 @@ The owner's goal is to map the Huasteca with a drone. So phase 4 takes the dense
 ## 11. The phases have new numbers
 
 The original request had phases 0 to 3 for Tamtoc. Now 0 is what was done there, 1 checks the data and the reference of Stonehenge, 2 joins the old 1 and 2, 3 is the same, and 4 and 5 are new.
+
+## 12. The mapping is the reference, not the protected list
+
+The National Heritage List puts up to 18 barrows in one outline. The Aerial Investigation Mapping draws them one by one, so it can say if a detector found each one. It was drawn from aerial photographs: only 1 of its 460 drawings of barrows names LiDAR as a source, so it does not repeat the data that is tested.
+
+The protected list is used to check it. That check found 37 protected records with no barrow drawn, which are now in the reference as "listed".
+
+## 13. Which barrows should show
+
+Only the ones that the mapping draws as a raised shape and records as an earthwork, without the words levelled, destroyed, uncertain or conjectural. Disc, saucer and pond barrows are out, because they are low or hollow. The rule was written before the terrain was seen.
+
+## 14. North and south, not east and west
+
+The first cut left 104 standing barrows on one side and 40 on the other. The line at northing 142000 leaves 74 and 70. It was changed before the terrain was seen.
+
+## 15. laspy, and not PDAL
+
+The owner accepted PDAL. Homebrew could not install it without unlinking `fbthrift`, and it wanted to update 42 packages that have nothing to do with this. laspy reads the point cloud and stays inside `.venv`.
+
+## 16. The coordinates of these barrows are in git
+
+They come from an official and open list, so the rule about possible sites does not cover them. Any candidate that is not in that list goes in `privado/`.
