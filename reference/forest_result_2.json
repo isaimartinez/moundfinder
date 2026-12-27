@@ -1,0 +1,661 @@
+{
+ "tiles": 24,
+ "km2": 6.0,
+ "tamtoc_mounds": 23,
+ "levels": [
+  {
+   "ground": "given",
+   "share_of_points": 1.0,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.3,
+     "ground_per_m2_median": 4.13,
+     "ground_share_percent": [
+      5.6,
+      16.5,
+      31.6
+     ],
+     "places_with_less_than_0.5_percent": 0.5,
+     "empty_cells_of_2m_percent": 3.8,
+     "height_difference_m_median": 0.0,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 10.7,
+     "tamtoc": [
+      409,
+      589
+     ],
+     "tamtoc_in_range": [
+      233,
+      254
+     ],
+     "round": {
+      "12x0.5": [
+       78,
+       198
+      ],
+      "12x1.0": [
+       167,
+       198
+      ],
+      "12x2.0": [
+       181,
+       198
+      ],
+      "20x0.5": [
+       114,
+       198
+      ],
+      "20x1.0": [
+       171,
+       197
+      ],
+      "20x2.0": [
+       189,
+       198
+      ],
+      "30x0.5": [
+       92,
+       197
+      ],
+      "30x1.0": [
+       158,
+       195
+      ],
+      "30x2.0": [
+       181,
+       195
+      ]
+     },
+     "tamtoc_flat_ground": [
+      521,
+      589
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.6,
+     "ground_per_m2_median": 8.9,
+     "ground_share_percent": [
+      16.8,
+      47.0,
+      75.0
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 1.7,
+     "height_difference_m_median": 0.0,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 23.1,
+     "tamtoc": [
+      433,
+      641
+     ],
+     "tamtoc_in_range": [
+      269,
+      288
+     ],
+     "round": {
+      "12x0.5": [
+       92,
+       218
+      ],
+      "12x1.0": [
+       180,
+       219
+      ],
+      "12x2.0": [
+       202,
+       216
+      ],
+      "20x0.5": [
+       113,
+       217
+      ],
+      "20x1.0": [
+       186,
+       214
+      ],
+      "20x2.0": [
+       210,
+       216
+      ],
+      "30x0.5": [
+       85,
+       210
+      ],
+      "30x1.0": [
+       158,
+       205
+      ],
+      "30x2.0": [
+       199,
+       208
+      ]
+     },
+     "tamtoc_flat_ground": [
+      547,
+      641
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.3,
+     "ground_per_m2_median": 11.43,
+     "ground_share_percent": [
+      22.8,
+      73.0,
+      90.3
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 0.3,
+     "height_difference_m_median": 0.0,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 5.0,
+     "tamtoc": [
+      416,
+      545
+     ],
+     "tamtoc_in_range": [
+      262,
+      269
+     ],
+     "round": {
+      "12x0.5": [
+       113,
+       182
+      ],
+      "12x1.0": [
+       162,
+       182
+      ],
+      "12x2.0": [
+       176,
+       182
+      ],
+      "20x0.5": [
+       130,
+       182
+      ],
+      "20x1.0": [
+       167,
+       181
+      ],
+      "20x2.0": [
+       180,
+       182
+      ],
+      "30x0.5": [
+       102,
+       181
+      ],
+      "30x1.0": [
+       159,
+       181
+      ],
+      "30x2.0": [
+       176,
+       182
+      ]
+     },
+     "tamtoc_flat_ground": [
+      475,
+      545
+     ]
+    }
+   },
+   "trees_over_open": 0.91,
+   "works": true,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 10.8,
+    "tamtoc": [
+     109,
+     150
+    ]
+   }
+  },
+  {
+   "ground": "given",
+   "share_of_points": 0.25,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.3,
+     "ground_per_m2_median": 1.03,
+     "ground_share_percent": [
+      5.5,
+      16.5,
+      32.0
+     ],
+     "places_with_less_than_0.5_percent": 16.7,
+     "empty_cells_of_2m_percent": 15.1,
+     "height_difference_m_median": 0.041,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 9.7,
+     "tamtoc": [
+      410,
+      589
+     ],
+     "tamtoc_in_range": [
+      232,
+      254
+     ],
+     "tamtoc_flat_ground": [
+      516,
+      589
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.5,
+     "ground_per_m2_median": 2.22,
+     "ground_share_percent": [
+      17.1,
+      47.0,
+      75.1
+     ],
+     "places_with_less_than_0.5_percent": 2.3,
+     "empty_cells_of_2m_percent": 4.9,
+     "height_difference_m_median": 0.03,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 22.2,
+     "tamtoc": [
+      427,
+      640
+     ],
+     "tamtoc_in_range": [
+      267,
+      288
+     ],
+     "tamtoc_flat_ground": [
+      552,
+      640
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.2,
+     "ground_per_m2_median": 2.84,
+     "ground_share_percent": [
+      22.6,
+      72.7,
+      90.6
+     ],
+     "places_with_less_than_0.5_percent": 1.1,
+     "empty_cells_of_2m_percent": 1.4,
+     "height_difference_m_median": 0.024,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 5.6,
+     "tamtoc": [
+      411,
+      545
+     ],
+     "tamtoc_in_range": [
+      262,
+      269
+     ],
+     "tamtoc_flat_ground": [
+      472,
+      545
+     ]
+    }
+   },
+   "trees_over_open": 0.923,
+   "works": true,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 11.0,
+    "tamtoc": [
+     105,
+     150
+    ]
+   }
+  },
+  {
+   "ground": "given",
+   "share_of_points": 0.0625,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.4,
+     "ground_per_m2_median": 0.26,
+     "ground_share_percent": [
+      5.7,
+      16.6,
+      32.5
+     ],
+     "places_with_less_than_0.5_percent": 96.0,
+     "empty_cells_of_2m_percent": 45.2,
+     "height_difference_m_median": 0.054,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 10.7,
+     "tamtoc": [
+      405,
+      589
+     ],
+     "tamtoc_in_range": [
+      233,
+      254
+     ],
+     "tamtoc_flat_ground": [
+      507,
+      589
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.6,
+     "ground_per_m2_median": 0.55,
+     "ground_share_percent": [
+      17.3,
+      47.3,
+      75.9
+     ],
+     "places_with_less_than_0.5_percent": 39.1,
+     "empty_cells_of_2m_percent": 19.9,
+     "height_difference_m_median": 0.042,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 24.0,
+     "tamtoc": [
+      418,
+      637
+     ],
+     "tamtoc_in_range": [
+      264,
+      286
+     ],
+     "tamtoc_flat_ground": [
+      542,
+      637
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.2,
+     "ground_per_m2_median": 0.71,
+     "ground_share_percent": [
+      23.3,
+      73.1,
+      90.6
+     ],
+     "places_with_less_than_0.5_percent": 16.5,
+     "empty_cells_of_2m_percent": 11.0,
+     "height_difference_m_median": 0.035,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 5.0,
+     "tamtoc": [
+      413,
+      545
+     ],
+     "tamtoc_in_range": [
+      261,
+      269
+     ],
+     "tamtoc_flat_ground": [
+      475,
+      545
+     ]
+    }
+   },
+   "trees_over_open": 0.907,
+   "works": true,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 10.9,
+    "tamtoc": [
+     106,
+     150
+    ]
+   }
+  },
+  {
+   "ground": "again",
+   "share_of_points": 1.0,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.3,
+     "ground_per_m2_median": 5.05,
+     "ground_share_percent": [
+      7.0,
+      20.2,
+      41.5
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 3.4,
+     "height_difference_m_median": 0.035,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 10.7,
+     "tamtoc": [
+      384,
+      587
+     ],
+     "tamtoc_in_range": [
+      226,
+      252
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.6,
+     "ground_per_m2_median": 11.45,
+     "ground_share_percent": [
+      24.2,
+      62.3,
+      89.2
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 1.6,
+     "height_difference_m_median": 0.031,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 21.8,
+     "tamtoc": [
+      411,
+      640
+     ],
+     "tamtoc_in_range": [
+      263,
+      287
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.3,
+     "ground_per_m2_median": 14.89,
+     "ground_share_percent": [
+      37.2,
+      94.6,
+      99.9
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 0.2,
+     "height_difference_m_median": 0.024,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 6.1,
+     "tamtoc": [
+      393,
+      545
+     ],
+     "tamtoc_in_range": [
+      261,
+      269
+     ]
+    }
+   },
+   "trees_over_open": 0.907,
+   "works": true,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 12.9,
+    "tamtoc": [
+     98,
+     148
+    ]
+   }
+  },
+  {
+   "ground": "again",
+   "share_of_points": 0.25,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.3,
+     "ground_per_m2_median": 1.28,
+     "ground_share_percent": [
+      6.9,
+      20.4,
+      42.5
+     ],
+     "places_with_less_than_0.5_percent": 10.1,
+     "empty_cells_of_2m_percent": 12.7,
+     "height_difference_m_median": 0.058,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 12.2,
+     "tamtoc": [
+      384,
+      589
+     ],
+     "tamtoc_in_range": [
+      228,
+      255
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.5,
+     "ground_per_m2_median": 2.89,
+     "ground_share_percent": [
+      24.9,
+      62.3,
+      88.7
+     ],
+     "places_with_less_than_0.5_percent": 0.9,
+     "empty_cells_of_2m_percent": 3.8,
+     "height_difference_m_median": 0.046,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 21.8,
+     "tamtoc": [
+      408,
+      638
+     ],
+     "tamtoc_in_range": [
+      263,
+      286
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.2,
+     "ground_per_m2_median": 3.75,
+     "ground_share_percent": [
+      37.1,
+      95.1,
+      100.4
+     ],
+     "places_with_less_than_0.5_percent": 0.0,
+     "empty_cells_of_2m_percent": 0.8,
+     "height_difference_m_median": 0.037,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 6.7,
+     "tamtoc": [
+      388,
+      546
+     ],
+     "tamtoc_in_range": [
+      260,
+      269
+     ]
+    }
+   },
+   "trees_over_open": 0.917,
+   "works": true,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 13.3,
+    "tamtoc": [
+     96,
+     147
+    ]
+   }
+  },
+  {
+   "ground": "again",
+   "share_of_points": 0.0625,
+   "cover": {
+    "trees": {
+     "places": 198,
+     "tree_height_m_median": 11.4,
+     "ground_per_m2_median": 0.32,
+     "ground_share_percent": [
+      7.8,
+      20.5,
+      43.2
+     ],
+     "places_with_less_than_0.5_percent": 83.3,
+     "empty_cells_of_2m_percent": 38.5,
+     "height_difference_m_median": 0.089,
+     "slope_deg_median": 1.5,
+     "marks_with_no_mound_per_km2": 18.3,
+     "tamtoc": [
+      356,
+      585
+     ],
+     "tamtoc_in_range": [
+      217,
+      256
+     ]
+    },
+    "mixed": {
+     "places": 220,
+     "tree_height_m_median": 9.6,
+     "ground_per_m2_median": 0.73,
+     "ground_share_percent": [
+      26.5,
+      63.0,
+      89.9
+     ],
+     "places_with_less_than_0.5_percent": 18.6,
+     "empty_cells_of_2m_percent": 14.2,
+     "height_difference_m_median": 0.06,
+     "slope_deg_median": 1.4,
+     "marks_with_no_mound_per_km2": 20.0,
+     "tamtoc": [
+      400,
+      641
+     ],
+     "tamtoc_in_range": [
+      258,
+      288
+     ]
+    },
+    "open": {
+     "places": 182,
+     "tree_height_m_median": 0.2,
+     "ground_per_m2_median": 0.93,
+     "ground_share_percent": [
+      38.0,
+      96.0,
+      101.5
+     ],
+     "places_with_less_than_0.5_percent": 6.0,
+     "empty_cells_of_2m_percent": 5.7,
+     "height_difference_m_median": 0.049,
+     "slope_deg_median": 1.0,
+     "marks_with_no_mound_per_km2": 6.1,
+     "tamtoc": [
+      386,
+      546
+     ],
+     "tamtoc_in_range": [
+      257,
+      269
+     ]
+    }
+   },
+   "trees_over_open": 0.861,
+   "works": false,
+   "thickest_quarter": {
+    "ground_share_percent_at_most": 13.7,
+    "tamtoc": [
+     76,
+     141
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Status
 
-**Now:** phase 6, the test under tropical trees, is finished, on 2026-12-27. It was added after the plan ended, and the project is stopped again.
+**Now:** phase 7, a better detector, is made and frozen, on 2026-12-27. **Its final test is missing:** it needs two new LiDAR sheets, and the owner has to approve the download.
 
 - **Can a program find known barrows? Yes, but only half of them:** 36 of 70, with 17 false marks, 1.1 per km². That is in the north half of Stonehenge, which was not used to adjust it.
 - **How dense does the data have to be? 0.5 ground points per m²,** one every 1.4 m. What INEGI declares, 0.018 to 0.035, is not enough.
@@ -22,6 +22,32 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Done. [0.5 ground points per m²](#phase-4-how-dense-it-has-to-be) |
 | **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Done, [on paper](flight-plan.md). Nothing has flown or been asked |
 | **6. Under tropical trees** | The same detector in a real forest of the Middle Usumacinta, with invented mounds | Done. [The trees hide little](#phase-6-under-tropical-trees) |
+| **7. A better detector** | A second detector that weighs ten measures of the ground, and one test in sheets that nobody has looked at | [Made and frozen](#phase-7-a-better-detector). The test is missing |
+
+## Phase 7: a better detector
+
+The first detector looked in the right places, and then threw away good barrows: 129 of the 144 had a candidate on them, and only 83 passed the six limits. `scripts/better.py` looks at the same places, but adds up ten measures of the shape of the ground, so a barrow that fails one of them can still pass. [The rule](decisions.md#38-the-rule-to-make-the-detector-better) was written before any change was tried.
+
+**None of this is a final result.** The sheet of Stonehenge was already known, and the mounds of the forest are invented.
+
+| Stonehenge, the whole sheet, 144 barrows | Found | False marks |
+| --- | --- | --- |
+| The first way | 83 | 23 |
+| **The second way** | **96** | **17** |
+
+Each square was marked by a detector made without it, limits included. With only 5 false marks, the second way still finds 86.
+
+| Middle Usumacinta, mounds with the sizes of Tamtoc | Under trees | In the open | Marks with no mound per km², under trees / in between / open |
+| --- | --- | --- | --- |
+| First detector | 217 of 589, 37% | 212 of 545, 39% | 7.1 / 16.5 / 5.6 |
+| **Second, frozen** | 409 of 589, 69% | 416 of 545, 76% | 10.7 / 23.1 / 5.0 |
+| Second, with a higher limit | 346 of 592, 58% | 361 of 546, 66% | 5.1 / 12.0 / 1.1 |
+
+- **The small mounds are what changes most.** Round ones of 12 m by 2 m under trees go from 12% to 91%, and of 12 m by 1 m from 1% to 84%. The mounds of the plaza of Tamtoc are 11.5 m wide on average.
+- **It does not pass the rule in the forest.** The rule asked for no more marks with no mound, and there are more. With the higher limit it finds many more with fewer marks, but that limit was tried after seeing this result, so it is only a sign that the detector is better, and not only looser.
+- **The trees hide a little more from it:** it finds 91% of what it finds in the open, and 86% with a sixteenth of the points separated again.
+- **Mounds of 20 and 30 m get slightly worse,** by 1 to 4 points under trees.
+- **It needs less density.** In Stonehenge it keeps working down to 0.12 ground points per m². The advice is still 0.5, for the reasons of [decision 24](decisions.md#24-the-advice-is-05-and-not-the-lowest-that-works).
 
 ## Phase 6: under tropical trees
 

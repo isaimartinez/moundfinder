@@ -39,6 +39,7 @@ from build_reference import inside, load, polygons
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "datos" / "stonehenge"
 PRIVATE = ROOT / "privado" / "stonehenge"
+BARROWS = ROOT / "reference" / "stonehenge_barrows.csv"
 LIMITS = ROOT / "reference" / "detector.json"
 RESULT = ROOT / "reference" / "result.json"
 WEST, EAST, SOUTH, SPLIT, TOP = 410_000, 415_000, 140_000, 142_000, 145_000
@@ -178,7 +179,7 @@ def open_half(half: str) -> tuple[np.ndarray, int]:
 
 def judge(candidates: list[dict], half: str) -> list[dict]:
     """Say what each candidate is on: a barrow, another record, or nothing."""
-    with (ROOT / "reference" / "stonehenge_barrows.csv").open() as file:
+    with BARROWS.open() as file:
         records = [r for r in csv.DictReader(file)]
     place = np.array([(float(r["easting"]), float(r["northing"])) for r in records])
     reach = np.array([float(r["width_m"] or 12) / 2 + SLACK for r in records])
@@ -219,9 +220,9 @@ def score(judged: list[dict], limits: dict, total: int) -> dict:
     }
 
 
-def barrows(half: str) -> list[dict]:
-    with (ROOT / "reference" / "stonehenge_barrows.csv").open() as file:
-        return [r for r in csv.DictReader(file) if r["half"] == half and r["expected"] == "standing"]
+def barrows(half: str | None = None) -> list[dict]:
+    with BARROWS.open() as file:
+        return [r for r in csv.DictReader(file) if half in (None, r["half"]) and r["expected"] == "standing"]
 
 
 def candidates(half: str) -> list[dict]:
@@ -269,7 +270,7 @@ def adjust() -> int:
 
 def empty_zone(half: str) -> tuple[np.ndarray, float]:
     """Blocks with no record of any barrow inside or close, and their km2."""
-    with (ROOT / "reference" / "stonehenge_barrows.csv").open() as file:
+    with BARROWS.open() as file:
         place = np.array([(float(r["easting"]), float(r["northing"])) for r in csv.DictReader(file)])
     corners = [
         point[:2]

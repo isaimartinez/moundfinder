@@ -129,3 +129,17 @@ The plan of phase 5 offered this test with a published LiDAR, and said that its 
 The list of Cambodia was offered as "mounds drawn one by one". Its class of mounds also has the banks of canals and reservoirs, and the average one is as big as a circle of 82 m. It was seen by dividing the area by the number, before asking anybody for access.
 
 **Rule:** before asking for data, read how it defines the thing, and calculate its average size.
+
+## Phase 7
+
+### A number that was not a number
+
+On ground that is exactly flat, a rounding error gave a square root of less than zero, and the places next to it could never be marked. Nothing failed: it was only a warning in the log of a long test. It was fixed, and the script now stops if a measure is not a valid number.
+
+**Rule:** read the warnings of a test before its result.
+
+### Two files that were the same because one was not finished
+
+After the fix, the density test was repeated, and its result was "identical". The new run had not finished, so the file was compared with itself. It was seen because the log was empty, and the test was run again.
+
+**Rule:** before comparing a result with the one before, check that the new one was written.

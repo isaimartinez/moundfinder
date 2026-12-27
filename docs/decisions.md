@@ -210,3 +210,29 @@ All the history was reviewed on 2026-12-27, before making it public: 117 version
 - **But the code and the LiDAR are both open, so a person who runs the detector gets the same marks.** Nothing in git can prevent that. It is one of the most studied places of England, 14 of the 17 are works, a bank or a barrow already known, and the relief is already public. The three not known are only candidates.
 - **The same is true for the forest.** The script does not save the marks, but it could be changed to do it. That LiDAR was already published by the archaeologists who study the region.
 - **So the rule about coordinates covers what this repository says, and not what others can calculate.** The README asks who runs it not to publish the marks.
+
+## 38. The rule to make the detector better
+
+Written on 2026-12-27, before any change was tried. The owner asked for a better quality of what it finds.
+
+- **The first detector and its result stay as they are:** 36 of 70, with 1.1 false marks per km². That was a test, and nothing later replaces it.
+- **The north half is not new any more.** Its misses and its false marks were looked at. So the whole sheet of Stonehenge is now for adjusting, and nothing measured in it is a final result.
+- **Five groups.** The sheet is cut in squares of 1 km, and they are shared among five groups with about the same number of barrows. Each group is marked by a detector that was made with the other four, limits included. The old way of adjusting is measured in the same way, to compare the two.
+- **What is compared:** the barrows found with the same false marks, 1.1 per km², and the false marks with the same barrows found.
+- **It is better** if it finds at least 10 more of the 144 barrows with no more false marks than the old one.
+- **Only the shape of the ground is used.** What stands on it, like trees and roofs, would help in Stonehenge and not in a forest.
+- **It has to keep working where the project wants to go:** with 0.5 ground points per m², and under the trees of the Middle Usumacinta, where it must find more of the invented mounds of Tamtoc with no more marks per km² that have no mound. That forest is not used to adjust it.
+- **The final test is a sheet that nobody has looked at,** measured once, with everything frozen before.
+
+## 39. The rule of the final test
+
+Written before the LiDAR of these sheets was downloaded. `scripts/exam.py` does it.
+
+- **Place:** SU14se and SU14ne, the sheets to the east and northeast of the one of Stonehenge. Nobody looked at their terrain. A quick count of the official mapping gives about 62 and 47 barrows that stand.
+- **Why these:** their barrows were mapped from 2000 to 2002, with no LiDAR. Other places with as many barrows, like the South Downs, were mapped in 2023, and that list could come from the same data that is tested.
+- **What it cannot say:** they are the same kind of ground as Stonehenge. A good result there does not prove that it works in another country.
+- **Both detectors are frozen** in `reference/detector.json` and `reference/detector_2.json`, and the list of barrows is built with the rule of phase 1, with no change.
+- **It is counted as in phase 3,** without the 60 m next to the edge of each sheet, where a candidate has no ground around it to compare with.
+- **The second one is better** if, in the two sheets together, it finds more barrows with no more false marks.
+- **It is measured once,** and the result is published, whatever it is.
+- The script was tried first with the sheet of Stonehenge, and gave the list, the terrain and the numbers that are in git.

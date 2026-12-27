@@ -7,6 +7,8 @@ change. The rule is in docs/decisions.md, 30 to 32.
     .venv/bin/python scripts/forest.py download   459 MB, from OpenTopography
     .venv/bin/python scripts/forest.py check      known answers, a few seconds
     .venv/bin/python scripts/forest.py            the test
+    .venv/bin/python scripts/forest.py --second   the same, with the detector of better.py
+    .venv/bin/python scripts/forest.py --strict   that one with a higher limit, all the points
 
 The marks with no invented mound are only counted. Where they are is never
 saved, drawn or printed: one of them could be a site that nobody registered.
@@ -32,13 +34,14 @@ import numpy as np
 from scipy.ndimage import distance_transform_edt, grey_opening, uniform_filter
 from scipy.signal import fftconvolve
 
+import better
 import detect
 from build_terrain import GROUND
 from thin import triangles
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "datos" / "usumacinta"
-RESULT = ROOT / "reference" / "forest_result.json"
+RESULT = ROOT / "reference" / f"forest_result{better.frozen()[1]}.json"
 INDEX = "https://opentopography.s3.sdsc.edu/pc-bulk/MX19_Inomata/MX19_Inomata_TileIndex.zip"
 TILES, SEED, LEAST_POINTS = 24, 5, 4_400_000
 SIDE = 500
@@ -47,7 +50,8 @@ NOISE = (7, 18)
 TREE, NEAR = 5.0, 20  # metres above the ground, metres around the mound
 STATS = ("ground_per_m2", "points_per_m2", "empty_2m", "error", "slope", "tree_height")
 SHARES = (1.0, 0.25, 0.0625)
-ROUND = [(w, w, h) for w in (12, 20, 30) for h in (0.5, 1.0, 2.0)]
+STRICT = "--strict" in sys.argv
+ROUND = [] if STRICT else [(w, w, h) for w in (12, 20, 30) for h in (0.5, 1.0, 2.0)]
 TURNS = 3  # each place of the main test gets three different mounds
 COVERS = ("trees", "mixed", "open", "no data")
 SLACK = detect.SLACK
@@ -178,7 +182,7 @@ def tamtoc() -> list[tuple[float, float, float]]:
 
 
 def marks(z: np.ndarray, limits: dict) -> np.ndarray:
-    kept = [(c["column"] + 0.5, c["row"] + 0.5) for c in detect.find(z) if detect.passes(c, limits)]
+    kept = [(c["column"] + 0.5, c["row"] + 0.5) for c in better.kept(z, limits)]
     return np.array(kept).reshape(-1, 2)
 
 
@@ -223,7 +227,7 @@ def run(task: tuple) -> dict:
     """One tile, with one share of its points and one way to know the ground."""
     name, share, way = task
     start = time.time()
-    limits = json.loads(detect.LIMITS.read_text())["limits"]
+    limits = better.frozen()[0]
     p = read(name)
     full = terrain(p["x"][p["ground"]], p["y"][p["ground"]], p["z"][p["ground"]])
     kinds = covers(p, full)
@@ -350,7 +354,7 @@ def summary(runs: list[dict]) -> dict:
 
 def check() -> int:
     """Known answers on invented ground, and cases where it has to fail."""
-    limits = json.loads(detect.LIMITS.read_text())["limits"]
+    limits = better.frozen()[0]
     dice = np.random.default_rng(3)
     x, y = dice.uniform(0, SIDE, (2, 1_000_000))
     slope = 0.1 * x + dice.normal(0, 0.03, len(x))
@@ -395,6 +399,8 @@ def main() -> int:
         print({k: r["cover"].count(k) for k in set(r["cover"])}, f"{r['seconds']:.0f} s")
         return 0
     tasks = [(n, s, w) for w in ("again", "given") for s in SHARES for n in names]
+    if STRICT:
+        tasks = [(n, 1.0, "given") for n in names]
     with ProcessPoolExecutor(WORKERS) as pool:
         runs = list(pool.map(run, tasks))
     out = summary(runs)

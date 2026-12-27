@@ -4,6 +4,7 @@ The detector and its limits are the ones already measured, with no change. Only
 the ground points are removed, at random, and the terrain is built again.
 
     .venv/bin/python scripts/thin.py            every density, five times each
+    .venv/bin/python scripts/thin.py --second   the same, with the detector of better.py
     .venv/bin/python scripts/thin.py --methods  compare two ways to fill the holes
     .venv/bin/python scripts/thin.py --views    draw the same place at four densities
     .venv/bin/python scripts/thin.py --checks   almost no points, and worse heights
@@ -25,12 +26,14 @@ import numpy as np
 from scipy.interpolate import LinearNDInterpolator
 from scipy.spatial import cKDTree
 
+import better
 import detect
 from build_terrain import GROUND, fill
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "datos" / "stonehenge"
-RESULT = ROOT / "reference" / "density_result.json"
+SECOND = "--second" in sys.argv
+RESULT = ROOT / "reference" / f"density_result{better.frozen()[1]}.json"
 WEST, NORTH, SIZE = 410_000, 145_000, 5_000
 KM2 = 25
 BASE = 100.0
@@ -119,15 +122,14 @@ def run(task: tuple) -> dict:
         z, north, real = terrain(half, density, seed, method, error)
     except SystemExit as problem:  # one bad density must not stop the others
         return {"half": half, "density": density, "seed": seed, "method": method, "problem": str(problem)}
-    limits = json.loads(detect.LIMITS.read_text())["limits"]
-    kept = [c for c in detect.find(z) if detect.passes(c, limits)]
+    limits = better.frozen()[0]
+    kept = better.kept(z, limits)
     kept = [c | {"x": WEST + c["column"] + 0.5, "y": north - c["row"] - 0.5} for c in kept]
     judged = detect.judge(kept, half)
-    known = detect.barrows(half)
-    counted = detect.score(judged, limits, len(known))
     ids = sorted({c["record"] for c in judged if c["on"] == "standing"})
+    false = sum(c["on"] == "nothing" for c in judged)
     return {"half": half, "density": density, "seed": seed, "method": method, "real": real,
-            "found": counted["found"], "false": counted["false"], "ids": ids, "seconds": time.time() - start}
+            "found": len(ids), "false": false, "ids": ids, "seconds": time.time() - start}
 
 
 def every(tasks: list[tuple]) -> list[dict]:
@@ -211,11 +213,12 @@ def main() -> int:
         raise SystemExit([r for r in runs if "problem" in r])
     before = json.loads(detect.RESULT.read_text())
     full = next(r for r in runs if r["density"] is None and r["half"] == "measure")
-    if (full["found"], full["false"], full["ids"]) != (before["found"], before["false"], before["found_ids"]):
+    if not SECOND and (full["found"], full["false"], full["ids"]) != (before["found"], before["false"], before["found_ids"]):
         raise SystemExit("With all the points, the result is not the one of phase 3")
     out = summary(runs)
     RESULT.write_text(json.dumps(out, indent=1) + "\n")
-    views()
+    if not SECOND:
+        views()
     print("Density  found in the north    false per km2       south  works")
     for v in out["levels"]:
         f, k = v["north_found"], v["north_false_per_km2"]

@@ -41,19 +41,19 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 python3 scripts/download_stonehenge.py
 ```
 
-One command repeats everything else, in one or two minutes. It stops if the result is not the same:
+One command repeats everything else, in two or three minutes. It stops if the result is not the same:
 
 ```bash
 scripts/run_all.sh
 ```
 
-This one also removes points to measure the density, and takes about eight minutes:
+This one also removes points to measure the density, and takes about 15 minutes:
 
 ```bash
 scripts/run_all.sh density
 ```
 
-The test under tropical trees downloads 459 MB and takes about ten minutes:
+The test under tropical trees downloads 459 MB and takes about 25 minutes:
 
 ```bash
 .venv/bin/python scripts/forest.py download

@@ -2,9 +2,9 @@
 # Repeat everything from the files that are already downloaded in datos/.
 # The detector keeps its limits: this measures it again, and does not adjust it.
 #
-#   scripts/run_all.sh           one or two minutes
-#   scripts/run_all.sh density   also removes points, in about eight minutes
-#   scripts/run_all.sh forest    also tests it under tropical trees, in about ten
+#   scripts/run_all.sh           two or three minutes
+#   scripts/run_all.sh density   also removes points, in about 15 minutes
+#   scripts/run_all.sh forest    also tests it under tropical trees, in about 25
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1
@@ -37,17 +37,33 @@ if [ -n "$chactun" ]; then
     same chactun_result.json
 fi
 cp reference/result.json datos/stonehenge/before.result.json
+cp reference/detector_2.json datos/stonehenge/before.detector_2.json
+$python scripts/better.py adjust > /dev/null &
+second=$!
 $python scripts/detect.py measure --again
 same result.json
+wait $second
+same detector_2.json
+$python scripts/better.py check
 if [ "$1" = density ]; then
     cp reference/density_result.json datos/stonehenge/before.density_result.json
     $python scripts/thin.py
     same density_result.json
+    cp reference/density_result_2.json datos/stonehenge/before.density_result_2.json
+    $python scripts/thin.py --second
+    same density_result_2.json
 fi
 if [ "$1" = forest ]; then
     cp reference/forest_result.json datos/stonehenge/before.forest_result.json
     $python scripts/forest.py check
     $python scripts/forest.py > /dev/null
     same forest_result.json
+    cp reference/forest_result_2.json datos/stonehenge/before.forest_result_2.json
+    cp reference/forest_result_2_strict.json datos/stonehenge/before.forest_result_2_strict.json
+    $python scripts/forest.py check --second
+    $python scripts/forest.py --second > /dev/null
+    same forest_result_2.json
+    $python scripts/forest.py --strict > /dev/null
+    same forest_result_2_strict.json
 fi
 $python scripts/build_report.py
