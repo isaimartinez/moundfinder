@@ -1,6 +1,6 @@
 # Status
 
-**Now:** phase 2 is finished, on 2026-12-27, and the project is stopped so the owner can look at `reporte/index.html`. **The medium and large barrows of Stonehenge can be seen with the naked eye.** That is the reading of the agent, and the owner has not given theirs. No detector has been written.
+**Now:** phase 3 is finished, on 2026-12-27, and the project is stopped until the owner says to go on. **Yes, a program can find known barrows, but only half of them: 36 of 70, with 17 false marks, 1.1 per km².** That is in the north half of Stonehenge, which was not used to adjust it.
 
 The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for any part of the world.
 
@@ -13,9 +13,62 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **0. Tamtoc: does the data exist?** | The table of products and the smallest mound that shows | Done. [It does not exist](tamtoc.md) |
 | **1. Stonehenge: is the data good enough?** | One LiDAR tile downloaded, its real density, and the reference of known barrows, fixed before any detector. **Stop** | Done. [The data is enough](#phase-1-what-was-measured) |
 | **2. See it** | The terrain, checked with two or three cross sections, and four views side by side in `reporte/index.html`. **Stop** | Done. [What it shows](#phase-2-what-can-be-seen) |
-| **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Next, when the owner says so |
-| **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Not started |
+| **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Done. [Half of them](#phase-3-what-the-detector-found) |
+| **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Next, when the owner says so |
 | **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Not started |
+
+## Phase 3: what the detector found
+
+`scripts/detect.py` has rules and no trained model. A candidate is higher than the ring around it, and six limits decide if it stays. They were chosen with the south half, frozen in `reference/detector.json`, and measured once in the north half.
+
+| | South, where it was adjusted | **North, where it was measured** |
+| --- | --- | --- |
+| Standing barrows | 74 | **70** |
+| Found | 47 (64%) | **36 (51%)** |
+| Missed | 27 | **34** |
+| False marks | 5, 0.5 per km² | **17, 1.1 per km²** |
+| Marks on other records, not counted | 7 | 9 |
+
+- **The number to use is the north one.** The south one is better because the limits were made for it.
+- With 70 barrows, the real share can be between 40% and 63% (95% interval).
+- Barrows in random places would give 0.3 of 70.
+- The result is the same if a mark may be 0, 5, 10 or 15 m out of the outline.
+
+| Width | Found | Of |
+| --- | --- | --- |
+| Less than 10 m | 0 | 3 |
+| 10 to 20 m | 13 | 31 |
+| 20 to 30 m | 18 | 26 |
+| 30 m or more | 5 | 10 |
+
+It found 33 of the 52 that rise more than 0.3 m, and 3 of the 18 that do not.
+
+**The limits:** 0.4 m high or more, 10 to 35 m wide at half its height, higher than 95% of what is around it, and round (0.8 of 1). The slope of the sides was tried and did not help, so its limit is 0.
+
+### Why 34 were missed
+
+| Cause | Barrows |
+| --- | --- |
+| Too low, or nothing rises there | 14 |
+| Not round, damaged, or joined to a bank or another barrow | 13 |
+| Clear, but narrower than the limit | 7 |
+
+The seven narrow ones can be seen with the naked eye. The limits were **not** changed after seeing them, because then the north half would not be a test any more.
+
+### What the 17 false marks are
+
+| What it looks like | Marks |
+| --- | --- |
+| Houses, terraces and works | 12 |
+| A bank next to a track | 1 |
+| Very likely a known barrow, drawn 27 m from where it is | 1 |
+| Not known | 3 |
+
+This was decided by looking at the relief, not on the ground. The first try in the south also marked natural hills and river edges, and the limit of width took the hills out. The positions are in `privado/`.
+
+### Where there are no known barrows
+
+In 4.75 km² of the north half, with no record inside or within 100 m, it marked 5 places: 1.1 per km². It is the same rate, so a new area should give about one false mark per km². It is the same sheet and not a separate region, and part of it has houses.
 
 ## Phase 2: what can be seen
 
@@ -29,7 +82,7 @@ The page has four views side by side (light from four directions, local relief, 
 
 The terrain is a grid of 1 m. 6.5% of its cells had no ground point and were filled. Hiding 124,918 known cells and filling them again gave a middle error of 1 cm. In holes of 8 m it was 4 cm.
 
-**Only the south half was drawn.** The north half is where the detector is measured, and it has not been looked at.
+**Only the south half was drawn in this phase.** The north half was drawn after it was measured, in phase 3.
 
 ## Phase 1: what was measured
 
@@ -98,15 +151,16 @@ That was a research machine. What a drone that can be bought or rented gives was
 
 ## What is needed from the owner
 
-- **To open `reporte/index.html` and say if the barrows can be seen.** If they cannot, the project ends here, and that is a valid result.
-- **To say if phase 3 starts.** It needs no more downloads and no more tools.
+- **To say if phase 4 starts.** It needs no more downloads and no more tools.
 - **For phase 5, and with no hurry:** which permit INAH asks for to fly LiDAR over an archaeological zone. It takes time, so it is better to ask early.
 
 ## Not verified
 
+- **What the three unknown false marks are.** They are only candidates, and nobody looked at them on the ground.
+- **If it works in another place.** It was tested in one sheet of open grass. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
 - **If the 144 still stand.** The mapping is from 2002, and nobody visited them for this.
 - **Why 37 of them do not rise.** It can be the ground, or the outline of 2002 can be out of place.
-- **The reference is not complete.** Of the protected records with a clear number in their name, some have fewer barrows drawn than the name says. Phase 3 has to look at each false mark against the protected areas.
+- **The reference is not complete.** Of the protected records with a clear number in their name, some have fewer barrows drawn than the name says. None of the 17 false marks is inside an area protected as a barrow.
 - **The error of the heights.** It was not compared with anything measured on the ground.
 - **The permits to fly.** Only summaries were read, not the rules.
 - What was left open about Tamtoc is in [`tamtoc.md`](tamtoc.md#not-verified).

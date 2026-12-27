@@ -4,7 +4,7 @@ A small test with one question: **can a program find, in public LiDAR data, the 
 
 It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
 
-**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. The medium and large ones can be seen with the naked eye. No detector has been written. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
+**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². How dense the data has to be is not measured yet. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
@@ -36,20 +36,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 python3 scripts/download_stonehenge.py
 ```
 
-```bash
-python3 scripts/build_reference.py --check
-```
+One command repeats everything else, in about a minute. It stops if the result is not the same:
 
 ```bash
-.venv/bin/python scripts/measure_density.py
-```
-
-```bash
-.venv/bin/python scripts/build_terrain.py
-```
-
-```bash
-.venv/bin/python scripts/build_report.py
+scripts/run_all.sh
 ```
 
 Then open `reporte/index.html`. It is in Spanish and works with no connection.
@@ -59,7 +49,7 @@ Then open `reporte/index.html`. It is in Spanish and works with no connection.
 | Where | What |
 | --- | --- |
 | `docs/` | Status, decisions, sources and what went wrong |
-| `reference/` | The known barrows of Stonehenge, and the published sizes of the mounds of Tamtoc |
-| `scripts/` | The checks, the terrain and the report |
+| `reference/` | The known barrows of Stonehenge, the limits of the detector and its result, and the published sizes of the mounds of Tamtoc |
+| `scripts/` | The checks, the terrain, the detector and the report |
 | `reporte/` | The page with the maps |
 | `datos/`, `privado/` | Downloads and coordinates. Never in git |

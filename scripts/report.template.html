@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>moundfinder: el terreno de Stonehenge</title>
+<title>moundfinder: ¿puede un programa encontrar túmulos?</title>
 <style>
 :root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e2e2e2;--s1:#257de0;--s2:#f47230;--mark:#ffd400}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--s1:#338ced;--s2:#e76624}}
@@ -30,15 +30,44 @@ figure{margin:0}figcaption{margin:0 0 6px;font-size:15px}figcaption span{color:v
 .cut h3{margin:0;font-size:16px}.cut{overflow-x:auto}.cut svg{width:100%;min-width:760px;height:auto;display:block}
 .cut text{fill:var(--ink2);font-size:12px}
 table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:left;padding:6px 18px 6px 0;border-bottom:1px solid var(--line)}td{font-variant-numeric:tabular-nums}
+.lost{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:16px 0}.lost figcaption{margin:6px 0 0;font-size:14px;color:var(--ink2)}
 </style>
 </head>
 <body>
 <main>
-<h1>¿Se ven los túmulos de Stonehenge?</h1>
-<p><b>Sí: los medianos y grandes se distinguen a simple vista. Muchos de los chicos y aplanados, no.</b> Esa es mi lectura. Falta la tuya, y para eso es esta página.</p>
+<h1>¿Puede un programa encontrar los túmulos conocidos?</h1>
+<p><b>Sí, pero solo la mitad: encontró 36 de 70 y marcó 17 falsos, 1.1 por km².</b> Es lo que hizo en la mitad norte de Stonehenge, que no se usó para ajustarlo.</p>
+<ul>
+<li>De los 52 que sobresalen más de 30 cm encontró 33. De los otros 18, casi planos, encontró 3.</li>
+<li>Dos de cada tres marcas que cuentan son un túmulo conocido.</li>
+<li>Con 70 túmulos el dato no es exacto: lo real puede andar entre 40 % y 63 %.</li>
+</ul>
+
+<h2>Qué encontró y qué se le fue</h2>
+<div class="legend"><span><i style="background:var(--mark)"></i>Encontrado: 36</span><span><i style="border:2px dashed #888"></i>Perdido: 34</span></div>
+<div class="pic"><img src="img/norte_relieve.jpg" alt="Relieve local de la mitad norte con los túmulos encontrados y perdidos"><svg id="north" viewBox="0 0 5000 3000"></svg></div>
+<p class="note">Mitad norte de la carta: 5 × 3 km. Solo se marcan túmulos de las listas oficiales. Los falsos no se dibujan, porque la posición de algo sin registrar no sale de tu computadora.</p>
+<table><thead><tr><th>Ancho del túmulo</th><th>Encontró</th></tr></thead><tbody>
+<tr><td>Menos de 10 m</td><td>0 de 3</td></tr><tr><td>10 a 20 m</td><td>13 de 31</td></tr><tr><td>20 a 30 m</td><td>18 de 26</td></tr><tr><td>30 m o más</td><td>5 de 10</td></tr><tr><td><b>Todos</b></td><td><b>36 de 70</b></td></tr><tr><td>Si los túmulos estuvieran en lugares al azar</td><td>0.3 de 70</td></tr></tbody></table>
+
+<h2>Por qué se le fueron 34</h2>
+<table><thead><tr><th>Motivo</th><th>Túmulos</th></tr></thead><tbody>
+<tr><td>Casi no sobresalen, o nada</td><td>14</td></tr><tr><td>No son redondos, están dañados o pegados a otra cosa</td><td>13</td></tr><tr><td>Se ven, pero son más angostos que el mínimo del detector</td><td>7</td></tr></tbody></table>
+<div class="lost" id="lost"></div>
+
+<h2>Qué eran los 17 falsos</h2>
+<table><thead><tr><th>Lo que se ve</th><th>Falsos</th></tr></thead><tbody>
+<tr><td>Casas, terrazas y obras</td><td>12</td></tr><tr><td>Un bordo junto a un camino</td><td>1</td></tr><tr><td>Casi seguro un túmulo conocido, dibujado a 27 m de donde está</td><td>1</td></tr><tr><td>No sé qué son</td><td>3</td></tr></tbody></table>
+<p>Los clasifiqué mirando el relieve, no en el terreno. Cerros naturales y orillas de río salieron en la mitad sur, y el ancho máximo quitó los cerros.</p>
+<p>En 4.75 km² sin ningún túmulo conocido marcó 5 lugares: 1.1 por km². Es la misma proporción, así que en una zona nueva hay que esperar más o menos un falso por km².</p>
+
+<h2>Cómo decide</h2>
+<p>Un lugar cuenta si sobresale 40 cm o más, mide de 10 a 35 m a media altura, es más alto que casi todo lo que lo rodea y es redondo. La pendiente de los lados se probó, pero no ayudó. Los límites se escogieron con los 74 túmulos del sur, donde encontró 47 con 5 falsos, y no se tocaron después.</p>
+
+<h2>Míralo tú</h2>
 <p>Elige una zona y búscalos primero sin ayuda. Después pulsa «Mostrar los túmulos conocidos» y compara.</p>
 
-<section><h2>Las cuatro vistas</h2>
+<section><h2>Las cuatro vistas de la mitad sur</h2>
 <div class="bar" id="bar"></div>
 <div class="legend"><span><i style="background:var(--mark)"></i>En pie según el mapa oficial de 2002</span><span><i style="border:2px dashed #888"></i>Otros registros: arrasados, dudosos, muy bajos o hundidos</span></div>
 <div class="views" id="views"></div>
@@ -47,7 +76,7 @@ table{border-collapse:collapse;font-size:15px;margin:12px 0}th,td{text-align:lef
 <h2>Dónde están esas zonas</h2>
 <p>Relieve local de la mitad sur de la carta: 5 km de oeste a este y 2 km de sur a norte.</p>
 <div class="pic"><img src="img/sur_relieve.jpg" alt="Relieve local de la mitad sur, con las tres zonas marcadas"><svg id="map" viewBox="0 0 5000 2000"></svg></div>
-<p class="note">La mitad norte no aparece a propósito. Ahí se medirá el detector en la fase 3, y verla antes haría trampa. Por eso tampoco sale el círculo de piedras, que queda unos 200 m al norte del límite.</p>
+<p class="note">En esta mitad se ajustó el detector. La norte no se dibujó hasta después de medirla.</p>
 
 <h2>Cortes del terreno</h2>
 <p>Cada corte cruza un túmulo de oeste a este. Los puntos son los rebotes reales del láser en una franja de 2 m, y la línea es el terreno que se usa en los mapas. Si el filtrado hubiera borrado un túmulo, la línea pasaría plana por debajo de los puntos.</p>
@@ -93,6 +122,8 @@ $$("#map").append(el("rect",{x:z.x,y:z.y,width:D.side,height:D.side,fill:"none",
 $$("#map").append(el("text",{x:z.x+18,y:z.y+D.side-24,"font-size":72,fill:"#191919",stroke:"#fff","stroke-width":14,"paint-order":"stroke","font-family":"system-ui"},z.name))});
 const t=document.createElement("button");t.setAttribute("aria-pressed","false");t.textContent="Mostrar los túmulos conocidos";
 t.onclick=()=>{const on=views.classList.toggle("known");t.setAttribute("aria-pressed",on);t.textContent=on?"Ocultar los túmulos conocidos":"Mostrar los túmulos conocidos"};bar.append(t);show(0);
+for(const m of D.result.marks)$$("#north").append(el("circle",{cx:m.x,cy:m.y,r:m.w/2+18,fill:"none",stroke:m.found?"#ffd400":"#fff","stroke-width":11,...(m.found?{}:{"stroke-dasharray":"22 14"}),style:"filter:drop-shadow(0 0 5px #000)"}));
+for(const k in D.result.examples){const f=document.createElement("figure");f.innerHTML=`<div class="pic"><img src="img/perdido_$${k}.jpg" alt=""></div><figcaption>$${D.result.examples[k]}</figcaption>`;$$("#lost").append(f)}
 const NAMES=["El que más sobresale","El de en medio","El que menos sobresale"];
 D.sections.forEach((s,i)=>{const L=52,W=1200,zs=s.line.map(p=>p[1]),lo=Math.floor(Math.min(...zs))-1,hi=Math.ceil(Math.max(...zs))+3,sx=(W-L-10)/120,sy=sx*4,H=(hi-lo)*sy+44;
 const X=v=>L+(v+60)*sx,Y=v=>10+(hi-v)*sy,box=document.createElement("div");box.className="cut";

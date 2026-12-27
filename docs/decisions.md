@@ -87,3 +87,19 @@ The report only has the south half, where the detector is adjusted. Seeing the n
 If the outlines are there from the start, the eye finds a mound inside each one. The owner looks first, and compares after.
 
 The page marks only what is in the official lists. It does not point at anything else, and it has no coordinates.
+
+## 19. How a hit and a false mark are counted
+
+Written in `scripts/detect.py` before the first run. A mark counts if its centre is inside the outline of a standing barrow, or up to 5 m out of it. Marks on any other record, or in a place protected as a barrow, count as nothing. Two marks on one barrow are one hit. Everything else is false.
+
+## 20. The north half is measured once
+
+The script refuses to change the limits after the north half has been measured. Seven clear barrows were missed for being narrow, and a lower limit would find them. It was not changed: a test that is used to adjust is not a test.
+
+## 21. A limit for the greatest width
+
+The first version had none, and gave 28 false marks in the south, many of them natural hills. With a limit of 35 m, and rounder shapes, it gave 5. This was done looking only at the south half.
+
+## 22. The false marks are not drawn
+
+The report says how many there are and what they look like, but not where. Three of them are not explained, and the rule about possible sites covers them. The map of the north half only marks barrows of the official lists.

@@ -1,0 +1,17 @@
+{
+ "limits": {
+  "height_m": 0.4,
+  "width_min_m": 10,
+  "width_max_m": 35,
+  "lower_around": 0.95,
+  "roundness": 0.8,
+  "slope_min_deg": 0
+ },
+ "south_half": {
+  "found": 47,
+  "missed": 27,
+  "false": 5,
+  "ignored": 7,
+  "f1": 0.746031746031746
+ }
+}

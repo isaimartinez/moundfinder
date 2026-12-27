@@ -1,7 +1,8 @@
-"""Draw the four views and the cross sections, and write reporte/index.html.
+"""Draw the views, the cross sections and the result, and write reporte/index.html.
 
-Only the south half is drawn. It is the half where the detector is adjusted. The
-north half is kept unseen until it is measured in phase 3.
+The four views only have the south half, where the detector was adjusted. The
+north half is drawn once it has been measured, and only with the barrows of the
+official lists. The false marks are never drawn: their place stays in privado/.
 
     .venv/bin/python scripts/build_report.py
 """
@@ -34,6 +35,14 @@ ZONES = [
 ]
 SMOOTH = 20  # metres. The local relief is the terrain minus this smoothing
 SKY_REACH, SKY_WAYS = 20, 16
+# One missed barrow for each cause, with what is seen in it.
+EXAMPLES = {
+    "858720": "Chicos: tres en fila, claros a la vista, pero de menos de 10 m a media altura.",
+    "219489": "Alargado: es un túmulo largo, y el detector busca formas redondas.",
+    "219708": "Dañado: le falta un pedazo y ya no cuenta como redondo.",
+    "219438": "Cortado: un camino hundido le quitó un lado.",
+    "219444": "Aplanado: en el terreno ya no queda nada.",
+}
 SECTION, STRIP = 60, 1  # half length and half width of a cross section
 
 
@@ -128,10 +137,37 @@ def cut(barrow: dict, terrain: np.ndarray) -> dict:
     }
 
 
+def result(records: list[dict], relief: np.ndarray) -> dict:
+    """The barrows of the north half, found and missed, and a few of the missed."""
+    out = json.loads((ROOT / "reference" / "result.json").read_text())
+    said = f"encontró {out['found']} de {out['barrows']} y marcó {out['false']} falsos"
+    if said not in (ROOT / "scripts" / "report.template.html").read_text():
+        raise SystemExit("The text of the report does not say what the result says")
+    north = {r["id"]: r for r in records if r["half"] == "measure" and r["expected"] == "standing"}
+    marks = [
+        {
+            "x": round(float(r["easting"]) - WEST),
+            "y": round(TOP - float(r["northing"])),
+            "w": float(r["width_m"]),
+            "found": key in out["found_ids"],
+        }
+        for key, r in north.items()
+    ]
+    pixels = ramp(relief, -1, 1, RELIEF)
+    save(pixels, "norte_relieve.jpg", 2500)
+    for key in EXAMPLES:
+        if key not in out["missed_because"]:
+            raise SystemExit(f"{key} is not a missed barrow any more. Choose the examples again")
+        row, column = int(TOP - float(north[key]["northing"])), int(float(north[key]["easting"]) - WEST)
+        save(pixels[row - 40 : row + 40, column - 40 : column + 40], f"perdido_{key}.jpg", 400)
+    return {"marks": marks, "examples": EXAMPLES}
+
+
 def main() -> int:
     (REPORT / "img").mkdir(parents=True, exist_ok=True)
     with (ROOT / "reference" / "stonehenge_barrows.csv").open() as file:
-        records = [r for r in csv.DictReader(file) if r["half"] == "adjust"]
+        everything = list(csv.DictReader(file))
+    records = [r for r in everything if r["half"] == "adjust"]
     with rasterio.open(DATA / "terrain_1m.tif") as file:
         first = TOP - SPLIT - MARGIN
         z = file.read(1, window=Window(0, first, EAST - WEST, file.height - first)).astype(np.float64)
@@ -179,8 +215,10 @@ def main() -> int:
     for section in sections:
         if not section["ground"]:
             raise SystemExit(f"{section['id']}: a cross section with no ground points")
+    high = whole.astype(np.float64)
+    high = (high - gaussian_filter(high, SMOOTH, mode="nearest"))[: TOP - SPLIT]
     page = Template((ROOT / "scripts" / "report.template.html").read_text())
-    data = json.dumps({"zones": zones, "sections": sections, "side": SIDE}, separators=(",", ":"))
+    data = json.dumps({"zones": zones, "sections": sections, "side": SIDE, "result": result(everything, high)}, separators=(",", ":"))
     (REPORT / "index.html").write_text(page.substitute(data=data))
     for zone in zones:
         print(zone["name"], sum(m["standing"] for m in zone["marks"]), "standing of", len(zone["marks"]))

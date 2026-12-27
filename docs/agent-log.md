@@ -73,3 +73,17 @@ The mapping looked complete. Comparing it with the protected list showed 37 reco
 The first light view was the mean of eight equal lights. They cancel: the ground looked flat, and the steepest sides turned black. No check failed, and it was only found by looking at the picture. It now uses four lights with a weight for each side, tested with a cone of 20 degrees.
 
 **Rule:** look at each picture before believing it, and test it with a shape whose answer is known.
+
+## Phase 3
+
+### A bank that passed as a mound
+
+In the invented terrain, the end of a long block passed as a round mound. The plane that takes out the tilt of the ground was following the block, and hid it. It now uses a wider ring and is not moved by a few high points. The same test then left it out.
+
+**Rule:** the invented terrain must also have what should not be found: a bank, a block, a hole and a hill.
+
+### A comparison that could not fail
+
+The command that repeats everything compared the new result with the old one, and went on even if they were different. In `sh -e`, a command that fails before `&&` does not stop the script. It was seen by reading it, and then tested with a changed result.
+
+**Rule:** run each comparison once with something that is wrong.
