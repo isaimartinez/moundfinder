@@ -30,7 +30,7 @@ A cell of 5 m does not mean a measurement every 5 m. INEGI declares at least 0.0
 | 30 m | 6 | 14 |
 | 40 m | 8 | 25 |
 
-These are the points before removing the ones that hit plants. **As a working rule, 20 m is the least that could show as a bump, and 30 m the least that could show a shape.** That rule is ours, not INEGI's, and it has not been tested.
+These are the points before removing the ones that hit plants. **As a working rule, 20 m is the least that could show as a bump, and 30 m the least that could show a shape.** That rule is ours, not INEGI's. In phase 4 it was tested in Stonehenge: with 0.03 ground points per m² the detector kept 9 of 24 barrows of 10 to 20 m, 35 of 46 of 20 to 30 m, and 11 of 13 of 30 m or more.
 
 **So, even if this LiDAR covered Tamtoc, about 12 of its 60 mounds could show as bumps, and 3 with a shape.** Of the 37 outside the plaza, 25 have a published width and 12 do not. The 23 of the plaza count as too small: the book calls all but one small.
 

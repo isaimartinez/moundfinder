@@ -1,6 +1,9 @@
 # Status
 
-**Now:** phase 3 is finished, on 2026-12-27, and the project is stopped until the owner says to go on. **Yes, a program can find known barrows, but only half of them: 36 of 70, with 17 false marks, 1.1 per km².** That is in the north half of Stonehenge, which was not used to adjust it.
+**Now:** phase 4 is finished, on 2026-12-27, and the project is stopped until the owner says to go on.
+
+- **Can a program find known barrows? Yes, but only half of them:** 36 of 70, with 17 false marks, 1.1 per km². That is in the north half of Stonehenge, which was not used to adjust it.
+- **How dense does the data have to be? 0.5 ground points per m²,** one every 1.4 m. What INEGI declares, 0.018 to 0.035, is not enough.
 
 The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for any part of the world.
 
@@ -14,8 +17,59 @@ The project was `tamtoc-lidar`, for one site in Mexico. It is `moundfinder`, for
 | **1. Stonehenge: is the data good enough?** | One LiDAR tile downloaded, its real density, and the reference of known barrows, fixed before any detector. **Stop** | Done. [The data is enough](#phase-1-what-was-measured) |
 | **2. See it** | The terrain, checked with two or three cross sections, and four views side by side in `reporte/index.html`. **Stop** | Done. [What it shows](#phase-2-what-can-be-seen) |
 | **3. Detect and measure** | A simple detector, adjusted in one half and measured in the other. Hits, misses and false marks per km², also in a zone with no known mounds | Done. [Half of them](#phase-3-what-the-detector-found) |
-| **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Next, when the owner says so |
-| **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Not started |
+| **4. How dense does it have to be?** | The same detector with fewer and fewer points, down to the density of INEGI. The result is the lowest density that works for each size of mound | Done. [0.5 ground points per m²](#phase-4-how-dense-it-has-to-be) |
+| **5. The Huasteca, with a drone** | A flight plan for a known site, with the density of phase 4. Nothing flies before the permits | Next, when the owner says so |
+
+## Phase 4: how dense it has to be
+
+`scripts/thin.py` removes ground points at random, builds the terrain again and runs the detector of phase 3 with the same limits. Five times for each density. [What counts as working](decisions.md#23-when-a-density-works-and-when-it-fails) was written before the first run.
+
+| Ground points per m² | One every | Found in the north, of 70 | Worst and best | False per km² | Found in the south, of 74 | |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2.13, all | 0.7 m | 36 | | 1.1 | 47 | |
+| 1 | 1.0 m | 35.8 | 35 to 37 | 0.9 | 46.2 | Works |
+| **0.5** | **1.4 m** | **35.4** | 34 to 37 | **1.0** | **45.4** | **Works** |
+| 0.25 | 2.0 m | 34.8 | 33 to 37 | 1.0 | 44.6 | Works |
+| 0.12 | 2.9 m | 33.6 | 32 to 36 | 1.0 | 43.8 | Works |
+| 0.06 | 4.1 m | 33.2 | 31 to 34 | 1.2 | 39.4 | Works in the north. In the south it would not |
+| 0.03 | 5.8 m | 24.4 | 22 to 29 | 1.2 | 33.8 | Gets worse |
+| 0.015 | 8.2 m | 17.8 | 16 to 19 | 1.1 | 24.4 | Fails |
+
+**By width,** over the barrows that it finds with all the points, in the two halves:
+
+| Width | 2.13 | 0.5 | 0.25 | 0.12 | 0.06 | 0.03 | 0.015 | Lowest that keeps 90% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 to 20 m | 24 | 22.2 | 20.6 | 19.8 | 16.0 | 9.4 | 4.2 | **0.5** |
+| 20 to 30 m | 46 | 44.6 | 44.2 | 44.0 | 42.4 | 34.6 | 26.2 | **0.06** |
+| 30 m or more | 13 | 13 | 13 | 11.8 | 11.4 | 11.4 | 9.0 | 0.12, but there are only 13 |
+
+It finds no barrow of less than 10 m at any density, because the limits leave them out.
+
+### Why 0.5 and not less
+
+The points of this flight have good heights. With a separate error added to each point, the mean of three times in the north was:
+
+| Ground points per m² | Error | Found | False marks |
+| --- | --- | --- | --- |
+| 0.5 | 0.1 m | 35 | 16 |
+| 0.5 | 0.2 m | 34 | 18 |
+| 0.06 | 0.1 m | 30 | 21 |
+| 0.06 | 0.2 m | 27 | **73** |
+
+With 0.5 there are enough points to cancel the errors. With 0.06 there are not. This was added after seeing the first table, as a check, and it is not part of the rule.
+
+### What it means
+
+- **For INEGI:** with 0.03 it finds two of each three that it found with all the points, and with 0.015 half. Of the ones of 10 to 20 m it finds 9 and 4 of 24.
+- **For the drone:** 0.5 is the least **on the ground, after removing the plants**. The flight in Chiapas got 15 to 65, so the number of points is not the difficult part. Separating the ground from the plants is.
+- **This is the best case.** Only points that were already well classified were removed. With few points between tall plants, that classification can also fail, and it was not tested.
+- **More than 2.13 was not tested,** because the data has no more. It is not known if a denser flight would find the small ones.
+
+### The checks
+
+- With all the points it gives exactly the result of phase 3.
+- With almost none, 0.002 per m², it finds 0 and 1. So the test can fail.
+- Below 0.2 points per m² the holes are filled in another way, because the first one leaves gaps. At 0.25, 0.5 and 1 the two ways differ in 1 to 3 barrows.
 
 ## Phase 3: what the detector found
 
@@ -151,11 +205,12 @@ That was a research machine. What a drone that can be bought or rented gives was
 
 ## What is needed from the owner
 
-- **To say if phase 4 starts.** It needs no more downloads and no more tools.
+- **To say if phase 5 starts.** It is only a plan on paper. Nothing flies.
 - **For phase 5, and with no hurry:** which permit INAH asks for to fly LiDAR over an archaeological zone. It takes time, so it is better to ask early.
 
 ## Not verified
 
+- **How the detector works under tall plants.** Stonehenge has almost none, and phase 4 only removed points that were already classified.
 - **What the three unknown false marks are.** They are only candidates, and nobody looked at them on the ground.
 - **If it works in another place.** It was tested in one sheet of open grass. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
 - **If the 144 still stand.** The mapping is from 2002, and nobody visited them for this.

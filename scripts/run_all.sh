@@ -1,6 +1,9 @@
 #!/bin/sh
 # Repeat everything from the files that are already downloaded in datos/.
 # The detector keeps its limits: this measures it again, and does not adjust it.
+#
+#   scripts/run_all.sh           about a minute
+#   scripts/run_all.sh density   also removes points, in about eight minutes
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONDONTWRITEBYTECODE=1
@@ -12,12 +15,20 @@ $python scripts/measure_density.py > /dev/null &
 density=$!
 $python scripts/build_terrain.py
 wait $density
-cp reference/result.json datos/stonehenge/result.before.json
+same() {
+    if cmp "reference/$1" "datos/stonehenge/before.$1"; then
+        echo "$1 is the same."
+    else
+        echo "$1 changed. The one before is in datos/stonehenge/before.$1"
+        exit 1
+    fi
+}
+cp reference/result.json datos/stonehenge/before.result.json
 $python scripts/detect.py measure --again
-if cmp reference/result.json datos/stonehenge/result.before.json; then
-    echo "The result is the same."
-else
-    echo "The result changed. The one before is in datos/stonehenge/result.before.json"
-    exit 1
+same result.json
+if [ "$1" = density ]; then
+    cp reference/density_result.json datos/stonehenge/before.density_result.json
+    $python scripts/thin.py
+    same density_result.json
 fi
 $python scripts/build_report.py

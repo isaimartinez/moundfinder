@@ -218,7 +218,8 @@ def main() -> int:
     high = whole.astype(np.float64)
     high = (high - gaussian_filter(high, SMOOTH, mode="nearest"))[: TOP - SPLIT]
     page = Template((ROOT / "scripts" / "report.template.html").read_text())
-    data = json.dumps({"zones": zones, "sections": sections, "side": SIDE, "result": result(everything, high)}, separators=(",", ":"))
+    density = json.loads((ROOT / "reference" / "density_result.json").read_text())["levels"]
+    data = json.dumps({"zones": zones, "sections": sections, "side": SIDE, "result": result(everything, high), "density": density}, separators=(",", ":"))
     (REPORT / "index.html").write_text(page.substitute(data=data))
     for zone in zones:
         print(zone["name"], sum(m["standing"] for m in zone["marks"]), "standing of", len(zone["marks"]))

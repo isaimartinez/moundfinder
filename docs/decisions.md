@@ -103,3 +103,19 @@ The first version had none, and gave 28 false marks in the south, many of them n
 ## 22. The false marks are not drawn
 
 The report says how many there are and what they look like, but not where. Three of them are not explained, and the rule about possible sites covers them. The map of the north half only marks barrows of the official lists.
+
+## 23. When a density works and when it fails
+
+Written before the first run of phase 4. The detector and its limits are the ones of phase 3 and do not change. Ground points are removed at random, five times for each density, and the terrain is built again each time.
+
+- **Works:** in the north half it finds at least 90% of what it finds with all the points, with no more than 1.5 times the false marks. It uses the mean of the five times.
+- **Fails:** it finds less than half of what it finds with all the points.
+- **By width:** the same 90%, only over the barrows that it finds with all the points, in the two halves together. One half has too few of each width.
+
+## 24. The advice is 0.5, and not the lowest that works
+
+By the rule of decision 23, 0.06 works in the north half. It is not the advice, for three reasons: the south half would not pass at 0.06, the barrows of 10 to 20 m need 0.5, and with height errors of 0.2 m it gives four times the false marks.
+
+## 25. Two ways to fill the holes
+
+The way of phase 2 averages the neighbors, and with few points it leaves gaps. Below 0.2 points per m² a flat triangle between each three points is used. It was compared with the first way at three densities, and tested with a plane and a mound whose answer is known.

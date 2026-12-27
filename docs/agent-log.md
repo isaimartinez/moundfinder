@@ -87,3 +87,11 @@ In the invented terrain, the end of a long block passed as a round mound. The pl
 The command that repeats everything compared the new result with the old one, and went on even if they were different. In `sh -e`, a command that fails before `&&` does not stop the script. It was seen by reading it, and then tested with a changed result.
 
 **Rule:** run each comparison once with something that is wrong.
+
+## Phase 4
+
+### A result that looked too good
+
+At 0.06 points per m², one every 4 m, the detector was still finding almost the same. Before believing it, two checks were added: almost no points, where it has to find nothing, and worse heights. The first one passed. The second one showed that 0.06 only works with very good heights, and that changed the advice to 0.5.
+
+**Rule:** when a result is better than expected, look for the condition that makes it possible.

@@ -4,7 +4,7 @@ A small test with one question: **can a program find, in public LiDAR data, the 
 
 It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
 
-**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². How dense the data has to be is not measured yet. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
+**Status: early.** The LiDAR of Stonehenge has 2.13 ground points per m², and 107 of its 144 standing barrows rise above the ground around them. A simple detector, adjusted in the south half, found 36 of the 70 in the north half, with 1.1 false marks per km². It needs about 0.5 ground points per m², and what INEGI declares for Mexico is 0.018 to 0.035. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
@@ -40,6 +40,12 @@ One command repeats everything else, in about a minute. It stops if the result i
 
 ```bash
 scripts/run_all.sh
+```
+
+This one also removes points to measure the density, and takes about eight minutes:
+
+```bash
+scripts/run_all.sh density
 ```
 
 Then open `reporte/index.html`. It is in Spanish and works with no connection.
