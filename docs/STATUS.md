@@ -331,7 +331,7 @@ Nothing is urgent, and the project can end here. To go on, there are two ways, a
 - **What the marks with no mound are** in the Middle Usumacinta. They were not looked at, on purpose.
 - **A forest that is taller, thicker or with hills.**
 - **What the three unknown false marks are.** They are only candidates, and nobody looked at them on the ground.
-- **If it works in another place.** It was tested in three sheets of the same kind of open grass, side by side. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
+- **If it works in another place.** It was tested in three sheets side by side, in the same region of England. With the limits chosen on only 30 barrows of the south, it gave 189 false marks on the other 44. The limits depend on having enough examples.
 - **If the 144 still stand.** The mapping is from 2002, and nobody visited them for this.
 - **Why 37 of them do not rise.** It can be the ground, or the outline of 2002 can be out of place.
 - **The reference is not complete.** Of the protected records with a clear number in their name, some have fewer barrows drawn than the name says. None of the 17 false marks is inside an area protected as a barrow.

@@ -165,20 +165,47 @@ def result(records: list[dict], relief: np.ndarray) -> dict:
 
 def forest_words() -> list[str]:
     """What the report has to say about the test under trees."""
-    levels = json.loads((ROOT / "reference" / "forest_result.json").read_text())["levels"]
-    trees, clear = levels[0]["cover"]["trees"], levels[0]["cover"]["open"]
+    first, second = (json.loads((ROOT / "reference" / f"forest_result{end}.json").read_text())["levels"][0]["cover"]
+                     for end in ("", "_2"))
 
     def percent(pair: list[int]) -> str:
         return f"{100 * pair[0] / pair[1]:.0f}"
 
     said = [
-        f"encontró {percent(trees['tamtoc'])} de cada 100 montículos bajo los árboles"
-        f" y {percent(clear['tamtoc'])} de cada 100 en campo abierto"
+        f"encontró {percent(d['trees']['tamtoc'])} de cada 100 montículos bajo los árboles"
+        f" y {percent(d['open']['tamtoc'])} de cada 100 en campo abierto"
+        for d in (first, second)
     ]
-    for width, height in ((12, 2), (20, 0.5), (20, 1), (20, 2), (30, 0.5), (30, 1)):
+    said.append(f"bajo árboles puso {second['trees']['marks_with_no_mound_per_km2']} marcas por km² donde yo no puse nada,"
+                f" y el anterior {first['trees']['marks_with_no_mound_per_km2']}.")
+    for width, height in ((12, 1), (12, 2), (20, 0.5), (20, 1), (20, 2), (30, 0.5), (30, 1)):
         size = f"{width}x{float(height)}"
         said.append(f"<td>{width} m de ancho y {height} m de alto</td>"
-                    f"<td>{percent(trees['round'][size])} %</td><td>{percent(clear['round'][size])} %</td>")
+                    + "".join(f"<td>{percent(d[cover]['round'][size])} %</td>" for cover in ("trees", "open") for d in (first, second)))
+    return said
+
+
+def exam_words() -> list[str]:
+    """What the report has to say about the final test."""
+    exam = json.loads((ROOT / "reference" / "exam_result.json").read_text())
+    after = json.loads((ROOT / "reference" / "exam_after.json").read_text())
+    total, sheets = exam["total"], exam["sheets"]
+    first, second = total["first"], total["second"]
+    said = [
+        f"encontró {second['found']} de {total['barrows']} y marcó {second['false']} falsos, {second['false_per_km2']} por km².",
+        f"<th>{total['barrows']} túmulos en {total['km2']:.1f} km²</th>",
+        f"<td>{first['found']}</td><td>{second['found']}</td>",
+        f"<td>{first['false']}, {first['false_per_km2']} por km²</td><td><b>{second['false']}, {second['false_per_km2']} por km²</b></td>",
+        f"De los {after['missed_by_the_second']} que se le fueron, {after['missed_that_rise_less_than_0.3_m']} no sobresalen",
+        f"{after['found_by_both']} de los {second['found']} coinciden",
+        f"marcó {sheets['SU14se']['second']['false']} en una carta y {sheets['SU14ne']['second']['false']} en la otra",
+    ]
+    for width, name in (("0-10", "Menos de 10 m de ancho"), ("10-20", "10 a 20 m"), ("20-30", "20 a 30 m"), ("30-999", "30 m o más")):
+        cells = ""
+        for way in ("first", "second"):
+            found, of = np.sum([s[way]["found_by_width"][width] for s in sheets.values()], axis=0)
+            cells += f"<td>{found} de {of}</td>"
+        said.append(f"<td>{name}</td>{cells}")
     return said
 
 
@@ -246,6 +273,7 @@ def main() -> int:
         f"<td>{largest['hours_in_the_air']} horas, {largest['batteries']} baterías</td>",
         f"desde al menos {largest['takeoff_places']} lugares",
         *forest_words(),
+        *exam_words(),
     ):
         if said not in text:
             raise SystemExit(f"The report does not say what the results have: {said}")

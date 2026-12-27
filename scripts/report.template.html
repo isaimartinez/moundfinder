@@ -36,36 +36,56 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <body>
 <main>
 <h1>¿Puede un programa encontrar los túmulos conocidos?</h1>
-<p><b>Sí, pero solo la mitad: encontró 36 de 70 y marcó 17 falsos, 1.1 por km².</b> Es lo que hizo en la mitad norte de Stonehenge, que no se usó para ajustarlo.</p>
+<p><b>Sí, pero no todos: encontró 64 de 104 y marcó 46 falsos, 0.97 por km².</b> Es el examen final, en dos cartas junto a Stonehenge que ningún detector había visto.</p>
 <ul>
-<li>De los 52 que sobresalen más de 30 cm encontró 33. De los otros 18, casi planos, encontró 3.</li>
-<li>Dos de cada tres marcas que cuentan son un túmulo conocido.</li>
-<li>Le bastan 0.5 puntos de suelo por m². Aquí hay 2.1, y lo que declara el INEGI no alcanza.</li>
-<li>En una selva real, con montículos inventados, los árboles escondieron pocos. <a href="#selva">El tamaño importa mucho más</a>.</li>
-<li>Un dron daría eso y más en Tamtoc, pero hoy no se puede volar: <a href="#vuelo">primero tiene que autorizarlo el INAH</a>.</li>
-<li>Con 70 túmulos el dato no es exacto: lo real puede andar entre 40 % y 63 %.</li>
+<li>De cada 10 marcas que cuentan, casi 6 son un túmulo conocido.</li>
+<li>De los 40 que se le fueron, 13 no sobresalen ni 30 cm. Los otros 27 sí, y se podrían encontrar.</li>
+<li>El consejo es medio punto de suelo por m². La carta de Stonehenge tiene 2.1, y lo que declara el INEGI no alcanza.</li>
+<li>En la selva solo se probó con montículos inventados. <a href="#selva">Nadie ha medido cuántos reales encuentra</a>.</li>
+<li>Un dron daría esa densidad y más en Tamtoc, pero hoy no se puede volar: <a href="#vuelo">primero tiene que autorizarlo el INAH</a>.</li>
+<li>Con 104 túmulos el dato no es exacto: lo real puede andar entre 52 % y 70 %.</li>
 </ul>
 
-<h2>Qué encontró y qué se le fue</h2>
+<h2>El examen final</h2>
+<p>Hay dos detectores. El anterior exige seis reglas, y el nuevo suma diez medidas de la forma del suelo. Los dos, la lista de túmulos y la regla para comparar se guardaron antes de descargar el terreno, y se midió una sola vez.</p>
+<div class="tw fl"><table><thead><tr><th>104 túmulos en 47.6 km²</th><th>Anterior</th><th>Nuevo</th></tr></thead><tbody>
+<tr><td><b>Encontrados</b></td><td>64</td><td>64</td></tr>
+<tr><td><b>Falsos</b></td><td>92, 1.93 por km²</td><td><b>46, 0.97 por km²</b></td></tr>
+<tr><td>Menos de 10 m de ancho</td><td>0 de 1</td><td>0 de 1</td></tr>
+<tr><td>10 a 20 m</td><td>14 de 30</td><td>16 de 30</td></tr>
+<tr><td>20 a 30 m</td><td>37 de 53</td><td>34 de 53</td></tr>
+<tr><td>30 m o más</td><td>13 de 20</td><td>14 de 20</td></tr></tbody></table></div>
+<ul>
+<li><b>Por la regla, el nuevo no es mejor,</b> porque tenía que encontrar más. Se usa porque se equivoca la mitad.</li>
+<li><b>Encuentran casi los mismos:</b> 61 de los 64 coinciden.</li>
+<li><b>En Stonehenge parecía más.</b> Ahí el nuevo encontró 96 de 144 y el anterior 83, pero esa carta ya se conocía.</li>
+<li><b>Los falsos cambian mucho de un lugar a otro:</b> el nuevo marcó 35 en una carta y 11 en la otra, del mismo tamaño. No los miré, así que no sé qué son.</li>
+</ul>
+<p class="note">Son las cartas SU14se y SU14ne, vecinas de la primera. No prueba que funcione igual en México.</p>
+
+<h2>La primera prueba</h2>
+<p><b>El detector anterior encontró 36 de 70 y marcó 17 falsos, 1.13 por km².</b> Fue en la mitad norte de Stonehenge, que no se usó para ajustarlo. De los 52 túmulos que sobresalen más de 30 cm encontró 33, y de los otros 18, casi planos, 3. Todo lo que sigue hasta la prueba de densidad es de ese detector.</p>
+
+<h3>Qué encontró y qué se le fue</h3>
 <div class="legend"><span><i style="background:var(--mark)"></i>Encontrado: 36</span><span><i style="border:2px dashed #888"></i>Perdido: 34</span></div>
 <div class="pic"><img src="img/norte_relieve.jpg" alt="Relieve local de la mitad norte con los túmulos encontrados y perdidos"><svg id="north" viewBox="0 0 5000 3000"></svg></div>
 <p class="note">Mitad norte de la carta: 5 × 3 km. Solo se marcan túmulos de las listas oficiales. Los falsos no se dibujan, porque la posición de algo sin registrar no sale de tu computadora.</p>
 <table><thead><tr><th>Ancho del túmulo</th><th>Encontró</th></tr></thead><tbody>
 <tr><td>Menos de 10 m</td><td>0 de 3</td></tr><tr><td>10 a 20 m</td><td>13 de 31</td></tr><tr><td>20 a 30 m</td><td>18 de 26</td></tr><tr><td>30 m o más</td><td>5 de 10</td></tr><tr><td><b>Todos</b></td><td><b>36 de 70</b></td></tr><tr><td>Si los túmulos estuvieran en lugares al azar</td><td>0.3 de 70</td></tr></tbody></table>
 
-<h2>Por qué se le fueron 34</h2>
+<h3>Por qué se le fueron 34</h3>
 <table><thead><tr><th>Motivo</th><th>Túmulos</th></tr></thead><tbody>
 <tr><td>Casi no sobresalen, o nada</td><td>14</td></tr><tr><td>No son redondos, están dañados o pegados a otra cosa</td><td>13</td></tr><tr><td>Se ven, pero son más angostos que el mínimo del detector</td><td>7</td></tr></tbody></table>
 <div class="lost" id="lost"></div>
 
-<h2>Qué eran los 17 falsos</h2>
+<h3>Qué eran los 17 falsos</h3>
 <table><thead><tr><th>Lo que se ve</th><th>Falsos</th></tr></thead><tbody>
 <tr><td>Casas, terrazas y obras</td><td>12</td></tr><tr><td>Un bordo junto a un camino</td><td>1</td></tr><tr><td>Casi seguro un túmulo conocido, dibujado a 27 m de donde está</td><td>1</td></tr><tr><td>No sé qué son</td><td>3</td></tr></tbody></table>
 <p>Los clasifiqué mirando el relieve, no en el terreno. Cerros naturales y orillas de río salieron en la mitad sur, y el ancho máximo quitó los cerros.</p>
-<p>En 4.75 km² sin ningún túmulo conocido marcó 5 lugares: 1.1 por km². Es la misma proporción, así que en una zona nueva hay que esperar más o menos un falso por km².</p>
+<p>En 4.75 km² sin ningún túmulo conocido marcó 5 lugares: 1.1 por km². Parecía que en una zona nueva habría más o menos un falso por km², pero en el examen final este detector marcó casi dos.</p>
 
 <h2>¿Qué tan densos tienen que ser los datos?</h2>
-<p><b>Medio punto de suelo por m², o sea uno cada 1.4 m.</b> Quité puntos al azar, rehíce el terreno y corrí el mismo detector, cinco veces por densidad.</p>
+<p><b>Medio punto de suelo por m², o sea uno cada 1.4 m.</b> Quité puntos al azar, rehíce el terreno y corrí el detector anterior, cinco veces por densidad.</p>
 <div class="cut"><h3>Túmulos que encontró en la mitad norte, de 70</h3><p class="note" id="dnote"></p><div id="dchart"></div></div>
 <div class="tw"><table id="dtable"><thead><tr><th>Puntos de suelo por m²</th><th>Un punto cada</th><th>Encontró de 70</th><th>Falsos por km²</th><th>10 a 20 m</th><th>20 a 30 m</th><th>30 m o más</th></tr></thead><tbody></tbody></table></div>
 <p class="note">Las tres últimas columnas usan las dos mitades: de los túmulos de ese ancho que encuentra con todos los puntos, cuántos sigue encontrando.</p>
@@ -73,6 +93,7 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <li><b>Los chicos se pierden primero.</b> Los de 10 a 20 m piden 0.5 puntos por m². Los de 20 a 30 m aguantan hasta 0.06.</li>
 <li><b>0.06 solo sirve si las alturas son muy exactas.</b> Con errores de 20 cm por punto marcó unos 73 falsos en vez de 17. Con 0.5 puntos aguantó ese error.</li>
 <li><b>El INEGI declara de 0.018 a 0.035.</b> Con 0.03 encontró 24 y con 0.015 encontró 18.</li>
+<li><b>El detector nuevo también se probó así,</b> y funcionó hasta 0.12. El consejo no cambia, porque con tan pocos puntos todo depende de que las alturas sean muy exactas.</li>
 <li><b>Más de 2.1 no se pudo probar,</b> porque estos datos no tienen más.</li>
 </ul>
 <p>Es el mejor caso: solo quité puntos que ya estaban bien separados de las plantas. Entre plantas altas, con pocos puntos, esa separación también puede fallar.</p>
@@ -80,22 +101,23 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <p class="note">El mismo lugar de la mitad sur, Normanton Down, 600 × 600 m, en relieve local.</p>
 
 <h2 id="selva">¿Y debajo de la selva?</h2>
-<p><b>Los árboles esconden poco: encontró 37 de cada 100 montículos bajo los árboles y 39 de cada 100 en campo abierto.</b> Son montículos inventados, con las medidas publicadas de Tamtoc, puestos sobre el suelo real de una selva del Usumacinta medio.</p>
-<p>No es cuántos montículos reales encontraría. Los reales están gastados, cortados o pegados a otros. No encontré una lista abierta de montículos bajo selva, uno por uno, para medir eso.</p>
+<p><b>Los árboles esconden poco: el detector nuevo encontró 69 de cada 100 montículos bajo los árboles y 76 de cada 100 en campo abierto.</b> El anterior encontró 37 de cada 100 montículos bajo los árboles y 39 de cada 100 en campo abierto. Son montículos inventados, con las medidas publicadas de Tamtoc, puestos sobre el suelo real de una selva del Usumacinta medio.</p>
+<p><b>No es cuántos montículos reales encontraría.</b> Los reales están gastados, cortados o pegados a otros. No encontré una lista abierta de montículos bajo selva, uno por uno, para medir eso.</p>
 <h3>El tamaño decide</h3>
-<div class="tw fl"><table><thead><tr><th>Montículo redondo</th><th>Bajo árboles</th><th>Campo abierto</th></tr></thead><tbody>
-<tr><td>12 m de ancho y 2 m de alto</td><td>12 %</td><td>16 %</td></tr>
-<tr><td>20 m de ancho y 0.5 m de alto</td><td>61 %</td><td>73 %</td></tr>
-<tr><td>20 m de ancho y 1 m de alto</td><td>90 %</td><td>94 %</td></tr>
-<tr><td>20 m de ancho y 2 m de alto</td><td>97 %</td><td>99 %</td></tr>
-<tr><td>30 m de ancho y 0.5 m de alto</td><td>48 %</td><td>59 %</td></tr>
-<tr><td>30 m de ancho y 1 m de alto</td><td>84 %</td><td>91 %</td></tr></tbody></table></div>
+<div class="tw fl"><table><thead><tr><th>Montículo redondo</th><th>Bajo árboles, anterior</th><th>Bajo árboles, nuevo</th><th>Abierto, anterior</th><th>Abierto, nuevo</th></tr></thead><tbody>
+<tr><td>12 m de ancho y 1 m de alto</td><td>1 %</td><td>84 %</td><td>0 %</td><td>89 %</td></tr>
+<tr><td>12 m de ancho y 2 m de alto</td><td>12 %</td><td>91 %</td><td>16 %</td><td>97 %</td></tr>
+<tr><td>20 m de ancho y 0.5 m de alto</td><td>61 %</td><td>58 %</td><td>73 %</td><td>71 %</td></tr>
+<tr><td>20 m de ancho y 1 m de alto</td><td>90 %</td><td>87 %</td><td>94 %</td><td>92 %</td></tr>
+<tr><td>20 m de ancho y 2 m de alto</td><td>97 %</td><td>95 %</td><td>99 %</td><td>99 %</td></tr>
+<tr><td>30 m de ancho y 0.5 m de alto</td><td>48 %</td><td>47 %</td><td>59 %</td><td>56 %</td></tr>
+<tr><td>30 m de ancho y 1 m de alto</td><td>84 %</td><td>81 %</td><td>91 %</td><td>88 %</td></tr></tbody></table></div>
 <ul>
-<li><b>Los montículos de la plaza de Tamtoc se le irían casi todos.</b> Miden 11.5 m en promedio, y el detector busca más anchos porque se ajustó con Stonehenge.</li>
-<li><b>Con 16 veces menos puntos falla,</b> si además el suelo se separa de las plantas con un programa sencillo. Quedan 0.3 puntos por m² bajo los árboles, menos de los 0.5 que ya pedía.</li>
-<li><b>Puso unas 10 marcas por km² donde yo no puse nada,</b> contra 1.1 falsos por km² en Stonehenge. Pueden ser casas, lomas o montículos de verdad. No las miré ni guardé dónde están, porque el proyecto no busca sitios nuevos.</li>
+<li><b>El cambio está en los chicos.</b> Los de la plaza de Tamtoc miden 11.5 m en promedio. Al detector anterior se le irían casi todos, y el nuevo sí encuentra ese ancho.</li>
+<li><b>Con 16 veces menos puntos los dos empeoran,</b> si además el suelo se separa de las plantas con un programa sencillo. Quedan 0.3 puntos por m² bajo los árboles, menos de los 0.5 que se recomiendan. El nuevo baja de 69 a 61 de cada 100, y pone más marcas de sobra.</li>
+<li><b>El nuevo marca más de sobra:</b> bajo árboles puso 10.7 marcas por km² donde yo no puse nada, y el anterior 7.1. En eso no cumplió la regla. Pueden ser casas, lomas o montículos de verdad. No las miré ni guardé dónde están, porque el proyecto no busca sitios nuevos.</li>
 </ul>
-<p class="note">Fueron 24 cuadros de 500 m escogidos al azar, 6 km² en total, casi planos y con árboles de unos 11 m. Una selva más alta, más cerrada o con cerros no se probó. La diferencia entre 37 y 39 es tan chica que puede ser casualidad.</p>
+<p class="note">Fueron 24 cuadros de 500 m escogidos al azar, 6 km² en total, casi planos y con árboles de unos 11 m. Una selva más alta, más cerrada o con cerros no se probó. La diferencia entre 37 y 39 del anterior es tan chica que puede ser casualidad.</p>
 
 <h2 id="vuelo">El vuelo en la Huasteca, en papel</h2>
 <p><b>Hoy no se puede volar Tamtoc. Primero tiene que autorizarlo el INAH.</b> El vuelo en sí es corto: unas 3 horas en el aire, desde al menos 5 lugares. No se ha volado, pedido ni comprado nada.</p>
@@ -118,7 +140,7 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <tr><td>En el aire, para 175 hectáreas</td><td>2.9 horas, 10 baterías</td></tr>
 <tr><td>Distancia al aeropuerto de Tamuín</td><td>12 km; el mínimo sin permiso especial es 9.2</td></tr></tbody></table></div>
 <p class="note">Son cálculos con un sensor de ejemplo, el Zenmuse L2, y no los comparé con un vuelo real. No sé qué tan cerrada es la vegetación de Tamtoc.</p>
-<p>De los 25 montículos de fuera de la plaza con ancho publicado, 17 miden lo que busca el detector. Los otros 8 se le irían aunque los datos fueran perfectos.</p>
+<p>De los 25 montículos de fuera de la plaza con ancho publicado, 17 miden lo que busca el detector anterior. Los otros 8 se le irían aunque los datos fueran perfectos. El nuevo no tiene un ancho mínimo fijo.</p>
 <h3>Lo primero: preguntarle al INAH</h3>
 <p>Es gratis, y si ya existe un LiDAR de Tamtoc no hace falta volar. Este texto no se ha enviado; lo mandas tú si quieres.</p>
 <div class="letter"><button id="copy" type="button">Copiar el texto</button><div id="letter"><p>Buen día:</p>
@@ -132,8 +154,9 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <p>No se ha hecho ni se hará ningún vuelo sin su autorización. Gracias.</p></div></div>
 <p class="note">No pude abrir la norma del INAH para investigación arqueológica, vigente desde junio de 2024. Podría cambiar los pasos 1 y 2. Tampoco encontré precios. El plan completo está en docs/flight-plan.md.</p>
 
-<h2>Cómo decide</h2>
-<p>Un lugar cuenta si sobresale 40 cm o más, mide de 10 a 35 m a media altura, es más alto que casi todo lo que lo rodea y es redondo. La pendiente de los lados se probó, pero no ayudó. Los límites se escogieron con los 74 túmulos del sur, donde encontró 47 con 5 falsos, y no se tocaron después.</p>
+<h2>Cómo deciden</h2>
+<p><b>El nuevo</b> suma diez medidas de cada lugar: altura, tamaño, redondez, la inclinación y lo disparejo del suelo, y si tiene zanja, entre otras. Un túmulo que sale mal en una todavía puede pasar por las demás. El peso de cada medida se calculó con los 144 túmulos de la carta de Stonehenge.</p>
+<p><b>El anterior</b> pide cumplir todas las reglas. Un lugar cuenta si sobresale 40 cm o más, mide de 10 a 35 m a media altura, es más alto que casi todo lo que lo rodea y es redondo. La pendiente de los lados se probó, pero no ayudó. Los límites se escogieron con los 74 túmulos del sur, donde encontró 47 con 5 falsos, y no se tocaron después.</p>
 
 <h2>Míralo tú</h2>
 <p>Elige una zona y búscalos primero sin ayuda. Después pulsa «Mostrar los túmulos conocidos» y compara.</p>
@@ -147,7 +170,7 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <h2>Dónde están esas zonas</h2>
 <p>Relieve local de la mitad sur de la carta: 5 km de oeste a este y 2 km de sur a norte.</p>
 <div class="pic"><img src="img/sur_relieve.jpg" alt="Relieve local de la mitad sur, con las tres zonas marcadas"><svg id="map" viewBox="0 0 5000 2000"></svg></div>
-<p class="note">En esta mitad se ajustó el detector. La norte no se dibujó hasta después de medirla.</p>
+<p class="note">En esta mitad se ajustó el detector anterior. La norte no se dibujó hasta después de medirla.</p>
 
 <h2>Cortes del terreno</h2>
 <p>Cada corte cruza un túmulo de oeste a este. Los puntos son los rebotes reales del láser en una franja de 2 m, y la línea es el terreno que se usa en los mapas. Si el filtrado hubiera borrado un túmulo, la línea pasaría plana por debajo de los puntos.</p>
@@ -167,7 +190,7 @@ h3{font-size:17px;margin:24px 0 4px}a{color:var(--s1)}.letter{background:var(--s
 <li>El relieve local achica las alturas de los túmulos más anchos, porque les resta parte de su propia forma. Para medir altura están los cortes.</li>
 <li>Stonehenge es casi todo pasto abierto. Que aquí se vea bien no prueba que se vea en la Huasteca.</li>
 </ul>
-<p class="note">Fuentes: nube de puntos SU14sw, vuelo del 4 de abril de 2021, © Environment Agency. Túmulos: Aerial Investigation Mapping, © Historic England 2026. Ambas con Open Government Licence v3.0. Selva: Inomata, T. (2022), Lidar Survey of Middle Usumacinta Region, Mexico, NCALM, distribuido por OpenTopography, CC BY 4.0. Detalle en docs/sources.md.</p>
+<p class="note">Fuentes: nubes de puntos SU14sw, SU14se y SU14ne, vuelos del 4 de abril de 2021, © Environment Agency. Túmulos: Aerial Investigation Mapping, © Historic England 2026. Ambas con Open Government Licence v3.0. Selva: Inomata, T. (2022), Lidar Survey of Middle Usumacinta Region, Mexico, NCALM, distribuido por OpenTopography, CC BY 4.0. Detalle en docs/sources.md.</p>
 </main>
 <script>
 const D=$data;
