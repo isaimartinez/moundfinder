@@ -173,4 +173,31 @@ Archaeoscape was the only set found with mounds and terrain under tropical trees
 - **What is good:** the places are removed, and the authors say that most of what is there is drawn. That would allow counting false marks without finding anybody's site.
 - **What the license asks:** no commercial use, no search for the places, and no sharing of any part. Only numbers could go in this repository, and no picture.
 
-**Chactún goes first.** It is in Mexico, under forest, with buildings and platforms drawn apart from each other. It has two of the same limits: the outlines come from the same LiDAR, with 22% of the buildings checked on the ground, and the size of its buildings was not checked against the detector.
+**Chactún goes first.** (Its buildings were measured after this was written, and [it is not worth asking for either](#36-chactún-is-not-asked-for).) It is in Mexico, under forest, with buildings and platforms drawn apart from each other. It has two of the same limits: the outlines come from the same LiDAR, with 22% of the buildings checked on the ground, and the size of its buildings was not checked against the detector.
+
+## 35. The rule to say if Chactún is worth asking for
+
+Written before any size was seen. The open outlines have no heights and no places, so this only says if the buildings have the size and the shape that the detector looks for.
+
+- **A building** is one connected part of the mask. The ones cut by the edge of their tile are left out and counted, because their size is not known.
+- **It fits** if its width is 10 to 35 m and its roundness is 0.8 or more, the limits of phase 3 with no change. The width is that of a circle with the same area.
+- **Two readings of the width.** The detector measures at half the height, and an outline is at the foot. A wall that goes straight up has the same width in both. A mound shaped like a paraboloid has 0.71 of it. The result is given with both, and the rule uses the one with fewer.
+- **It stands alone** if no other building fills half or more of any of the 16 parts of the ring where the detector looks for lower ground. It is counted apart, because the detector asks for it too.
+- **It is worth asking** if 500 or more buildings fit and stand alone. With 500, a share of hits is known within about 4 points. With fewer, INAH's list of Tamtoc is a better thing to ask for.
+
+## 36. Chactún is not asked for
+
+By the rule above, 256 buildings fit and stand alone, and 500 were needed. `scripts/chactun.py` measured it on 2026-12-27, and `reference/chactun_result.json` has all the numbers.
+
+| Of 5,240 whole buildings | Read as a straight wall | Read as a mound |
+| --- | --- | --- |
+| 10 to 35 m wide | 3,866 | 2,709 |
+| And round enough | 517 | 305 |
+| **And alone** | **406** | **256** |
+
+- **The size is right and the shape is not.** The middle one is 14.6 m wide, but only 19% are as round as the detector asks. They are long, like houses. In Tamtoc, 14 of the 25 mounds with a published length and width are round enough.
+- **The heights of the whole area would not change it.** The edge of the tiles cuts 2,328 parts, and buildings that touch count as one. With the same share of the 9,303 buildings that the authors drew, it would be about 454 as mounds, and 721 as straight walls.
+- **Asking less roundness would give enough.** With 0.7 there are 518, and with 0.5 there are 1,214, as mounds. This was looked at after the rule was applied, so it does not change the answer. It would also be another detector, and this one already makes about ten marks per km² with no mound in the forest.
+- **What was not measured:** the heights. A real building that has fallen can be rounder in the terrain than in its outline.
+
+**So the next thing to ask for is INAH's list of Tamtoc,** as the rule said. It has the shapes that this detector is for.

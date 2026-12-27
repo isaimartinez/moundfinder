@@ -12,9 +12,16 @@ python=.venv/bin/python
 test -f datos/stonehenge/point_cloud_SU14sw.zip || { echo "First run: python3 scripts/download_stonehenge.py"; exit 1; }
 $python scripts/build_reference.py --check
 $python scripts/flight_plan.py --check
-# These two do not need each other, so they run at the same time.
+# These do not need each other, so they run at the same time.
 $python scripts/measure_density.py > /dev/null &
 density=$!
+# The outlines of Chactún are optional: docs/sources.md says where they come from.
+chactun=
+if [ -f datos/chactun/masks.zip ]; then
+    cp reference/chactun_result.json datos/stonehenge/before.chactun_result.json
+    { $python scripts/chactun.py check && $python scripts/chactun.py > /dev/null; } &
+    chactun=$!
+fi
 $python scripts/build_terrain.py
 wait $density
 same() {
@@ -25,6 +32,10 @@ same() {
         exit 1
     fi
 }
+if [ -n "$chactun" ]; then
+    wait $chactun
+    same chactun_result.json
+fi
 cp reference/result.json datos/stonehenge/before.result.json
 $python scripts/detect.py measure --again
 same result.json

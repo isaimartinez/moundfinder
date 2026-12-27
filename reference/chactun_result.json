@@ -1,0 +1,89 @@
+{
+  "building": {
+    "tiles": 2094,
+    "km2": 120.6,
+    "whole": 5240,
+    "cut_by_the_edge": 2328,
+    "width_m": {
+      "5": 6.8,
+      "25": 10.4,
+      "50": 14.6,
+      "75": 19.9,
+      "95": 32.3
+    },
+    "round_enough": 1018,
+    "alone": 3302,
+    "straight": {
+      "narrower": 1183,
+      "inside": 3866,
+      "wider": 191,
+      "inside_and_round": 517,
+      "inside_round_and_alone": 406,
+      "inside_and_alone_if_roundness_were": {
+        "0.7": 790,
+        "0.6": 1280,
+        "0.5": 1807,
+        "0.0": 2551
+      }
+    },
+    "mound": {
+      "narrower": 2491,
+      "inside": 2709,
+      "wider": 40,
+      "inside_and_round": 305,
+      "inside_round_and_alone": 256,
+      "inside_and_alone_if_roundness_were": {
+        "0.7": 518,
+        "0.6": 837,
+        "0.5": 1214,
+        "0.0": 1814
+      }
+    }
+  },
+  "platform": {
+    "tiles": 2094,
+    "km2": 120.6,
+    "whole": 1168,
+    "cut_by_the_edge": 1212,
+    "width_m": {
+      "5": 15.4,
+      "25": 22.3,
+      "50": 29.2,
+      "75": 42.3,
+      "95": 69.2
+    },
+    "round_enough": 495,
+    "alone": 1071,
+    "straight": {
+      "narrower": 28,
+      "inside": 708,
+      "wider": 432,
+      "inside_and_round": 292,
+      "inside_round_and_alone": 282,
+      "inside_and_alone_if_roundness_were": {
+        "0.7": 411,
+        "0.6": 514,
+        "0.5": 590,
+        "0.0": 659
+      }
+    },
+    "mound": {
+      "narrower": 51,
+      "inside": 913,
+      "wider": 204,
+      "inside_and_round": 389,
+      "inside_round_and_alone": 373,
+      "inside_and_alone_if_roundness_were": {
+        "0.7": 547,
+        "0.6": 678,
+        "0.5": 762,
+        "0.0": 849
+      }
+    }
+  },
+  "rule": {
+    "enough": 500,
+    "counted": 256,
+    "worth_asking": false
+  }
+}
