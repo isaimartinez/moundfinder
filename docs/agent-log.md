@@ -37,3 +37,11 @@ The 60 mounds of the catalog were confirmed. The book behind them says 60 in one
 Listing every sheet of the state in order took more than two minutes and had to be stopped. Asking only for the sheets around Tamtoc, four at a time, took three seconds.
 
 **Rule:** ask for what the question needs.
+
+## Change of scope
+
+### Too many requests
+
+A small piece of the English LiDAR was asked for, to check that it exists. The server answered that there were too many requests, and again after a pause. It was not asked a third time, and `STATUS.md` says that it was not verified.
+
+**Rule:** when a server says to wait, stop, and write down what was left unchecked.

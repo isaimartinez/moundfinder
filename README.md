@@ -1,28 +1,30 @@
-# tamtoc-lidar
+# moundfinder
 
-A small test with one question: **with public LiDAR data, can a program find the mounds that are already known?** The test site is Tamtoc, an archaeological zone open to the public in Tamuín, San Luis Potosí.
+A small test with one question: **can a program find, in public LiDAR data, the archaeological mounds that are already known?** And if it can, how dense does that data have to be?
 
-**Answer so far: not with what INEGI publishes.** Its download catalog has no LiDAR for the map sheet of Tamtoc. Where it does have LiDAR nearby, the points are about 5 to 7 m apart, too far for most of these mounds. The table and what is left to decide are in [`docs/STATUS.md`](docs/STATUS.md).
+It started with Tamtoc, in the Huasteca of San Luis Potosí, Mexico. [There is no public LiDAR for it](docs/tamtoc.md). So the detector is tested first where the data does exist, starting with the barrows around Stonehenge, in England. The long-term goal is to come back to the Huasteca with a drone, knowing what the flight has to deliver.
+
+**Status: early.** No detector has been written. The plan is in [`docs/STATUS.md`](docs/STATUS.md).
 
 ## What this is not
 
 - It does not look for new sites, and it does not lead to digging, collecting or entering any land.
-- A mound on a map is a "candidate", and nothing more. Anything that looks like an unregistered site is reported to INAH.
+- A mound on a map is a "candidate", and nothing more. Anything that looks like an unregistered site is reported to the heritage authority of that country, such as INAH in Mexico.
 - Coordinates of possible sites never leave the owner's computer. They go in `privado/`, which git ignores.
 
 ## Run it
 
-Python 3 is enough. There is nothing to install.
+Python 3 is enough for what exists today. There is nothing to install.
 
 ```bash
-python3 scripts/check_coverage.py
+python3 scripts/check_inegi.py
 ```
 
 ```bash
 python3 scripts/minimum_size.py
 ```
 
-The first asks INEGI's catalog what exists for Tamtoc and its neighbors, and needs a connection. The second calculates how small a mound can be.
+The first asks INEGI's catalog what exists for Tamtoc and its neighbors, and needs a connection. The second calculates how small a mound can be with that data.
 
 ## Folders
 

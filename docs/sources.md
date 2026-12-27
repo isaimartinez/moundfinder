@@ -1,6 +1,6 @@
 # Sources
 
-All were read on 2026-12-26. "Declared" means that the source says it, and that it was not measured here.
+Read on 2026-12-26. "Declared" means that the source says it, and that it was not measured here.
 
 ## Elevation data
 
@@ -43,3 +43,25 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 | El Sabinito is open to the public, with more than 600 structures, two large round buildings and a pyramid | [INAH](https://lugares.inah.gob.mx/en/zonas-arqueologicas/zonas/1828-el-sabinito.html). Read only through a search engine: the site did not open from here |
 | Positions of El Sabinito and Balcón de Montezuma | OpenStreetMap and Wikipedia |
 | Position of Las Flores | Wikipedia, in English |
+
+## Stonehenge
+
+| What it says | Source | Terms |
+| --- | --- | --- |
+| 231 scheduled monuments with "barrow" in their name, between 51.14 and 51.22 N, and 1.74 and 1.90 W. Asked for on 2026-12-26 | [National Heritage List for England](https://historicengland.org.uk/listing/the-list/data-downloads/), through its public map service | Open Government Licence. Crown Copyright, Historic England |
+| A terrain model of 1 m and a point cloud for England. Not downloaded yet | [National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme), Environment Agency | Open Government Licence |
+
+## Other places that were considered
+
+| What it says | Source |
+| --- | --- |
+| Lidar Survey of Middle Usumacinta Region, Mexico, June 2019 | [doi:10.5069/G95B00NF](https://doi.org/10.5069/G95B00NF), in OpenTopography. Its terms were not checked |
+| Cahokia has more than 100 mounds, and some no longer show in LiDAR | [Cahokia: The Plazas](https://rthunen.domains.unf.edu/prehistoric/cahokia-the-plazas). Read only through a search engine |
+
+## Flying in Mexico
+
+| What it says | Source |
+| --- | --- |
+| A drone with LiDAR in Chiapas got 15 to 65 ground points per m² in six areas, at about 80 m above the ground. 1 to 4 km² in a day | Schroder and others, "UAV LiDAR Survey for Archaeological Documentation in Chiapas, Mexico", *Remote Sensing* 13, 4731, 2021. [doi:10.3390/rs13234731](https://doi.org/10.3390/rs13234731), table 3 |
+| Drones are ruled by NOM-107-SCT3-2019, with classes by weight (up to 2 kg, up to 25 kg, and more) and by use | [DOF, 2019-11-14](https://dof.gob.mx/nota_detalle_popup.php?codigo=5578813). Only a summary was read |
+| In Chichén Itzá, a drone needs a special permit from INAH | [Posta](https://www.posta.com.mx/yucatan/esta-permitido-sobrevolar-chichen-itza-con-un-dron-como-mr-beast/vl2038845), a newspaper. Read only through a search engine. The rule for Tamtoc was not found |
