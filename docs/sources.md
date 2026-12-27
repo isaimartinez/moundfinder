@@ -48,7 +48,7 @@ Credit: Fuente: INEGI, Modelos Digitales de Elevación de Alta Resolución LiDAR
 
 | What it says | Source | Terms |
 | --- | --- | --- |
-| 231 scheduled monuments with "barrow" in their name, between 51.14 and 51.22 N, and 1.74 and 1.90 W. Asked for on 2026-12-26 | [National Heritage List for England](https://historicengland.org.uk/listing/the-list/data-downloads/), through its public map service | Open Government Licence. Crown Copyright, Historic England |
+| 231 scheduled monuments with "barrow" in their name, between 51.14 and 51.22 N, and 1.74 and 1.90 W. Asked for on 2026-12-26 | National Heritage List for England, [public map service](https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/arcgis/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/6) | Open Government Licence. Crown Copyright, Historic England |
 | A terrain model of 1 m and a point cloud for England. Not downloaded yet | [National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme), Environment Agency | Open Government Licence |
 
 ## Other places that were considered
